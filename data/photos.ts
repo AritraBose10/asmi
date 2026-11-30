@@ -144,7 +144,7 @@ export const SECTION: Record<string, PhotoSlot> = {
   // Clubs
   clubsBeyondCampus: {
     fallback: TOUR_STOCK,
-    alt: 'Club activity beyond campus',
+    alt: 'ASMi students planting saplings with local children on a community outreach drive',
     brief: 'Clubs page, beside the "beyond campus" copy. Portrait-leaning crop works best.',
   },
 
