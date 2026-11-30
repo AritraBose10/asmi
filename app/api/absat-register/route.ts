@@ -61,7 +61,7 @@ export async function POST(req: Request) {
     });
 
     const text = await res.text();
-    let json: { ok?: boolean } = {};
+    let json: { ok?: boolean; error?: string } = {};
     try { json = JSON.parse(text); } catch { /* non-JSON response */ }
 
     if (!res.ok || json.ok !== true) {
