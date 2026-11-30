@@ -82,7 +82,7 @@ export const PROGRAMS: Program[] = [
     facultyPicks: ['kaustav-majumdar', 'bhumita-bhattacharyya', 'soumyadeep-chakraborty', 'manta-dey'],
     faq: [
       { q: 'Who is eligible for the ASMi MBA?', a: 'A three-year bachelor’s degree in any discipline from a recognised university. Final-year students may apply and submit results before enrolment. Work experience is welcome but not required.' },
-      { q: 'I have a four-year degree. Do I need two years?', a: 'No. Under NEP 2020 a master’s is 3+2 or 4+1, so graduates of a four-year undergraduate degree — including the ASMi BBA — take the one-year MBA instead.' },
+      { q: 'I have a four-year degree. Do I need two years?', a: 'No. Graduates of a four-year undergraduate degree — including the ASMi BBA — take the one-year MBA instead.' },
       { q: 'When do I choose my specialization?', a: 'At the end of the first year. The first two semesters are a common core, so you specialise once you have actually worked across marketing, finance, operations and people.' },
       { q: 'Is the international study tour included for every student?', a: 'The Malaysia study tour with INTI International University runs for the MBA cohort in the third semester. Contact the admissions office for the current cost structure and what the programme fee covers.' },
       { q: 'What placement support do MBA students get?', a: 'A dedicated placement cell handles corporate relations, mock interviews, case preparation and profile building — starting in the first semester. The 2023–25 batch recorded a ₹20.38 LPA highest and ₹14.20 LPA average package.' },
@@ -100,7 +100,7 @@ export const PROGRAMS: Program[] = [
     eyebrow: 'For Four-Year Graduates',
     heroTheme: 'ph-deep',
     image: 'campus-life.webp',
-    dek: 'Under NEP 2020 the road to a master’s is 3+2 or 4+1. Finish a four-year undergraduate degree — like the ASMi BBA — and your MBA takes one year, not two.',
+    dek: 'Finish a four-year undergraduate degree — like the ASMi BBA — and your MBA takes one year, not two.',
     summary: 'The 4+1 route under NEP 2020: a full-time, one-year MBA for graduates of a four-year undergraduate degree, with the same eight specializations as the two-year programme. AICTE-approved and powered by IBM.',
     meta: [
       { value: '1 Year', label: 'Full Time' },
@@ -127,7 +127,7 @@ export const PROGRAMS: Program[] = [
       'The next step after the four-year ASMi BBA',
     ],
     features: [
-      { icon: 'clock', title: 'One year, because you did four', desc: 'NEP 2020 sets two routes to a master’s: a three-year degree plus a two-year MBA, or a four-year degree plus a one-year MBA. Your fourth undergraduate year counts.' },
+      { icon: 'clock', title: 'One year, because you did four', desc: 'Your fourth undergraduate year counts: a four-year degree plus a one-year MBA, instead of a three-year degree plus two.' },
       { icon: 'book', title: 'Built for the four-year BBA', desc: 'ASMi BBA graduates arrive with the analytics core and a capstone behind them, so the year goes straight to management depth.' },
       { icon: 'cloud', title: 'IBM-powered curriculum', desc: 'Analytics, cloud and emerging-technology modules co-designed with IBM, plus Google Cloud skilling pathways through the wider Techno India Group partnership.' },
       { icon: 'target', title: 'Eight specializations', desc: 'The same eight tracks as the two-year MBA: HR, Marketing, FinTech, Entrepreneurship & Innovation, Healthcare, Family Business, Retail & Luxury Brand, and Digital Marketing & E-Commerce.' },
@@ -143,7 +143,7 @@ export const PROGRAMS: Program[] = [
     ],
     facultyPicks: ['kaustav-majumdar', 'bhumita-bhattacharyya', 'soumyadeep-chakraborty', 'manta-dey'],
     faq: [
-      { q: 'Who is the one-year MBA for?', a: 'Graduates of a four-year undergraduate degree. Under NEP 2020 a master’s is either 3+2 (three-year degree, two-year MBA) or 4+1 (four-year degree, one-year MBA). If your degree took four years, this is your route.' },
+      { q: 'Who is the one-year MBA for?', a: 'Graduates of a four-year undergraduate degree. If your degree took four years, this is your route.' },
       { q: 'I have a three-year degree. Can I take the one-year MBA?', a: 'No — a three-year degree leads to the two-year MBA, the 3+2 route. Both MBAs are full-time and awarded by Techno India University.' },
       { q: 'Is this the route for ASMi BBA graduates?', a: 'Yes. The ASMi BBA is a four-year degree, so its graduates take the one-year MBA. Speak to the admissions office about the pathway and your application.' },
       { q: 'Is the one-year MBA the same as the Executive MBA?', a: 'No. The one-year MBA is a full-time degree for four-year graduates. The Executive MBA is a modular, weekend-weighted programme for working professionals.' },
@@ -205,7 +205,7 @@ export const PROGRAMS: Program[] = [
       { q: 'What is the eligibility for the BBA?', a: 'Completion of 10+2 (Class 12) from a recognised board in any stream. Students awaiting results may apply and submit their marksheet before enrolment.' },
       { q: 'Do I need a mathematics background for Business Analytics?', a: 'No. The statistics and data modules start from first principles. What matters is comfort with reasoning through numbers, and that is exactly what the first year builds.' },
       { q: 'Is the BBA four years or three?', a: 'Four years, in line with NEP 2020, with the specialization years carrying the analytics depth and internship. The fourth year also means your MBA takes one year instead of two.' },
-      { q: 'Can BBA students join the MBA afterwards?', a: 'Yes — it is the most common route our undergraduates take. Under NEP 2020 a four-year degree plus a one-year MBA (4+1) replaces the older 3+2, so BBA graduates take the one-year ASMi MBA.' },
+      { q: 'Can BBA students join the MBA afterwards?', a: 'Yes — it is the most common route our undergraduates take. Because the degree is four years, BBA graduates take the one-year ASMi MBA.' },
       { q: 'Are internships part of the programme?', a: 'A summer internship sits in the third year, and each year closes with a live project brief from a partner organisation.' },
     ],
     ctaHeading: 'Start the BBA in Business Analytics, Batch 2026',

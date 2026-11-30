@@ -710,7 +710,7 @@ export default function Home() {
               <div className="pg-card-body">
                 <span className="pg-duration">1 Year · Full Time</span>
                 <h3 className="pg-card-title">One-Year MBA</h3>
-                <p className="pg-card-desc">For graduates of a four-year undergraduate degree. Under NEP 2020 it is 3+2 or 4+1 — finish a four-year BBA and your MBA takes one year. Same eight specializations, AICTE-approved, admission through ABSAT.</p>
+                <p className="pg-card-desc">For graduates of a four-year undergraduate degree. Finish a four-year BBA and your MBA takes one year. Same eight specializations, AICTE-approved, admission through ABSAT.</p>
                 <div className="pg-tags">
                   <span>NEP 4+1</span><span>8 Specializations</span><span>AICTE</span>
                 </div>
