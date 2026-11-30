@@ -11,3 +11,6 @@ certificate_recipients_deduped.csv
 # Local secrets
 .env
 .env*.local
+
+# scratch from the logo hunt (raw downloads + search scripts) - safe to delete
+.logohunt/

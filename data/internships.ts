@@ -144,10 +144,12 @@ export const COMPANY_LOGOS: Record<string, string> = {
   "SDLS Logistics": '/logos/companies/sdls-logistics.png',
   "Deep Furniture": '/logos/companies/deep-furniture.png',
   "Eureka": '/logos/companies/eureka.svg',
+  "Thunder Motors": '/logos/companies/thunder-motors.png',
+  "Brill Rooms": '/logos/companies/brill-rooms.png',
 };
 
 /** Wordmark-only logos: drawn on a wider plate so the name stays legible. */
-export const WIDE_LOGOS = new Set(['/logos/companies/tata-steel.svg', '/logos/companies/indorama.svg', '/logos/companies/edominer.png', '/logos/companies/ewards.png', '/logos/companies/baazar-kolkata.png', '/logos/companies/fest5.png', '/logos/companies/rupam-jewellers.png', '/logos/companies/archetive-visuals.png', '/logos/companies/east-india-pharmaceutical.png', '/logos/companies/jindal-projects-engineers.png', '/logos/companies/sdls-logistics.png', '/logos/companies/eureka.svg']);
+export const WIDE_LOGOS = new Set(['/logos/companies/tata-steel.svg', '/logos/companies/indorama.svg', '/logos/companies/edominer.png', '/logos/companies/ewards.png', '/logos/companies/baazar-kolkata.png', '/logos/companies/fest5.png', '/logos/companies/rupam-jewellers.png', '/logos/companies/archetive-visuals.png', '/logos/companies/east-india-pharmaceutical.png', '/logos/companies/jindal-projects-engineers.png', '/logos/companies/sdls-logistics.png', '/logos/companies/eureka.svg', '/logos/companies/thunder-motors.png']);
 
 /** Organisations ranked by number of interns, then name. */
 export const INTERN_COMPANIES = Object.entries(
