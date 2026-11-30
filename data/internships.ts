@@ -120,10 +120,13 @@ export const COMPANY_LOGOS: Record<string, string> = {
   "Saroj Gupta Cancer Centre & Research Institute": '/logos/companies/sgccri-mark.png',
   "Cubic Jobs": '/logos/companies/cubic-jobs-mark.png',
   "E-Intellisense": '/logos/companies/e-intellisense-mark.png',
+  "Baazar Kolkata": '/logos/companies/baazar-kolkata.png',
+  "Fest5 International Film Festival": '/logos/companies/fest5.png',
+  "Rupam Jewellers": '/logos/companies/rupam-jewellers.png',
 };
 
 /** Wordmark-only logos: drawn on a wider plate so the name stays legible. */
-export const WIDE_LOGOS = new Set(['/logos/companies/tata-steel.svg', '/logos/companies/indorama.svg', '/logos/companies/edominer.png', '/logos/companies/ewards.png']);
+export const WIDE_LOGOS = new Set(['/logos/companies/tata-steel.svg', '/logos/companies/indorama.svg', '/logos/companies/edominer.png', '/logos/companies/ewards.png', '/logos/companies/baazar-kolkata.png', '/logos/companies/fest5.png', '/logos/companies/rupam-jewellers.png']);
 
 /** Organisations ranked by number of interns, then name. */
 export const INTERN_COMPANIES = Object.entries(
