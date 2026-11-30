@@ -254,7 +254,7 @@ export const PROGRAMS: Program[] = [
       { term: '01', title: 'Strategic foundations', desc: 'A compressed core for people who already run things: strategy, economics and the numbers behind both.', bullets: ['Strategic Management', 'Managerial Economics', 'Financial Statement Analysis'] },
       { term: '02', title: 'Leading people', desc: 'The people half of a senior role — building teams, designing incentives and managing through other managers.', bullets: ['Organisational Leadership', 'Talent & Incentive Design', 'Negotiation'] },
       { term: '03', title: 'Growth and markets', desc: 'Where the next rupee of revenue comes from, and what it costs to get it.', bullets: ['Marketing Strategy', 'Digital Transformation', 'Customer & Channel Economics'] },
-      { term: '04', title: 'Capstone and exposure', desc: 'A capstone anchored in your own organisation, plus the compact international immersion.', bullets: ['Organisation-anchored capstone', 'International Study Tour (compact format)', 'Governance & ESG'] },
+      { term: '04', title: 'Capstone', desc: 'A capstone anchored in your own organisation, with governance and ESG.', bullets: ['Organisation-anchored capstone', 'Governance & ESG'] },
     ],
     facultyPicks: ['kaustav-majumdar', 'rituraj-brahmachari', 'geeta-tolia', 'sanghamitra-dhar'],
     faq: [

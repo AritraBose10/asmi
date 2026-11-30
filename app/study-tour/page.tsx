@@ -96,7 +96,7 @@ export default function StudyTour() {
           { value: 'Malaysia', label: 'Destination' },
           { value: '2024 & 2025', label: 'Cohorts' },
           { value: 'Annual', label: 'Frequency' },
-          { value: 'MBA · EMBA', label: 'Programmes' },
+          { value: '2-Year & 1-Year MBA', label: 'Programmes' },
         ]}
         photoKey="study-tour"
       />
@@ -163,7 +163,7 @@ export default function StudyTour() {
         <div className="container">
           <SecHead eyebrow="Partners" heading="Our University Partners" lead="ASMi has partnered with leading Malaysian institutions — INTI International University (2024) and Universiti Malaya & APU (2025) — hosting cohorts for global industry engagement and campus sessions." />
           <div className="callout reveal-up">
-            <strong>Who travels.</strong> The study tour runs for the full-time MBA cohort, with a compact format for Executive MBA participants who cannot take an extended break from work.
+            <strong>Who travels.</strong> The study tour runs for both MBA cohorts — the two-year MBA and the one-year MBA. It is not part of the Executive MBA.
             <Link href="/programs/mba" className="link-cta">See the MBA <Arrow /></Link>
           </div>
         </div>
@@ -173,10 +173,10 @@ export default function StudyTour() {
         eyebrow="Study Tour"
         heading="Questions about<br /><em>the tour</em>"
         items={[
-          { q: 'Is the study tour compulsory?', a: 'It is a scheduled part of the MBA programme in the third semester. Speak to the programme office about individual circumstances.' },
+          { q: 'Is the study tour compulsory?', a: 'It is a scheduled part of both MBA programmes — the third semester of the two-year MBA and the second semester of the one-year MBA. Speak to the programme office about individual circumstances.' },
           { q: 'What does the tour cost cover?', a: 'Coverage varies by cohort and year. Contact the admissions office at info@asmibschool.com for the current cost structure and what the programme fee includes.' },
           { q: 'Do I need a passport before I enrol?', a: 'Not before enrolling, but you should begin the passport process early in your first year so visa processing is comfortable.' },
-          { q: 'Can Executive MBA participants join?', a: 'Yes — a compact format is scheduled well in advance so working professionals can plan around it.' },
+          { q: 'Is the study tour part of the Executive MBA?', a: 'No. The study tour is for the two-year MBA and the one-year MBA cohorts only.' },
         ]}
       />
 

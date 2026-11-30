@@ -187,30 +187,33 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
-      <section className="sec">
-        <div className="container">
-          <div className="split-feature">
-            <div className="split-media reveal-up">
-              <img src={photoSrc(SECTION.programStudyTour)} alt={SECTION.programStudyTour.alt} loading="lazy" />
-            </div>
-            <div className="split-body reveal-up" data-delay={100}>
-              <p className="section-eyebrow">Global Exposure</p>
-              <h2 className="sec-heading">Ten days that change<br />how you read a market</h2>
-              <p className="sec-lead">
-                Every cohort travels to Malaysia with INTI International University — industry sessions, factory floors
-                and cultural fieldwork that no case study reproduces.
-              </p>
-              <TickList items={[
-                'Industry sessions at INTI International University',
-                'Royal Selangor pewter factory tour',
-                'Beryl’s Chocolate factory visit',
-                'Cultural heritage site fieldwork',
-              ]} />
-              <Link href="/study-tour" className="link-cta">About the study tour <Arrow /></Link>
+      {/* The Malaysia study tour is for the two-year and one-year MBA only — not BBA or Executive MBA. */}
+      {(program.slug === 'mba' || program.slug === 'mba-1-year') && (
+        <section className="sec">
+          <div className="container">
+            <div className="split-feature">
+              <div className="split-media reveal-up">
+                <img src={photoSrc(SECTION.programStudyTour)} alt={SECTION.programStudyTour.alt} loading="lazy" />
+              </div>
+              <div className="split-body reveal-up" data-delay={100}>
+                <p className="section-eyebrow">Global Exposure</p>
+                <h2 className="sec-heading">Ten days that change<br />how you read a market</h2>
+                <p className="sec-lead">
+                  Every cohort travels to Malaysia with INTI International University — industry sessions, factory floors
+                  and cultural fieldwork that no case study reproduces.
+                </p>
+                <TickList items={[
+                  'Industry sessions at INTI International University',
+                  'Royal Selangor pewter factory tour',
+                  'Beryl’s Chocolate factory visit',
+                  'Cultural heritage site fieldwork',
+                ]} />
+                <Link href="/study-tour" className="link-cta">About the study tour <Arrow /></Link>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       <section className="sec sec-dark">
         <div className="container">
