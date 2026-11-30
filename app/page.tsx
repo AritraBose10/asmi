@@ -1099,11 +1099,21 @@ export default function Home() {
                   <div className="fac-flip-front">
                     <span className="fac-flip-num">{String(i + 1).padStart(2, '0')}</span>
                     <div className="fac-flip-monogram"><Avatar list={PEOPLE} name={p.name} mono={p.mono} /></div>
+                    
+                    <div className="fac-flip-front-mid">
+                      <div className="fac-flip-front-tags">
+                        {p.tags.map((t) => (
+                          <span key={t} className="fac-front-tag">{t}</span>
+                        ))}
+                      </div>
+                      <p className="fac-flip-front-blurb">{p.blurb}</p>
+                    </div>
+
                     <div className="fac-flip-front-info">
                       <h4>{p.name}</h4>
                       <span>{p.role}</span>
                     </div>
-                    <div className="fac-flip-hint">Hover to reveal ↗</div>
+                    <div className="fac-flip-hint">Hover to flip ↗</div>
                   </div>
                   <div className="fac-flip-back">
                     <span className="fac-flip-back-num">{String(i + 1).padStart(2, '0')}</span>
