@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { Arrow } from '@/components/Chrome';
 import {
   APPLY_STEPS, COURSES, GENDERS, NATIONALITIES, EDUCATION, PROGRAMS, ESSAYS, ESSAY_MAX_WORDS, wordCount,
@@ -23,6 +24,7 @@ function Field({
 }
 
 export default function ApplyForm() {
+  const router = useRouter();
   const formRef = useRef<HTMLFormElement>(null);
   const topRef = useRef<HTMLDivElement>(null);
   const [step, setStep] = useState(0);
@@ -74,7 +76,7 @@ export default function ApplyForm() {
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json.ok) throw new Error(json.error || 'Something went wrong. Please try again.');
       setStatus('done');
-      scrollTop();
+      router.push('/thankyou');
     } catch (err) {
       setStatus('idle');
       setError(err instanceof Error ? err.message : 'Something went wrong. Please try again.');

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { Arrow } from '@/components/Chrome';
 import { ABSAT } from '@/data/absat';
 import { SITE } from '@/data/site';
@@ -15,6 +16,7 @@ const PROGRAMS = [
 const TEST_MODE_OPTIONS = ['Online (Remote-Proctored)', 'Test Centre'] as const;
 
 export default function AbsatRegisterForm() {
+  const router = useRouter();
   const [status, setStatus] = useState<Status>('idle');
   const [error, setError] = useState('');
 
@@ -35,6 +37,7 @@ export default function AbsatRegisterForm() {
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json.ok) throw new Error(json.error || 'Something went wrong. Please try again.');
       setStatus('done');
+      router.push('/thankyou');
     } catch (err) {
       setStatus('error');
       setError(err instanceof Error ? err.message : 'Something went wrong. Please try again.');
