@@ -65,7 +65,7 @@ function jsonLd() {
     '@type': 'Course',
     name: 'Master of Business Administration (MBA)',
     description:
-      'Two-year full-time MBA at ASMi Business School, Kolkata. Admission through ABSAT or a valid national entrance test score.',
+      'Two-year full-time MBA at ASMi Business School, Kolkata, for graduates of a three-year degree (NEP 3+2). Admission through ABSAT or a valid national entrance test score.',
     provider: { '@id': 'https://asmibschool.com/#organization' },
     educationalCredentialAwarded: 'MBA',
     timeRequired: 'P2Y',
@@ -124,7 +124,16 @@ function jsonLd() {
     })),
   };
 
-  return { '@context': 'https://schema.org', '@graph': [org, course, ...events, breadcrumb, faq] };
+  const courseOneYear = {
+    ...course,
+    name: 'One-Year Master of Business Administration (MBA)',
+    description:
+      'One-year full-time MBA at ASMi Business School, Kolkata, for graduates of a four-year degree (NEP 4+1). Admission through ABSAT or a valid national entrance test score.',
+    timeRequired: 'P1Y',
+    url: 'https://asmibschool.com/programs/mba-1-year',
+  };
+
+  return { '@context': 'https://schema.org', '@graph': [org, course, courseOneYear, ...events, breadcrumb, faq] };
 }
 
 export default function AbsatPage() {
@@ -176,8 +185,8 @@ export default function AbsatPage() {
               One test. Your route to the <em>ASMi&nbsp;MBA</em>.
             </h1>
             <p className="ph-sub">
-              ABSAT is the entrance test for admission to the full-time, two-year MBA at ASMi
-              Business School, Kolkata. Take it online from home or at a test centre, attempt it up
+              ABSAT is the entrance test for admission to the full-time MBA at ASMi Business
+              School, Kolkata — the two-year MBA and the one-year MBA for four-year graduates. Take it online from home or at a test centre, attempt it up
               to twice, and the better score counts.
             </p>
             <div className="ph-actions">
@@ -235,7 +244,14 @@ export default function AbsatPage() {
               <Link href="/programs/mba" className="absat-prog-link" data-cta="absat_to_mba">
                 <span className="absat-prog-text">
                   <strong>Master of Business Administration (MBA)</strong>
-                  <span>2 years, full-time</span>
+                  <span>2 years, full-time · after a three-year degree (NEP 3+2)</span>
+                </span>
+                <Arrow size={18} />
+              </Link>
+              <Link href="/programs/mba-1-year" className="absat-prog-link" data-cta="absat_to_mba_1yr" style={{ marginTop: 10 }}>
+                <span className="absat-prog-text">
+                  <strong>One-Year MBA</strong>
+                  <span>1 year, full-time · after a four-year degree (NEP 4+1)</span>
                 </span>
                 <Arrow size={18} />
               </Link>

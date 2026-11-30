@@ -3,7 +3,11 @@
  * https://asmibschool.com/apply.html. Shared by the client form and the API route
  * so validation never drifts.
  */
-export const COURSES = ['Master in Business Administration', 'Bachelor of Business Administration'] as const;
+export const COURSES = [
+  'Master in Business Administration — 2 Years',
+  'Master in Business Administration — 1 Year (after a 4-year degree)',
+  'Bachelor of Business Administration',
+] as const;
 export const GENDERS = ['Male', 'Female', 'Other'] as const;
 export const NATIONALITIES = ['Indian', 'Other'] as const;
 export const EDUCATION = [
@@ -13,7 +17,11 @@ export const EDUCATION = [
   'Doctorate',
   'Other (please specify)',
 ] as const;
-export const PROGRAMS = ['Master of Business Administration (MBA)', 'Bachelor of Business Administration (BBA)'] as const;
+export const PROGRAMS = [
+  'Master of Business Administration (MBA) — 2 Years',
+  'Master of Business Administration (MBA) — 1 Year',
+  'Bachelor of Business Administration (BBA)',
+] as const;
 
 export const ESSAY_MAX_WORDS = 300;
 

@@ -311,6 +311,7 @@ collections:
         public_folder: "/photos/programs"
         fields:
         - { label: "Master of Business Administration", name: "mba", widget: image, required: false, hint: "Landscape, about 16:9. 1600px on the long edge. Shown on the home and programs pages." }
+        - { label: "One-Year MBA", name: "mba-1-year", widget: image, required: false, hint: "Landscape, about 16:9. 1600px on the long edge. Shown on the home and programs pages." }
         - { label: "Bachelor of Business Administration", name: "bba", widget: image, required: false, hint: "Landscape, about 16:9. 1600px on the long edge. Shown on the home and programs pages." }
         - { label: "Executive MBA", name: "executive-mba", widget: image, required: false, hint: "Landscape, about 16:9. 1600px on the long edge. Shown on the home and programs pages." }
   - name: "students"
@@ -348,6 +349,7 @@ collections:
             - { label: "home: ASMi Business School campus at Godrej Genesis, Sector V, Kolkata, at dusk", name: "home", widget: image, required: false, hint: "Wide establishing shot of the building or Sector V skyline, shot dark or dimmable. 16:7, dark or dimmable. 2400px." }
             - { label: "programs: ASMi students in a case discussion", name: "programs", widget: image, required: false, hint: "A full classroom mid-discussion, wide. 16:7, dark or dimmable. 2400px." }
             - { label: "mba: An MBA class in session at ASMi Business School", name: "mba", widget: image, required: false, hint: "16:7, dark or dimmable. 2400px." }
+            - { label: "mba-1-year: One-year MBA students in a case discussion at ASMi Business School", name: "mba-1-year", widget: image, required: false, hint: "16:7, dark or dimmable. 2400px." }
             - { label: "bba: BBA students working in the analytics lab", name: "bba", widget: image, required: false, hint: "16:7, dark or dimmable. 2400px." }
             - { label: "executive-mba: Executive MBA participants in a weekend session", name: "executive-mba", widget: image, required: false, hint: "16:7, dark or dimmable. 2400px." }
             - { label: "specializations: Students working across the specialisation tracks at ASMi", name: "specializations", widget: image, required: false, hint: "Small-group work, several tables visible. 16:7, dark or dimmable. 2400px." }

@@ -137,7 +137,7 @@ export const SOURCES = [
   },
   {
     claim: 'Programme structure and duration',
-    detail: 'MBA 2 years, BBA 4 years, Executive MBA flexible modules.',
+    detail: 'MBA 2 years (after a 3-year degree) or 1 year (after a 4-year degree, NEP 4+1), BBA 4 years, Executive MBA flexible modules.',
     source: 'ASMi Business School academic regulations, 2026 admission cycle.',
   },
 ];

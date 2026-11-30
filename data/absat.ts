@@ -117,6 +117,7 @@ export const CALENDAR = {
 // ── §2.8 Eligibility and selection ──────────────────────────────────────────
 export const ELIGIBILITY = [
   'A bachelor’s degree of minimum three years’ duration in any discipline from a UGC-recognised university, or an equivalent qualification recognised by AIU, with at least 50% aggregate marks (45% for SC/ST/PwD candidates), in line with AICTE norms.',
+  'Graduates of a three-year degree are admitted to the two-year MBA; graduates of a four-year degree (such as a four-year BBA) to the one-year MBA, in line with NEP 2020.',
   'Final-year students awaiting results may apply. Admission is provisional until the degree and marksheets are submitted.',
   'International and NRI candidates may apply through ABSAT or with a valid GMAT/GRE score.',
 ];

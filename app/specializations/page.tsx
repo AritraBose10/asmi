@@ -16,7 +16,7 @@ export default function SpecializationsIndex() {
         theme="ph-deep"
         eyebrow="MBA Tracks"
         title="Eight <em>specializations</em>"
-        sub="Chosen at the end of the first year, once you have worked across marketing, finance, operations and people — and know where your strengths actually are."
+        sub="All eight tracks run in both the two-year MBA and the one-year MBA. Two-year students choose at the end of the first year; one-year students at the end of the first semester — once you have worked across marketing, finance, operations and people."
         crumbs={[{ href: '/', label: 'Home' }, { href: '/programs', label: 'Programmes' }, { label: 'Specializations' }]}
         photoKey="specializations"
         meta={[

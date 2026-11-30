@@ -9,6 +9,7 @@ import { getProgram } from '@/data/programs';
 import { assetSrc } from '@/data/media';
 import { SecHead, StatBand } from '@/components/Chrome';
 import CompanyMark from '@/components/CompanyMark';
+import StudentAvatar from '@/components/StudentAvatar';
 import { INTERNSHIPS, INTERN_COMPANIES, INTERN_DOMAINS, COMPANY_LOGOS } from '@/data/internships';
 
 /** Photo for a placed student / testimonial author, if one has been uploaded (see data/media). */
@@ -22,7 +23,7 @@ const Avatar = ({ list, name, mono }: { list: { name: string; photo?: string }[]
 export const metadata: Metadata = {
   title: 'ASMi Business School | Best Business School in Kolkata',
   description:
-    'ASMi Business School — Best Business School in Kolkata, Eastern India. AICTE-approved MBA, BBA and Executive MBA programmes powered by IBM & Google Cloud.',
+    'ASMi Business School — Best Business School in Kolkata, Eastern India. AICTE-approved MBA (two-year and one-year), BBA and Executive MBA programmes powered by IBM & Google Cloud.',
 };
 
 /**
@@ -105,7 +106,7 @@ export default function Home() {
         <div className="container absat-banner-inner">
           <span className="absat-banner-tag">Admissions</span>
           <p>
-            <strong>ABSAT 2027</strong> is the entrance test for the full-time MBA, 2027–29 batch.
+            <strong>ABSAT 2027</strong> is the entrance test for the full-time MBA — two-year and one-year.
             One test, two attempts, the better score counts.
           </p>
           <a href="/absat" className="absat-latest-link" data-cta="home_to_absat">
@@ -540,8 +541,36 @@ export default function Home() {
               </div>
             </a>
 
+            {/* One-Year MBA (NEP 4+1) */}
+            <a href="/programs/mba-1-year" className="pg-card reveal-up" data-delay="100">
+              <div className="pg-card-media">
+                <img src={assetSrc(getProgram('mba-1-year')!.image)} alt="One-Year MBA Program" className="pg-card-img" />
+                <div className="pg-card-shade"></div>
+                <span className="pg-type">MBA</span>
+                <span className="pg-badge">NEP 4+1</span>
+              </div>
+              <div className="pg-card-body">
+                <span className="pg-duration">1 Year · Full Time</span>
+                <h3 className="pg-card-title">One-Year MBA</h3>
+                <p className="pg-card-desc">For graduates of a four-year undergraduate degree. Under NEP 2020 it is 3+2 or 4+1 — finish a four-year BBA and your MBA takes one year. Same eight specializations, AICTE-approved, admission through ABSAT.</p>
+                <div className="pg-tags">
+                  <span>NEP 4+1</span><span>8 Specializations</span><span>AICTE</span>
+                </div>
+                <div className="pg-reveal">
+                  <ul className="pg-points">
+                    <li>Same 8 specializations as the two-year MBA</li>
+                    <li>IBM &amp; Google Cloud powered curriculum</li>
+                    <li>The next step after the ASMi BBA</li>
+                  </ul>
+                </div>
+                <span className="pg-cta">
+                  Explore Programme <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M12 4L18 10L12 16" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /><path d="M18 10H2" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
+                </span>
+              </div>
+            </a>
+
             {/* BBA */}
-            <a href="/programs/bba" className="pg-card reveal-up" data-delay="100">
+            <a href="/programs/bba" className="pg-card reveal-up" data-delay="200">
               <div className="pg-card-media">
                 <img src={assetSrc(getProgram('bba')!.image)} alt="BBA Program" className="pg-card-img" />
                 <div className="pg-card-shade"></div>
@@ -559,7 +588,7 @@ export default function Home() {
                   <ul className="pg-points">
                     <li>Analytics-first undergraduate track</li>
                     <li>Live projects from the first year</li>
-                    <li>Direct pathway into the ASMI MBA</li>
+                    <li>Then a one-year MBA (NEP 4+1)</li>
                   </ul>
                 </div>
                 <span className="pg-cta">
@@ -569,7 +598,7 @@ export default function Home() {
             </a>
 
             {/* MBA for Working Professionals (the Executive MBA programme) */}
-            <a href="/programs/executive-mba" className="pg-card reveal-up" data-delay="200">
+            <a href="/programs/executive-mba" className="pg-card reveal-up" data-delay="300">
               <div className="pg-card-media">
                 <img src={assetSrc(getProgram('executive-mba')!.image)} alt="MBA for Working Professionals" className="pg-card-img" />
                 <div className="pg-card-shade"></div>
@@ -819,7 +848,7 @@ export default function Home() {
               <div className="pl-intern-inner is-reverse" style={{ animationDuration: `${INTERNSHIPS.length * 3}s` }}>
                 {[...INTERNSHIPS, ...INTERNSHIPS].map((s, i) => (
                   <span className="pl-st-chip" key={`${s.name}-${s.company}-${i}`} aria-hidden={i >= INTERNSHIPS.length || undefined}>
-                    <CompanyMark name={s.company} size="sm" />
+                    <StudentAvatar intern={s} size="sm" />
                     <span className="pl-st-text">
                       <strong>{s.name}</strong>
                       <span>{s.role} · {s.company}</span>
@@ -1355,7 +1384,7 @@ export default function Home() {
                     <svg className="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10H15M10 5V15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
                   </button>
                   <div className="faq-a">
-                    <p>We offer MBA (2 years, 8 specializations), BBA in Business Analytics (4 years), Executive MBA for working professionals, and 3-month certification courses in Marketing 4.0, HR Excellence, and Entrepreneurship 4.0 — all in partnership with IBM.</p>
+                    <p>We offer MBA (2 years, 8 specializations), a one-year MBA for four-year graduates (NEP 4+1), BBA in Business Analytics (4 years), Executive MBA for working professionals, and 3-month certification courses in Marketing 4.0, HR Excellence, and Entrepreneurship 4.0 — all in partnership with IBM.</p>
                   </div>
                 </div>
                 <div className="faq-item">

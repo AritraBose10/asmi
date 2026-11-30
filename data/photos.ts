@@ -40,6 +40,7 @@ export const HERO: Record<string, PhotoSlot> = {
     brief: 'A full classroom mid-discussion, wide.',
   },
   mba: { fallback: CAMPUS_STOCK, alt: 'An MBA class in session at ASMi Business School' },
+  'mba-1-year': { fallback: CAMPUS_STOCK, alt: 'One-year MBA students in a case discussion at ASMi Business School' },
   bba: { fallback: HERO_STOCK, alt: 'BBA students working in the analytics lab' },
   'executive-mba': { fallback: TOUR_STOCK, alt: 'Executive MBA participants in a weekend session' },
   specializations: {

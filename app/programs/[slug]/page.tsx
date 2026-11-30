@@ -132,6 +132,8 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
                 ? 'Year by year,<br /><em>skill by skill</em>'
                 : program.slug === 'emba' || program.slug === 'executive-mba'
                 ? 'Built around the fact<br /><em>that you have a job</em>'
+                : program.slug === 'mba-1-year'
+                ? 'Two semesters,<br /><em>one year</em>'
                 : 'Four semesters,<br /><em>one trajectory</em>'
             }
             lead="The core builds the manager. The electives build the specialist. The projects prove both."

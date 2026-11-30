@@ -59,7 +59,7 @@ export default async function SpecializationPage({ params }: { params: Promise<{
               <div className="rail-block">
                 <span className="rail-label">Programme</span>
                 <strong>Master of Business Administration</strong>
-                <span className="rail-role">2 years, full time</span>
+                <span className="rail-role">2 years, or 1 year after a 4-year degree · full time</span>
               </div>
               <div className="rail-block">
                 <span className="rail-label">Skills built</span>

@@ -6,8 +6,8 @@ import { COURSES } from '@/data/courses';
 import { PageHero, SecHead, CtaBand, Arrow, Pills } from '@/components/Chrome';
 
 export const metadata: Metadata = {
-  title: 'Programmes — MBA, BBA & Executive MBA',
-  description: 'AICTE-approved MBA, BBA in Business Analytics and Executive MBA at ASMi Business School, Kolkata.',
+  title: 'Programmes — MBA, One-Year MBA, BBA & Executive MBA',
+  description: 'Two-year MBA, one-year MBA for four-year graduates (NEP 4+1), BBA in Business Analytics and Executive MBA at ASMi Business School, Kolkata.',
 };
 
 export default function ProgramsIndex() {
@@ -16,12 +16,12 @@ export default function ProgramsIndex() {
       <PageHero
         theme="ph-dark"
         eyebrow="Our Programmes"
-        title="Three ways<br /><em>in</em>"
-        sub="A two-year full-time MBA with eight specializations, a four-year BBA built around Business Analytics, and a modular Executive MBA for people who are not leaving their jobs."
+        title="Four ways<br /><em>in</em>"
+        sub="A two-year full-time MBA with eight specializations, a one-year MBA for four-year graduates under NEP 2020, a four-year BBA built around Business Analytics, and a modular Executive MBA for people who are not leaving their jobs."
         crumbs={[{ href: '/', label: 'Home' }, { label: 'Programmes' }]}
         meta={[
-          { value: '3', label: 'Degree Programmes' },
-          { value: '6', label: 'MBA Specializations' },
+          { value: '4', label: 'Degree Programmes' },
+          { value: '8', label: 'MBA Specializations' },
           { value: 'IBM', label: 'Curriculum Partner' },
           { value: 'AICTE', label: 'Approved' },
         ]}

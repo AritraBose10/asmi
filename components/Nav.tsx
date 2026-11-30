@@ -142,8 +142,8 @@ export default function Nav() {
           <div className="menu-secondary">
             <div className="menu-card" style={step()}>
               <span className="menu-card-label">Programmes</span>
-              <p className="menu-card-title">Three ways in</p>
-              <p>Full-time MBA with eight specializations, a four-year BBA in Business Analytics, and a modular Executive MBA.</p>
+              <p className="menu-card-title">Four ways in</p>
+              <p>Two-year MBA, one-year MBA for four-year graduates (NEP 4+1), a four-year BBA in Business Analytics, and a modular Executive MBA.</p>
               <div className="menu-sublinks">
                 {PROGRAMS.map((p) => (
                   <Link key={p.slug} href={`/programs/${p.slug}`} className="menu-sublink">
