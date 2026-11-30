@@ -299,6 +299,7 @@ export const FAQS: { q: string; a: string }[] = [
 
 // ── §2.2 Section sub-nav ────────────────────────────────────────────────────
 export const SECTION_NAV = [
+  { href: '#register', label: 'Register' },
   { href: '#about', label: 'About' },
   { href: '#dates', label: 'Dates' },
   { href: '#eligibility', label: 'Eligibility' },

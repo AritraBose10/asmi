@@ -7,6 +7,7 @@ import {
   DOWNLOADS, NOTICES, FAQS, TBA, formatDate, attemptDates,
 } from '@/data/absat';
 import { Arrow } from '@/components/Chrome';
+import AbsatRegisterForm from '@/components/AbsatRegisterForm';
 import Icon from '@/components/Icon';
 import AbsatSectionNav from '@/components/AbsatSectionNav';
 import { PhotoBand } from '@/components/Photo';
@@ -178,34 +179,35 @@ export default function AbsatPage() {
             <span aria-current="page">ABSAT 2027</span>
           </nav>
 
-          <div className="ph-inner">
-            <p className="ph-eyebrow">MBA Entrance Test · {ABSAT.batch} Batch</p>
-            <h1 className="ph-title" id="absat-h1">
-              <span className="absat-h1-mark">ABSAT 2027</span>{' '}
-              One test. Your route to the <em>ASMi&nbsp;MBA</em>.
-            </h1>
-            <p className="ph-sub">
-              ABSAT is the entrance test for admission to the full-time MBA at ASMi Business
-              School, Kolkata — the two-year MBA and the one-year MBA for four-year graduates. Take it online from home or at a test centre, attempt it up
-              to twice, and the better score counts.
-            </p>
-            <div className="ph-actions">
-              <a href={registrationTarget} target="_blank" rel="noopener" className="btn-cta-primary" data-cta="absat_register_hero">
-                Register for ABSAT 2027 <Arrow />
-              </a>
-              <a href="#downloads" className="btn-ghost-light" data-cta="absat_bulletin_hero">
-                Information Bulletin
-              </a>
+          <div className="absat-hero-grid">
+            {/* Left: copy + stats */}
+            <div className="ph-inner">
+              <p className="ph-eyebrow">MBA Entrance Test · {ABSAT.batch} Batch</p>
+              <h1 className="ph-title" id="absat-h1">
+                <span className="absat-h1-mark">ABSAT 2027</span>{' '}
+                One test. Your route to the <em>ASMi&nbsp;MBA</em>.
+              </h1>
+              <p className="ph-sub">
+                ABSAT is the entrance test for admission to the full-time MBA at ASMi Business
+                School, Kolkata — the two-year MBA and the one-year MBA for four-year graduates.
+                Take it online from home or at a test centre, attempt it up to twice, and the
+                better score counts.
+              </p>
+
+              <dl className="absat-stats">
+                {HERO_STATS.map((s) => (
+                  <div className="absat-stat" key={s.label}>
+                    <dt className="absat-stat-label">{s.label}</dt>
+                    <dd className="absat-stat-value">{s.value}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
 
-            <dl className="absat-stats">
-              {HERO_STATS.map((s) => (
-                <div className="absat-stat" key={s.label}>
-                  <dt className="absat-stat-label">{s.label}</dt>
-                  <dd className="absat-stat-value">{s.value}</dd>
-                </div>
-              ))}
-            </dl>
+            {/* Right: registration form card */}
+            <div id="register">
+              <AbsatRegisterForm />
+            </div>
           </div>
         </div>
       </section>
