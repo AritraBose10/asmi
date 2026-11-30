@@ -2561,3 +2561,16 @@ a.pill-link:hover { border-color: var(--gold); color: var(--black); background: 
 .pg-grid { grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 1280px) { .pg-grid { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 768px) { .pg-grid { grid-template-columns: 1fr; } }
+
+/* Chief mentors under the Techno India Group quote */
+.chief-heading { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; letter-spacing: -0.02em; margin: 48px 0 20px; }
+.chief-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.chief-card { position: relative; border: 1px solid var(--gray-200); border-radius: var(--r-lg); background: var(--white); overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,0.05); }
+.chief-photo { position: relative; aspect-ratio: 4 / 3.2; background: linear-gradient(145deg, rgba(201,168,76,0.2), rgba(0,0,0,0.06)); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 2rem; color: var(--gold-dark); }
+.chief-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.chief-photo .card-li { top: auto; bottom: -18px; right: 14px; z-index: 2; background: var(--white); }
+.chief-info { padding: 26px 18px 20px; }
+.chief-info h4 { font-size: 0.98rem; font-weight: 700; margin: 0 0 6px; }
+.chief-info p { font-size: 0.84rem; line-height: 1.55; color: var(--gray-500); margin: 0; }
+@media (max-width: 992px) { .chief-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .chief-grid { grid-template-columns: 1fr; } }

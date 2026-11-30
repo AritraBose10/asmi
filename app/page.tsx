@@ -10,6 +10,7 @@ import { assetSrc } from '@/data/media';
 import { SecHead, StatBand } from '@/components/Chrome';
 import CompanyMark from '@/components/CompanyMark';
 import StudentAvatar from '@/components/StudentAvatar';
+import LinkedInLink from '@/components/LinkedInLink';
 import { INTERNSHIPS, INTERN_COMPANIES, INTERN_DOMAINS, COMPANY_LOGOS } from '@/data/internships';
 
 /** Photo for a placed student / testimonial author, if one has been uploaded (see data/media). */
@@ -22,50 +23,6 @@ const Avatar = ({ list, name, mono }: { list: { name: string; photo?: string }[]
 
 /** 'Learn from industry leaders' — from ASMi_Meet_Our_Mentors_With_Image_Links.docx. Photos resolve by name via PEOPLE. */
 const HOME_FACULTY = [
-  {
-    "slug": "goutam-roychowdhury",
-    "name": "Prof. Dr. Goutam Roychowdhury",
-    "mono": "GR",
-    "role": "Founder Chairman, Techno India Group",
-    "blurb": "Founder Chancellor, Techno India University. Built one of Eastern India’s largest education groups.",
-    "tags": [
-      "Institution Building",
-      "Higher Education"
-    ]
-  },
-  {
-    "slug": "manoshi-roychowdhury",
-    "name": "Prof. Manoshi Roychowdhury",
-    "mono": "MR",
-    "role": "Co-Chairperson, Techno India Group",
-    "blurb": "Co-Chancellor, Techno India University. Champions access to quality higher education across the region.",
-    "tags": [
-      "Education",
-      "Governance"
-    ]
-  },
-  {
-    "slug": "meghdut-roychowdhury",
-    "name": "Meghdut Roychowdhury",
-    "mono": "MR",
-    "role": "Chief Innovation Officer & Executive Director",
-    "blurb": "Techno India Group. Drives innovation, entrepreneurship and technology adoption across the group.",
-    "tags": [
-      "Innovation",
-      "Technology"
-    ]
-  },
-  {
-    "slug": "pauline-laravoire",
-    "name": "Pauline Laravoire",
-    "mono": "PL",
-    "role": "Sustainability Director, Techno India Group",
-    "blurb": "Leads the group’s sustainability agenda and brings ESG into the classroom.",
-    "tags": [
-      "Sustainability",
-      "ESG"
-    ]
-  },
   {
     "slug": "gautam-majumdar",
     "name": "Dr. Gautam Majumdar",
@@ -375,6 +332,27 @@ export default function Home() {
               </div>
             </figcaption>
           </figure>
+
+          <h3 className="chief-heading reveal-up">Chief Mentors</h3>
+          <div className="chief-grid">
+            {PEOPLE.filter((p) => p.kind === 'leadership').slice(0, 4).map((p, i) => (
+              <article key={p.slug} className="chief-card reveal-up" data-delay={i * 70}>
+                <div className="chief-photo">
+                  {p.photo ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={p.photo} alt={`${p.name}, ${p.role}`} loading="lazy" />
+                  ) : (
+                    <span>{p.mono}</span>
+                  )}
+                  {p.linkedin && <LinkedInLink url={p.linkedin} name={p.name} />}
+                </div>
+                <div className="chief-info">
+                  <h4>{p.name}</h4>
+                  <p>{p.role}{p.org ? `, ${p.org}` : ''}</p>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -494,7 +472,7 @@ export default function Home() {
               <div className="wstat-sub">2023–25 batch</div>
             </div>
             <div className="why-stat reveal-up" data-delay="240">
-              <div className="wstat-num" data-counter data-target="16" data-suffix="+" data-decimals="0">0+</div>
+              <div className="wstat-num" data-counter data-target="12" data-suffix="+" data-decimals="0">0+</div>
               <div className="wstat-label">Expert Faculty</div>
               <div className="wstat-sub">Industry veterans</div>
             </div>
@@ -1128,7 +1106,7 @@ export default function Home() {
             <div className="fac-stage-right">
               <p className="fac-stage-desc">IIT &amp; IIM alumni, CXOs, and industry veterans bringing decades of real-world expertise to the classroom.</p>
               <div className="fac-stage-badge">
-                <span className="fac-stage-num">16+</span>
+                <span className="fac-stage-num">12+</span>
                 <span className="fac-stage-label">Expert Faculty</span>
               </div>
             </div>
