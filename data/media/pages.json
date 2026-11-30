@@ -1,11 +1,22 @@
 {
   "hero": {
+    "home": "/photos/pages/orientation-group-2026.jpg",
     "programs": "/photos/pages/hero-programs.jpg",
     "bba": "/photos/pages/hero-bba.jpg",
     "mba": "/photos/pages/hero-mba.jpg",
+    "mba-1-year": "/photos/pages/smart-classroom-2026.jpg",
+    "executive-mba": "/photos/pages/executive-session-2026.jpg",
+    "specializations": "/photos/pages/student-tech-project-2026.jpg",
     "faculty": "/photos/pages/hero-faculty.jpg",
+    "clubs": "/photos/pages/student-project-fair-2026.jpg",
     "events": "/photos/pages/hero-events.jpg",
+    "placements": "/photos/pages/placement-interview-2026.jpg",
     "gallery": "/photos/pages/hero-gallery.jpg",
+    "blog": "/photos/pages/students-between-sessions-2026.jpg",
+    "absat": "/photos/pages/aptitude-test-lab-2026.jpg",
+    "faq": "/photos/pages/admissions-desk-2026.jpg",
+    "citations": "/photos/pages/tiu-entrance-signage-2026.jpg",
+    "club": "/photos/pages/student-project-fair-2026.jpg",
     "study-tour": "/photos/tour/study-2025-01.jpg",
     "campus-life": "/photos/campus/campus-event-08.jpg",
     "apply": "/photos/campus/campus-event-01.jpg",
@@ -17,16 +28,36 @@
     "mbaClassroom": "/photos/pages/section-mbaClassroom.jpg",
     "bbaLab": "/photos/pages/section-bbaLab.jpg",
     "homeAbout": "/photos/pages/section-homeAbout.jpg",
+    "homePlacements": "/photos/pages/placement-interview-2026.jpg",
+    "homeFaculty": "/photos/pages/faculty-session-2026.jpg",
+    "programsCampus": "/photos/pages/campus-corridor-2026.jpg",
+    "embaWeekend": "/photos/pages/executive-session-2026.jpg",
+    "clubsBeyondCampus": "/photos/pages/tiu-entrance-signage-2026.jpg",
     "placementsRecruiters": "/photos/pages/section-placementsRecruiters.jpg",
     "facultyTeaching": "/photos/pages/section-facultyTeaching.jpg",
-    "programStudyTour": "/photos/tour/study-2025-03.jpg"
+    "programStudyTour": "/photos/tour/study-2025-03.jpg",
+    "absatTestCentre": "/photos/pages/aptitude-test-lab-2026.jpg",
+    "blogFeature": "/photos/pages/student-project-fair-2026.jpg"
   },
   "facility": {
     "caseRooms": "/photos/pages/facility-caseRooms.jpg",
-    "library": "/photos/pages/facility-library.jpg"
+    "library": "/photos/pages/facility-library.jpg",
+    "analyticsLab": "/photos/pages/aptitude-test-lab-2026.jpg",
+    "smartClassrooms": "/photos/pages/smart-classroom-2026.jpg",
+    "lounge": "/photos/pages/student-lounge-2026.jpg"
   },
   "campus": {
+    "gallery-1": "/photos/pages/campus-reception-2026.jpg",
     "gallery-2": "/photos/pages/campus-gallery-2.jpg",
-    "gallery-7": "/photos/pages/campus-gallery-7.jpg"
+    "gallery-3": "/photos/pages/facility-library.jpg",
+    "gallery-4": "/photos/pages/aptitude-test-lab-2026.jpg",
+    "gallery-5": "/photos/pages/student-lounge-2026.jpg",
+    "gallery-7": "/photos/pages/campus-gallery-7.jpg",
+    "gallery-8": "/photos/pages/convocation-2026.jpg",
+    "gallery-9": "/photos/pages/student-project-fair-2026.jpg"
+  },
+  "building": {
+    "building-2": "/photos/pages/tiu-entrance-signage-2026.jpg",
+    "building-3": "/photos/pages/asmi-orientation-signage-2026.jpg"
   }
 }

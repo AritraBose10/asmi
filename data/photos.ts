@@ -32,7 +32,7 @@ const TOUR_STOCK = '/photos/tour/tour-group.jpg';
 export const HERO: Record<string, PhotoSlot> = {
   home: {
     fallback: HERO_STOCK,
-    alt: 'ASMi Business School campus at Godrej Genesis, Sector V, Kolkata, at dusk',
+    alt: 'ASMi students and faculty together during orientation 2026',
     brief: 'Wide establishing shot of the building or Sector V skyline, shot dark or dimmable.',
   },
   programs: {
@@ -80,12 +80,12 @@ export const HERO: Record<string, PhotoSlot> = {
     brief: 'Interior wide shot showing the space and the city beyond.',
   },
   gallery: { fallback: CAMPUS_STOCK, alt: 'Photographs from across the ASMi year' },
-  blog: { fallback: CAMPUS_STOCK, alt: 'Students reading in the ASMi business library' },
+  blog: { fallback: CAMPUS_STOCK, alt: 'ASMi students in conversation between sessions' },
   absat: { fallback: CAMPUS_STOCK, alt: 'Candidates taking a computer-based test' },
   apply: { fallback: CAMPUS_STOCK, alt: 'Students on the ASMi campus at Godrej Genesis', brief: 'Students arriving or talking on campus.' },
   faq: { fallback: CAMPUS_STOCK, alt: 'The ASMi admissions desk' },
   forum: { fallback: CAMPUS_STOCK, alt: 'ASMi students talking between sessions' },
-  citations: { fallback: CAMPUS_STOCK, alt: 'The ASMi Business School entrance signage' },
+  citations: { fallback: CAMPUS_STOCK, alt: 'Students outside the Techno India University entrance in Sector V' },
   club: {
     fallback: CAMPUS_STOCK,
     alt: 'A student club meeting at ASMi Business School',
@@ -106,8 +106,8 @@ export const SECTION: Record<string, PhotoSlot> = {
     alt: 'The ASMi cohort during the Malaysia study tour',
   },
   homePlacements: {
-    alt: 'ASMi graduates on offer day',
-    caption: 'Offer day, 2023–25 batch',
+    alt: 'An ASMi student during a placement interview',
+    caption: 'Placement preparation and interviews',
     brief: 'Celebratory but not staged. Wide strip, 16:6.',
   },
   homeFaculty: {
