@@ -756,7 +756,7 @@ export default function Home() {
                 <span className="pl-v2-batch">MBA · 2023–25</span>
                 <div className="pl-v2-company-wrap">
                   <span className="pl-v2-placed">Placed at</span>
-                  <span className="pl-v2-company">EY</span>
+                  <span className={orgLogo("EY") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="EY" /></span>
                 </div>
                 <div className="pl-v2-package">₹20.38 LPA</div>
               </div>
@@ -773,7 +773,7 @@ export default function Home() {
                 <span className="pl-v2-batch">MBA · 2023–25</span>
                 <div className="pl-v2-company-wrap">
                   <span className="pl-v2-placed">Placed at</span>
-                  <span className="pl-v2-company">E-Intellisense</span>
+                  <span className={orgLogo("E-Intellisense") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="E-Intellisense" /></span>
                 </div>
               </div>
             </div>
@@ -788,7 +788,7 @@ export default function Home() {
                 <span className="pl-v2-batch">MBA · 2023–25</span>
                 <div className="pl-v2-company-wrap">
                   <span className="pl-v2-placed">Placed at</span>
-                  <span className="pl-v2-company">RAM HR Consultancy</span>
+                  <span className={orgLogo("RAM HR Consultancy") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="RAM HR Consultancy" /></span>
                 </div>
               </div>
             </div>
@@ -803,7 +803,7 @@ export default function Home() {
                 <span className="pl-v2-batch">MBA · 2023–25</span>
                 <div className="pl-v2-company-wrap">
                   <span className="pl-v2-placed">Placed at</span>
-                  <span className="pl-v2-company">E-Intellisense</span>
+                  <span className={orgLogo("E-Intellisense") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="E-Intellisense" /></span>
                 </div>
               </div>
             </div>
@@ -818,7 +818,7 @@ export default function Home() {
                 <span className="pl-v2-batch">MBA · 2023–25</span>
                 <div className="pl-v2-company-wrap">
                   <span className="pl-v2-placed">Placed at</span>
-                  <span className="pl-v2-company">Lifestyle International</span>
+                  <span className={orgLogo("Lifestyle International") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="Lifestyle International" /></span>
                 </div>
               </div>
             </div>
