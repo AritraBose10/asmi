@@ -37,6 +37,7 @@
     "facultyTeaching": "/photos/pages/section-facultyTeaching.jpg",
     "programStudyTour": "/photos/tour/study-2025-03.jpg",
     "absatTestCentre": "/photos/pages/aptitude-test-lab-2026.jpg",
+    "campusNeighbourhood": "/photos/pages/sector-v-skyline.jpg",
     "blogFeature": "/photos/pages/student-project-fair-2026.jpg"
   },
   "facility": {
@@ -57,6 +58,7 @@
     "gallery-9": "/photos/pages/student-project-fair-2026.jpg"
   },
   "building": {
+    "building-1": "/photos/pages/godrej-genesis-exterior.jpg",
     "building-2": "/photos/pages/tiu-entrance-signage-2026.jpg",
     "building-3": "/photos/pages/asmi-orientation-signage-2026.jpg"
   }
