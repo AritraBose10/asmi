@@ -162,27 +162,6 @@ export const PEOPLE: Person[] = [
     linkedin: 'https://www.linkedin.com/in/gautam-majumdar-47300a7',
   },
   {
-    slug: 'sanjay-saha',
-    name: 'Dr. Sanjay Saha',
-    mono: 'SS',
-    role: 'Professor & In-charge of Academic Affairs',
-    org: 'ASMi Business School',
-    kind: 'faculty',
-    short: 'IIT Kanpur Ph.D. Leads academic affairs, with a focus on industrial organization and business policy.',
-    bio: [
-      'Professor and In-charge of Academic Affairs at ASMi Business School. He holds a Ph.D. from IIT Kanpur.',
-      'He leads academic affairs at the school, fostering excellence in industrial organization and business policy.',
-    ],
-    expertise: ['Industrial Organization', 'Business Policy', 'Academic Affairs'],
-    focus: [
-      'Academic affairs and programme delivery',
-      'Industrial organization',
-      'Business policy',
-    ],
-    teaches: ['Industrial Organization', 'Business Policy'],
-    linkedin: 'https://www.linkedin.com/in/dr-sanjay-saha-284581249',
-  },
-  {
     slug: 'bhumita-bhattacharyya',
     name: 'Bhumita Bhattacharyya',
     mono: 'BB',
