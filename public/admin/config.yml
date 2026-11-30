@@ -347,6 +347,7 @@ collections:
         - { label: "Intern: Raunak Mukhopadhyay, East India Pharmaceutical Works", name: "intern-raunak-mukhopadhyay", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
         - { label: "Intern: Subhadeep Bala, eWards (Arjava Group)", name: "intern-subhadeep-bala", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
         - { label: "Intern: Rahul Bose, Jindal Projects & Engineers", name: "intern-rahul-bose", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rajdeep Dey, Jindal Projects & Engineers", name: "intern-rajdeep-dey", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
         - { label: "Intern: Rajdeep Nandan, Bajaj Life Insurance", name: "intern-rajdeep-nandan", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
         - { label: "Intern: Jnui Pradhan, Indorama India", name: "intern-jnui-pradhan", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
         - { label: "Intern: Rohit Pahari, Jindal Projects & Engineers", name: "intern-rohit-pahari", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }

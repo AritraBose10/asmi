@@ -1,9 +1,24 @@
 import CompanyMark from '@/components/CompanyMark';
 import type { Internship } from '@/data/internships';
 
-/** Intern headshot with their organisation's mark as a corner badge; falls back to the mark alone. */
+/** "ZH" from "Zoya Haque"; "S" from "Sudiksha". */
+const initials = (name: string) =>
+  name.replace(/\./g, ' ').split(/\s+/).filter(Boolean).filter((w, i, a) => i === 0 || i === a.length - 1).map((w) => w[0]).join('').toUpperCase();
+
+/**
+ * Intern headshot with their organisation's mark as a corner badge. Without a
+ * headshot, the student's own initials take the photo's place — never the
+ * company's, which read as the student's initial.
+ */
 export default function StudentAvatar({ intern, size = 'md' }: { intern: Internship; size?: 'sm' | 'md' }) {
-  if (!intern.photo) return <CompanyMark name={intern.company} size={size} />;
+  if (!intern.photo) {
+    return (
+      <span className={`st-ava st-ava-${size}`}>
+        <span className="st-ava-mono" aria-hidden="true">{initials(intern.name)}</span>
+        <CompanyMark name={intern.company} size="sm" />
+      </span>
+    );
+  }
   return (
     <span className={`st-ava st-ava-${size}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}

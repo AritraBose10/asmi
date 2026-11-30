@@ -49,6 +49,7 @@ export const INTERNSHIPS: Internship[] = [
   { name: "Raunak Mukhopadhyay", role: "HR Intern", company: "East India Pharmaceutical Works", program: "MBA", domain: "HR" },
   { name: "Subhadeep Bala", role: "Marketing Intern", company: "eWards (Arjava Group)", program: "MBA", domain: "Marketing" },
   { name: "Rahul Bose", role: "Finance Intern", company: "Jindal Projects & Engineers", program: "MBA", domain: "Finance" },
+  { name: "Rajdeep Dey", role: "Marketing Intern", company: "Jindal Projects & Engineers", program: "MBA", domain: "Marketing" },
   { name: "Rajdeep Nandan", role: "Insurance Consultant", company: "Bajaj Life Insurance", program: "MBA", domain: "Sales" },
   { name: "Jnui Pradhan", role: "HR Intern", company: "Indorama India", program: "MBA", domain: "HR" },
   { name: "Sweeta Karmakar", role: "HR Intern", company: "Jindal Projects & Engineers", program: "MBA", domain: "HR" },
@@ -129,10 +130,24 @@ export const COMPANY_LOGOS: Record<string, string> = {
   "Baazar Kolkata": '/logos/companies/baazar-kolkata.png',
   "Fest5 International Film Festival": '/logos/companies/fest5.png',
   "Rupam Jewellers": '/logos/companies/rupam-jewellers.png',
+  "Archetive Visuals": '/logos/companies/archetive-visuals.png',
+  "Cerkle": '/logos/companies/cerkle.png',
+  "CrispCo": '/logos/companies/crispco.svg',
+  "ALSOL": '/logos/companies/alsol.png',
+  "Thump Service & Solutions": '/logos/companies/thump-service-solutions.png',
+  "East India Pharmaceutical Works": '/logos/companies/east-india-pharmaceutical.png',
+  "Jindal Projects & Engineers": '/logos/companies/jindal-projects-engineers.png',
+  "King Sports Management": '/logos/companies/king-sports-management.png',
+  "Kulti Madad Foundation": '/logos/companies/kulti-madad-foundation.png',
+  "Vedricx Global": '/logos/companies/vedricx-global.png',
+  "S'Decor": '/logos/companies/s-decor.png',
+  "SDLS Logistics": '/logos/companies/sdls-logistics.png',
+  "Deep Furniture": '/logos/companies/deep-furniture.png',
+  "Eureka": '/logos/companies/eureka.svg',
 };
 
 /** Wordmark-only logos: drawn on a wider plate so the name stays legible. */
-export const WIDE_LOGOS = new Set(['/logos/companies/tata-steel.svg', '/logos/companies/indorama.svg', '/logos/companies/edominer.png', '/logos/companies/ewards.png', '/logos/companies/baazar-kolkata.png', '/logos/companies/fest5.png', '/logos/companies/rupam-jewellers.png']);
+export const WIDE_LOGOS = new Set(['/logos/companies/tata-steel.svg', '/logos/companies/indorama.svg', '/logos/companies/edominer.png', '/logos/companies/ewards.png', '/logos/companies/baazar-kolkata.png', '/logos/companies/fest5.png', '/logos/companies/rupam-jewellers.png', '/logos/companies/archetive-visuals.png', '/logos/companies/east-india-pharmaceutical.png', '/logos/companies/jindal-projects-engineers.png', '/logos/companies/sdls-logistics.png', '/logos/companies/eureka.svg']);
 
 /** Organisations ranked by number of interns, then name. */
 export const INTERN_COMPANIES = Object.entries(
