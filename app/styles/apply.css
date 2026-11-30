@@ -1,5 +1,8 @@
 /* ── Apply Now page ── */
-.apply-sec { background: var(--gray-50); padding-top: 0; }
+.apply-sec { background: var(--gray-50); padding-top: 0; display: flow-root; }
+/* flow-root stops the layout's negative margin collapsing through the section:
+   without it the whole grey section moved up and covered the hero's bottom edge,
+   so the cards sat flush on the boundary instead of overlapping the hero. */
 /* Compact hero so the form is visible on arrival; the card overlaps it. */
 .apply-top .page-hero { min-height: 0; padding: 104px 0 120px; }
 .apply-top .ph-title { font-size: clamp(2rem, 4.5vw, 3.2rem); }
@@ -23,6 +26,9 @@
   color: var(--white);
   overflow: hidden;
   isolation: isolate;
+  /* Its top half sits on the dark hero: the hairline keeps the card's edge visible there. */
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: var(--shadow-lg);
 }
 .apply-aside::before {
   content: '';
@@ -128,6 +134,9 @@
   border-radius: var(--r-md);
   transition: border-color var(--t-fast), background var(--t-fast), box-shadow var(--t-med) var(--ease-out);
 }
+.ap-form input:not([type='checkbox']), .ap-form select { height: 50px; }
+/* Same height for text, date and select fields so rows line up (date inputs are taller by default). */
+.ap-form input[type='date'] { line-height: 1; }
 .ap-form textarea { resize: vertical; min-height: 96px; line-height: 1.55; }
 .ap-form select { appearance: none; -webkit-appearance: none; padding-right: 42px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23555' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
