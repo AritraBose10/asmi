@@ -11,6 +11,7 @@ export const ORGS: Record<string, string> = {
   'google-cloud': 'Google Cloud',
   aicte: 'AICTE',
   ugc: 'UGC',
+  tig: 'Techno India Group',
   tiu: 'Techno India University',
   inti: 'INTI International University',
   ey: 'EY',

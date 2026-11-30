@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { HERO, SECTION, photoSrc } from '@/data/photos';
 import { BRAND } from '@/data/brand';
 import OrgName from '@/components/OrgName';
+import { orgLogo } from '@/data/logos';
 import { PLACED, TESTIMONIALS } from '@/data/site';
 import { PEOPLE } from '@/data/people';
 import { getProgram } from '@/data/programs';
@@ -137,6 +138,7 @@ export default function Home() {
           />
           <div className="duo-grid">
             <article className="duo-card reveal-up">
+              {orgLogo('Techno India Group') && <img src={orgLogo('Techno India Group')} alt="Techno India Group" className="duo-logo" loading="lazy" />}
               <p className="section-eyebrow">TIG</p>
               <h3>Techno India Group</h3>
               <p>
@@ -145,6 +147,7 @@ export default function Home() {
               </p>
             </article>
             <article className="duo-card reveal-up" data-delay={100}>
+              {orgLogo('Techno India University') && <img src={orgLogo('Techno India University')} alt="Techno India University, West Bengal" className="duo-logo" loading="lazy" />}
               <p className="section-eyebrow">TIU</p>
               <h3>Techno India University, West Bengal</h3>
               <p>
@@ -170,6 +173,7 @@ export default function Home() {
               skills. I welcome students from all sectors to experience their academics with Techno India Group.
             </blockquote>
             <figcaption className="quote-author">
+              <div className="quote-headshot"><Avatar list={PEOPLE} name="Prof. Dr. Goutam Roychowdhury" mono="GR" /></div>
               <div>
                 <strong>Prof. Goutam Roychowdhury</strong>
                 <span>Chairman, Techno India Group · Chancellor, Techno India University</span>

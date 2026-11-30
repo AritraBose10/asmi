@@ -2431,3 +2431,7 @@ a.pill-link:hover { border-color: var(--gold); color: var(--black); background: 
 .feature-icon .icon-img { width: 22px; height: 22px; object-fit: contain; }
 .speaker-mono img, .acc-mono img { width: 100%; height: 100%; object-fit: cover; }
 .acc-mono img { object-fit: contain; padding: 6px; background: #fff; }
+
+.duo-logo { display: block; height: 56px; width: auto; max-width: 220px; object-fit: contain; margin-bottom: 18px; }
+.quote-headshot { width: 56px; height: 56px; flex-shrink: 0; border-radius: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; background: var(--gray-100); font-size: 0.78rem; font-weight: 800; }
+.quote-headshot img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
