@@ -203,7 +203,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
               <TickList items={[
                 'Industry sessions at INTI International University',
                 'Royal Selangor pewter factory tour',
-                'Barleys Chocolate factory visit',
+                'Beryl’s Chocolate factory visit',
                 'Cultural heritage site fieldwork',
               ]} />
               <Link href="/study-tour" className="link-cta">About the study tour <Arrow /></Link>

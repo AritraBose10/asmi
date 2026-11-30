@@ -1710,8 +1710,9 @@ a.pill-link:hover { border-color: var(--gold); color: var(--black); background: 
 /* Heights per slot type */
 .tour-hero       { min-height: 340px; }
 .tour-portrait   { min-height: 340px; }
-.tour-strip      { min-height: 200px; }
-.tour-accent-wide { min-height: 160px; }
+.tour-strip      { min-height: 260px; }
+.tour-accent-wide { min-height: 320px; }
+.tour-photo-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
 
 /* Placeholder fill */
 .tour-photo-fill {

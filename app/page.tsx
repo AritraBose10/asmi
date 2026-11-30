@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { HERO, SECTION, photoSrc } from '@/data/photos';
+import { HERO, SECTION, TOUR_SLIDES, photoSrc } from '@/data/photos';
 import { BRAND } from '@/data/brand';
 import OrgName from '@/components/OrgName';
 import { orgLogo } from '@/data/logos';
@@ -631,7 +631,12 @@ export default function Home() {
       {/* STUDY TOUR — IMMERSIVE BANNER */}
       <section className="st-immersive">
         <div className="st-bg-wrap">
-          <img src={photoSrc(SECTION.homeStudyTour)} alt="International Study Tour Malaysia" loading="lazy" className="st-bg-img lazy" />
+          {/* Three tour photos slide past in a loop; the first is repeated at the end so the wrap is seamless. */}
+          <div className="st-slides" style={{ ['--n' as string]: TOUR_SLIDES.length }}>
+            {[...TOUR_SLIDES, TOUR_SLIDES[0]].map((s, i) => (
+              <img key={i} src={photoSrc(s)} alt={i < TOUR_SLIDES.length ? s.alt : ''} aria-hidden={i === TOUR_SLIDES.length || undefined} loading="lazy" className="st-bg-img" />
+            ))}
+          </div>
           <div className="st-bg-overlay"></div>
         </div>
 
@@ -666,7 +671,7 @@ export default function Home() {
                 </div>
                 <div>
                   <strong>Factory Tours</strong>
-                  <p>Royal Selangor & Barleys — real ops</p>
+                  <p>Royal Selangor & Beryl’s — real ops</p>
                 </div>
               </div>
             </div>

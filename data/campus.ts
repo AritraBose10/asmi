@@ -290,7 +290,7 @@ export const EVENTS: CampusEvent[] = [
       { label: 'Duration', value: '10 days' },
       { label: 'Cohorts', value: 'MBA \u00b7 EMBA (compact)' },
     ],
-    highlights: ['Industry sessions at INTI International University', 'Royal Selangor pewter factory tour', 'Barleys Chocolate factory visit', 'Cultural heritage fieldwork'],
+    highlights: ['Industry sessions at INTI International University', 'Royal Selangor pewter factory tour', 'Beryl’s Chocolate factory visit', 'Cultural heritage fieldwork'],
   },
 
   // ── Industry ──────────────────────────────────────────────────────────

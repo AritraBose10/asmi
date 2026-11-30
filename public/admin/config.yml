@@ -466,7 +466,6 @@ collections:
           collapsed: true
           fields:
             - { label: "homeAbout: ASMi students and faculty in conversation on campus", name: "homeAbout", widget: image, required: false, hint: "Candid, warm, people-first. Lands beside the About ASMi copy. Landscape. 1900px." }
-            - { label: "homeStudyTour: The ASMi cohort during the Malaysia study tour", name: "homeStudyTour", widget: image, required: false, hint: "Landscape. 1900px." }
             - { label: "mbaClassroom: An MBA case discussion at ASMi Business School", name: "mbaClassroom", widget: image, required: false, hint: "Landscape. 1900px." }
             - { label: "bbaLab: BBA students working in the analytics lab", name: "bbaLab", widget: image, required: false, hint: "Landscape. 1900px." }
             - { label: "embaWeekend: Executive MBA participants in a weekend module", name: "embaWeekend", widget: image, required: false, hint: "Landscape. 1900px." }
@@ -511,6 +510,25 @@ collections:
             - { label: "Godrej Genesis, Sector V", name: "building-1", widget: image, required: false, hint: "16:10. 1600px." }
             - { label: "Techno India University", name: "building-2", widget: image, required: false, hint: "16:10. 1600px." }
             - { label: "Entrance, 15th floor", name: "building-3", widget: image, required: false, hint: "16:10. 1600px." }
+        - label: "Home: study tour slideshow"
+          name: "tourSlides"
+          widget: object
+          collapsed: true
+          fields:
+            - { label: "Slide 1: The ASMi cohort with the Annual Study Tour 2024 banner in Malaysia", name: "slide-1", widget: image, required: false, hint: "Landscape 4:3 or wider, 1600px. Slides behind the study tour copy on the homepage. Built-in until replaced: /photos/tour/tour-group.jpg" }
+            - { label: "Slide 2: The ASMi cohort at INTI International University, Malaysia", name: "slide-2", widget: image, required: false, hint: "Landscape 4:3 or wider, 1600px. Slides behind the study tour copy on the homepage. Built-in until replaced: /photos/tour/inti-cohort.jpg" }
+            - { label: "Slide 3: The ASMi cohort outside Beryl’s Chocolate factory, Malaysia", name: "slide-3", widget: image, required: false, hint: "Landscape 4:3 or wider, 1600px. Slides behind the study tour copy on the homepage. Built-in until replaced: /photos/tour/beryls-chocolate.jpg" }
+        - label: "Study tour page: 2024 photos"
+          name: "tour2024"
+          widget: object
+          collapsed: true
+          fields:
+            - { label: "Sessions at INTI International University", name: "photo-1", widget: image, required: false, hint: "Wide landscape. 1600px. Built-in until replaced: /photos/tour/inti-cohort.jpg" }
+            - { label: "Annual Study Tour 2024", name: "photo-2", widget: image, required: false, hint: "Portrait. 1600px. Built-in until replaced: /photos/tour/tour-banner.jpg" }
+            - { label: "Beryl’s Chocolate factory visit", name: "photo-3", widget: image, required: false, hint: "Any orientation, cropped to fit. 1600px. Built-in until replaced: /photos/tour/beryls-chocolate.jpg" }
+            - { label: "INTI International University campus", name: "photo-4", widget: image, required: false, hint: "Any orientation, cropped to fit. 1600px. Built-in until replaced: /photos/tour/inti-campus.jpg" }
+            - { label: "Petronas Twin Towers, Kuala Lumpur", name: "photo-5", widget: image, required: false, hint: "Any orientation, cropped to fit. 1600px. Built-in until replaced: /photos/tour/petronas-towers.jpg" }
+            - { label: "The 2024 cohort in Malaysia", name: "photo-6", widget: image, required: false, hint: "Wide landscape. 1600px. Built-in until replaced: /photos/tour/tour-group.jpg" }
   - name: "gallery"
     label: "Gallery"
     files:
@@ -540,11 +558,11 @@ collections:
         - { label: "Campus Life: Business Library & Digital Case Reserve", name: "business-library", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
         - { label: "Campus Life: Student Innovation & Council Lounge", name: "student-lounge", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
         - { label: "Campus Life: MBA Boot Camp, Sundarban", name: "sundarban-bootcamp", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Study Tour: Malaysia International Immersion", name: "malaysia-immersion", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/malaysia-tour.webp" }
-        - { label: "Study Tour: Sessions at INTI International University", name: "inti-university", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Study Tour: Malaysia International Immersion", name: "malaysia-immersion", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /photos/tour/tour-group.jpg" }
+        - { label: "Study Tour: Sessions at INTI International University", name: "inti-university", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /photos/tour/inti-cohort.jpg" }
         - { label: "Study Tour: Royal Selangor Pewter Factory", name: "royal-selangor", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Study Tour: Barleys Chocolate Factory", name: "barleys-chocolate", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Study Tour: Cultural Heritage Fieldwork", name: "heritage-fieldwork", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Study Tour: Beryl’s Chocolate Factory", name: "barleys-chocolate", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /photos/tour/beryls-chocolate.jpg" }
+        - { label: "Study Tour: Cultural Heritage Fieldwork", name: "heritage-fieldwork", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /photos/tour/petronas-towers.jpg" }
   - name: "speakers"
     label: "Speakers"
     files:
@@ -579,7 +597,7 @@ collections:
         fields:
         - { label: "What a ₹20.38 LPA offer actually looks like from the inside", name: "ey-offer-from-the-inside", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/campus-life.webp" }
         - { label: "Why we made Business Analytics the spine of the BBA", name: "analytics-spine-of-the-bba", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/hero-bg.webp" }
-        - { label: "Ten days in Malaysia: what a study tour teaches that a classroom cannot", name: "ten-days-in-malaysia", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/malaysia-tour.webp" }
+        - { label: "Ten days in Malaysia: what a study tour teaches that a classroom cannot", name: "ten-days-in-malaysia", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /photos/tour/inti-cohort.jpg" }
         - { label: "The MBA interview questions nobody prepares for", name: "interview-questions-nobody-prepares-for", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/campus-life.webp" }
         - { label: "ESG is no longer a specialisation — it's a job requirement", name: "esg-is-a-job-requirement", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/malaysia-tour.webp" }
         - { label: "Building a venture while finishing your MBA", name: "building-a-venture-during-your-mba", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/campus-life.webp" }

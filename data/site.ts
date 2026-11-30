@@ -177,7 +177,7 @@ export const CAMPUS_GALLERY: { src?: string; alt?: string; caption: string }[] =
 export const TOUR_GALLERY: { src?: string; alt?: string; caption: string }[] = [
   { caption: 'Campus session at INTI International University' },
   { caption: 'Royal Selangor pewter factory floor' },
-  { caption: 'Barleys Chocolate production line' },
+  { caption: 'Beryl’s Chocolate production line' },
   { caption: 'Cultural heritage fieldwork' },
   { caption: 'The cohort in Kuala Lumpur' },
   { caption: 'Industry panel, INTI' },

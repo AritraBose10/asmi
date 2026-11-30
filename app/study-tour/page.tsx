@@ -3,19 +3,25 @@ import Link from 'next/link';
 import { PageHero, SecHead, CtaBand, FaqBlock, Arrow } from '@/components/Chrome';
 import { FeatureGrid } from '@/components/Icon';
 import { PhotoBand } from '@/components/Photo';
-import { SECTION } from '@/data/photos';
+import { SECTION, TOUR_2024 } from '@/data/photos';
 
 /* ── Editorial photo layout ───────────────────────────────────────────── */
-function TourPhotoBlock({ photos }: { photos: { caption: string; src?: string }[] }) {
-  const card = (p: { caption: string; src?: string }, cls: string, delay = 0) => (
+type TourPhoto = { caption?: string; src?: string; alt?: string };
+function TourPhotoBlock({ photos }: { photos: TourPhoto[] }) {
+  const card = (p: TourPhoto, cls: string, delay = 0) => (
     <figure
       key={p.caption}
       className={`tour-photo-card reveal-up ${cls}`}
       data-delay={delay}
     >
-      <div className="tour-photo-fill">
-        <span className="tour-photo-label">Photo to come</span>
-      </div>
+      {p.src ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={p.src} alt={p.alt ?? p.caption ?? ''} loading="lazy" className="tour-photo-img" />
+      ) : (
+        <div className="tour-photo-fill">
+          <span className="tour-photo-label">Photo to come</span>
+        </div>
+      )}
       <figcaption className="tour-photo-caption">{p.caption}</figcaption>
     </figure>
   );
@@ -38,14 +44,6 @@ function TourPhotoBlock({ photos }: { photos: { caption: string; src?: string }[
   );
 }
 
-const TOUR_2024_PHOTOS = [
-  { caption: 'Sessions at INTI International University' },
-  { caption: 'Royal Selangor Pewter Factory visit' },
-  { caption: 'Barleys Chocolate Factory tour' },
-  { caption: 'Cultural heritage fieldwork, Kuala Lumpur' },
-  { caption: '2024 cohort on campus, INTI University' },
-  { caption: 'Group activity, Malaysia 2024' },
-];
 
 const TOUR_2025_PHOTOS = [
   { caption: 'Global session at Universiti Malaya' },
@@ -84,18 +82,18 @@ export default function StudyTour() {
           <SecHead
             eyebrow="2024 Cohort"
             heading="Malaysia — INTI International University"
-            lead="In 2024, MBA students explored Malaysia, engaging with experts at INTI International University and touring Royal Selangor Pewter and Barleys Chocolate — insightful, inspiring and fun."
+            lead="In 2024, MBA students explored Malaysia, engaging with experts at INTI International University and touring Royal Selangor Pewter and Beryl’s Chocolate — insightful, inspiring and fun."
           />
           <FeatureGrid
             cols={4}
             items={[
               { icon: 'book', title: 'Sessions at INTI International University', desc: 'Engagement with industry experts and global academics on the INTI campus — the academic spine of the 2024 tour.' },
               { icon: 'brief', title: 'Royal Selangor Pewter Factory', desc: 'A working manufacturing floor: craft production, quality systems and how a heritage brand scales globally.' },
-              { icon: 'spark', title: 'Barleys Chocolate Factory', desc: 'Food manufacturing end to end — supply chain, process control and brand storytelling in one visit.' },
+              { icon: 'spark', title: 'Beryl’s Chocolate Factory', desc: 'Food manufacturing end to end — supply chain, process control and brand storytelling in one visit.' },
               { icon: 'globe', title: 'Cultural Heritage Fieldwork', desc: 'Structured visits to heritage sites, reading a market through its culture rather than its spreadsheets.' },
             ]}
           />
-          <TourPhotoBlock photos={TOUR_2024_PHOTOS} />
+          <TourPhotoBlock photos={TOUR_2024} />
         </div>
       </section>
 

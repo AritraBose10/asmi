@@ -244,7 +244,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     tag: 'Global Exposure',
     sub: 'Kuala Lumpur & Selangor',
     caption: 'Ten days with INTI International University — combining industry sessions, factory floor visits, and cultural fieldwork.',
-    image: '/assets/malaysia-tour.webp',
+    image: '/photos/tour/tour-group.jpg',
     mono: 'MY',
     featured: true,
   },
@@ -255,6 +255,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     tag: 'Academic Partner',
     sub: 'Nilai Campus, Malaysia',
     caption: 'Direct engagement with industry practitioners and global academics on the INTI campus — the academic backbone of the tour.',
+    image: '/photos/tour/inti-cohort.jpg',
     mono: 'IU',
   },
   {
@@ -268,11 +269,12 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'barleys-chocolate',
-    title: 'Barleys Chocolate Factory',
+    title: 'Beryl’s Chocolate Factory',
     category: 'Study Tour',
     tag: 'Supply Chain',
     sub: 'Process Engineering & Brand Logistics',
     caption: 'Food manufacturing end to end — inspecting supply chain integrity, cold storage, process control, and retail delivery.',
+    image: '/photos/tour/beryls-chocolate.jpg',
     mono: 'BC',
   },
   {
@@ -282,6 +284,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     tag: 'Fieldwork',
     sub: 'ASEAN Business & Heritage Markets',
     caption: 'Structured fieldwork across Kuala Lumpur, analyzing a regional market through its cultural and consumer practices.',
+    image: '/photos/tour/petronas-towers.jpg',
     mono: 'CF',
   },
 ];

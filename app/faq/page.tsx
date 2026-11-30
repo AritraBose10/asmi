@@ -48,7 +48,7 @@ const GROUPS: { title: string; items: { q: string; a: string }[] }[] = [
     items: [
       { q: 'What is the campus like?', a: 'A vertical campus on the 15th floor of Godrej Genesis in Sector V, with modern classrooms, a business library, an analytics lab, case rooms and student lounge — in the middle of Kolkata’s technology district.' },
       { q: 'Are there extracurricular activities?', a: 'Eight student-led clubs cover finance, marketing, analytics, HR, entrepreneurship, social impact, culture and sport, alongside a year-round events calendar.' },
-      { q: 'What is the international study tour?', a: 'An annual immersion in Malaysia with INTI International University: industry sessions, factory visits including Royal Selangor and Barleys Chocolate, and cultural fieldwork.' },
+      { q: 'What is the international study tour?', a: 'An annual immersion in Malaysia with INTI International University: industry sessions, factory visits including Royal Selangor and Beryl’s Chocolate, and cultural fieldwork.' },
     ],
   },
   {

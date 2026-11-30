@@ -25,7 +25,8 @@ export interface PhotoSlot {
 
 const CAMPUS_STOCK = '/assets/campus-life.webp';
 const HERO_STOCK = '/assets/hero-bg.webp';
-const TOUR_STOCK = '/assets/malaysia-tour.webp';
+// The 2024 study tour in Malaysia (public/photos/tour), standing in wherever a tour photo is needed.
+const TOUR_STOCK = '/photos/tour/tour-group.jpg';
 
 // ── Page hero backgrounds ───────────────────────────────────────────────────
 export const HERO: Record<string, PhotoSlot> = {
@@ -156,7 +157,7 @@ export const SECTION: Record<string, PhotoSlot> = {
 
   // Programme pages (MBA, BBA, Executive MBA)
   programStudyTour: {
-    fallback: TOUR_STOCK,
+    fallback: '/photos/tour/inti-cohort.jpg',
     alt: 'The ASMi cohort on the international study tour in Malaysia',
     brief: 'Study-tour block on every programme page.',
   },
@@ -219,6 +220,24 @@ export const BUILDING_PHOTOS: PhotoSlot[] = [
   { alt: 'The ASMi entrance and signage', caption: 'Entrance, 15th floor' },
 ];
 
+// ── International study tour, Malaysia 2024 (public/photos/tour) ─────────────
+/** Landing page: these slide past in a loop behind the study-tour copy. Landscape only. */
+export const TOUR_SLIDES: PhotoSlot[] = [
+  { src: '/photos/tour/tour-group.jpg', alt: 'The ASMi cohort with the Annual Study Tour 2024 banner in Malaysia' },
+  { src: '/photos/tour/inti-cohort.jpg', alt: 'The ASMi cohort at INTI International University, Malaysia' },
+  { src: '/photos/tour/beryls-chocolate.jpg', alt: 'The ASMi cohort outside Beryl’s Chocolate factory, Malaysia' },
+];
+
+/** /study-tour, 2024 cohort block. Order follows the layout: wide, portrait, three strips, wide accent. */
+export const TOUR_2024: PhotoSlot[] = [
+  { src: '/photos/tour/inti-cohort.jpg', alt: 'The ASMi cohort at INTI International University', caption: 'Sessions at INTI International University' },
+  { src: '/photos/tour/tour-banner.jpg', alt: 'ASMi students with the Annual Study Tour 2024 banner', caption: 'Annual Study Tour 2024' },
+  { src: '/photos/tour/beryls-chocolate.jpg', alt: 'The cohort outside Beryl’s Chocolate factory', caption: 'Beryl’s Chocolate factory visit' },
+  { src: '/photos/tour/inti-campus.jpg', alt: 'Students outside the INTI International University building', caption: 'INTI International University campus' },
+  { src: '/photos/tour/petronas-towers.jpg', alt: 'Students at the Petronas Twin Towers at night', caption: 'Petronas Twin Towers, Kuala Lumpur' },
+  { src: '/photos/tour/tour-group.jpg', alt: 'The full 2024 cohort with the study tour banner', caption: 'The 2024 cohort in Malaysia' },
+];
+
 // ── CMS photos (data/media/pages.json, written by /admin) ───────────────────
 const applyRecord = (group: string, rec: Record<string, PhotoSlot>) =>
   Object.entries(rec).forEach(([key, slot]) => { const v = pageSlot(group, key); if (v) slot.src = v; });
@@ -229,6 +248,8 @@ applyRecord('section', SECTION);
 applyRecord('facility', FACILITIES);
 applyList('campus', 'gallery', CAMPUS_PHOTOS);
 applyList('building', 'building', BUILDING_PHOTOS);
+applyList('tourSlides', 'slide', TOUR_SLIDES);
+applyList('tour2024', 'photo', TOUR_2024);
 
 /** Returns the real photograph if present, else the stock stand-in. */
 export const photoSrc = (slot?: PhotoSlot) => slot?.src ?? slot?.fallback;
