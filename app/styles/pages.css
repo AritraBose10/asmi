@@ -2409,6 +2409,126 @@ a.pill-link:hover { border-color: var(--gold); color: var(--black); background: 
   .about-ring { width: 70%; }
 }
 
+/* ── TIG & TIU + WHY ASMi: same gold-light vocabulary as About and Advantage ──
+   Reuses advLeakPulse / advLeakRays (base.css) and aboutSpin / aboutTwinkle (above),
+   so all four sections share timing, palette and easing. The corner each leak comes
+   from rotates down the page: TIG top-left → About bottom-right → Why bottom-left →
+   Advantage top-right. */
+.tig-tiu, .why-section { position: relative; overflow: hidden; }
+.tig-tiu > .container, .why-section > .container { position: relative; z-index: 1; }
+
+/* Light leaks: the Advantage leak, mirrored into a different corner */
+.adv-leak.tig-leak {
+  right: auto; left: 0;
+  width: min(780px, 72vw); height: min(640px, 70%);
+  transform: scaleX(-1);
+  animation-duration: 9s;
+  animation-delay: -2s;
+}
+.adv-leak.why-leak {
+  top: auto; right: auto; left: 0; bottom: 0;
+  width: min(720px, 70vw); height: min(560px, 80%);
+  transform: scale(-1, -1);
+  animation-duration: 10s;
+  animation-delay: -5s;
+}
+.adv-leak.why-leak::before { animation-duration: 22s; }
+/* Sized to the box (not farthest-corner) so the glow fades out before the box edge
+   instead of being cut off by it mid-section. */
+.adv-leak.tig-leak, .adv-leak.why-leak {
+  background: radial-gradient(ellipse 100% 100% at 100% 0%,
+    rgba(255, 238, 160, 0.95) 0%,
+    rgba(232, 208, 128, 0.6) 18%,
+    rgba(201, 168, 76, 0.28) 42%,
+    rgba(201, 168, 76, 0.08) 68%,
+    transparent 96%);
+}
+
+/* TIG & TIU cards: a light chasing each border, like the About photo frame.
+   The two run half a lap apart so they never line up. */
+.tig-tiu .duo-card { position: relative; }
+.duo-frame {
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(from var(--aboutA),
+    transparent 0deg,
+    transparent 220deg,
+    #c9a84c 270deg,
+    #fff3b0 310deg,
+    #e8d080 330deg,
+    transparent 355deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  filter: drop-shadow(0 0 6px rgba(232, 208, 128, 0.5));
+  pointer-events: none;
+  animation: aboutSpin 9s linear infinite;
+}
+.duo-frame-b { animation-delay: -4.5s; }
+
+/* The chairman's quote mark breathes with the leak */
+.tig-tiu .quote-mark { animation: tigQuoteGlow 8s ease-in-out infinite; }
+@keyframes tigQuoteGlow {
+  0%, 100% { opacity: 0.45; text-shadow: none; }
+  50%      { opacity: 0.85; text-shadow: 0 0 18px rgba(240, 201, 74, 0.55); }
+}
+
+/* Why ASMi stats grid: border light + a gold beam sweeping the numbers */
+.why-grid { position: relative; isolation: isolate; }
+.why-grid::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: conic-gradient(from var(--aboutA),
+    transparent 0deg,
+    transparent 230deg,
+    #c9a84c 280deg,
+    #fff3b0 315deg,
+    #e8d080 335deg,
+    transparent 358deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  pointer-events: none;
+  z-index: 2;
+  animation: aboutSpin 11s linear infinite;
+}
+.why-grid::after {
+  content: '';
+  position: absolute;
+  top: -10%; bottom: -10%; left: -30%;
+  width: 22%;
+  background: linear-gradient(100deg,
+    transparent 0%,
+    rgba(232, 208, 128, 0.22) 30%,
+    rgba(255, 240, 170, 0.5) 50%,
+    rgba(232, 208, 128, 0.22) 70%,
+    transparent 100%);
+  filter: blur(8px);
+  transform: translateX(0) skewX(-16deg);
+  pointer-events: none;
+  z-index: 1;
+  animation: whySweep 11s cubic-bezier(.5,.05,.3,1) 3s infinite;
+}
+@keyframes whySweep {
+  0%   { transform: translateX(0)    skewX(-16deg); opacity: 0; }
+  8%   { opacity: 1; }
+  50%  { transform: translateX(700%) skewX(-16deg); opacity: 1; }
+  58%  { opacity: 0; }
+  100% { transform: translateX(700%) skewX(-16deg); opacity: 0; }
+}
+/* On narrow screens the grid wraps into rows; sweep top-to-bottom feels wrong, so drop it */
+@media (max-width: 760px) { .why-grid::after { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .duo-frame, .why-grid::before, .tig-tiu .quote-mark { animation: none; }
+  .duo-frame, .why-grid::before, .why-grid::after { display: none; }
+}
+
 /* ── Certificate courses: five-module flow ── */
 .steps-flow.steps-5 { grid-template-columns: repeat(5, 1fr); }
 @media (max-width: 1100px) { .steps-flow.steps-5 { grid-template-columns: repeat(3, 1fr); } }

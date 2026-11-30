@@ -129,7 +129,19 @@ export default function Home() {
       </div>
 
       {/* ABOUT TIG & TIU — copy from tnjee.in (Techno India University's own site) */}
-      <section className="sec" id="tig-tiu">
+      <section className="sec tig-tiu" id="tig-tiu">
+        {/* Decorative: top-left light leak + a few sparkles, same vocabulary as About and Advantage. */}
+        <div className="adv-leak tig-leak" aria-hidden="true"></div>
+        <div className="about-sparks tig-sparks" aria-hidden="true">
+          <span className="about-spark" style={{ left: '5%', top: '20%', width: 18, height: 18, animationDelay: '0.2s' }} />
+          <span className="about-spark" style={{ left: '12%', top: '78%', width: 13, height: 13, animationDelay: '1.6s' }} />
+          <span className="about-spark" style={{ left: '27%', top: '8%', width: 15, height: 15, animationDelay: '2.8s' }} />
+          <span className="about-spark" style={{ left: '44%', top: '94%', width: 12, height: 12, animationDelay: '0.9s' }} />
+          <span className="about-spark" style={{ left: '58%', top: '14%', width: 16, height: 16, animationDelay: '3.4s' }} />
+          <span className="about-spark" style={{ left: '74%', top: '70%', width: 14, height: 14, animationDelay: '2.1s' }} />
+          <span className="about-spark" style={{ left: '88%', top: '30%', width: 19, height: 19, animationDelay: '1.2s' }} />
+          <span className="about-spark" style={{ left: '95%', top: '86%', width: 12, height: 12, animationDelay: '3.9s' }} />
+        </div>
         <div className="container">
           <SecHead
             eyebrow="About TIG & TIU"
@@ -138,6 +150,7 @@ export default function Home() {
           />
           <div className="duo-grid">
             <article className="duo-card reveal-up">
+              <span className="duo-frame" aria-hidden="true" />
               {orgLogo('Techno India Group') && <img src={orgLogo('Techno India Group')} alt="Techno India Group" className="duo-logo" loading="lazy" />}
               <p className="section-eyebrow">TIG</p>
               <h3>Techno India Group</h3>
@@ -147,6 +160,7 @@ export default function Home() {
               </p>
             </article>
             <article className="duo-card reveal-up" data-delay={100}>
+              <span className="duo-frame duo-frame-b" aria-hidden="true" />
               {orgLogo('Techno India University') && <img src={orgLogo('Techno India University')} alt="Techno India University, West Bengal" className="duo-logo" loading="lazy" />}
               <p className="section-eyebrow">TIU</p>
               <h3>Techno India University, West Bengal</h3>
@@ -270,6 +284,8 @@ export default function Home() {
 
       {/* WHY ASMI — STATS */}
       <section className="why-section" id="why">
+        {/* Decorative: bottom-left light leak; the stats grid gets a border light and a shine sweep in CSS. */}
+        <div className="adv-leak why-leak" aria-hidden="true"></div>
         <div className="section-divider-animated">
           <div className="divider-line"></div>
           <div className="divider-dot"></div>
