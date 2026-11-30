@@ -951,7 +951,8 @@ body.cursor-hover .cursor-ring {
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   margin-top: 48px;
-  align-items: start;
+  /* Every card in a row takes the tallest card's height; the CTA is pinned to the bottom. */
+  align-items: stretch;
 }
 
 .pg-card {
