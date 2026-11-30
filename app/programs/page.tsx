@@ -42,7 +42,7 @@ export default function ProgramsIndex() {
                   <img src={assetSrc(p.image)} alt={p.name} className="pg-card-img" />
                   <div className="pg-card-shade" />
                   <span className="pg-type">{p.code}</span>
-                  <span className={`pg-badge${p.badge === 'Flagship' ? ' flagship' : ''}`}>{p.badge}</span>
+                  {p.badge && <span className={`pg-badge${p.badge === 'Flagship' ? ' flagship' : ''}`}>{p.badge}</span>}
                 </div>
                 <div className="pg-card-body">
                   <span className="pg-duration">{p.facts[0].value} · {p.facts[1].value}</span>

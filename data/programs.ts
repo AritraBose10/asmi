@@ -13,7 +13,7 @@ export interface Program {
   code: string;
   name: string;
   titleHtml: string;
-  badge: string;
+  badge?: string;
   eyebrow: string;
   heroTheme: 'ph-dark' | 'ph-deep' | 'ph-gold';
   image: string;
@@ -96,7 +96,6 @@ export const PROGRAMS: Program[] = [
     code: '1-Year MBA',
     name: 'One-Year MBA',
     titleHtml: 'One-Year<br /><em>MBA</em>',
-    badge: 'NEP 4+1',
     eyebrow: 'For Four-Year Graduates',
     heroTheme: 'ph-deep',
     image: 'campus-life.webp',
@@ -119,7 +118,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Natural Pathway', value: 'ASMi BBA graduates' },
       { label: 'Intake', value: 'Batch 2026' },
     ],
-    tags: ['NEP 4+1', 'HR', 'Marketing', 'FinTech'],
+    tags: ['1 Year', 'HR', 'Marketing', 'FinTech'],
     highlights: [
       'Same 8 specializations as the two-year MBA',
       'One year for four-year graduates, under NEP 2020',

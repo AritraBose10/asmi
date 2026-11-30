@@ -705,14 +705,13 @@ export default function Home() {
                 <img src={assetSrc(getProgram('mba-1-year')!.image)} alt="One-Year MBA Program" className="pg-card-img" />
                 <div className="pg-card-shade"></div>
                 <span className="pg-type">MBA</span>
-                <span className="pg-badge">NEP 4+1</span>
               </div>
               <div className="pg-card-body">
                 <span className="pg-duration">1 Year · Full Time</span>
                 <h3 className="pg-card-title">One-Year MBA</h3>
                 <p className="pg-card-desc">For graduates of a four-year undergraduate degree. Finish a four-year BBA and your MBA takes one year. Same eight specializations, AICTE-approved, admission through ABSAT.</p>
                 <div className="pg-tags">
-                  <span>NEP 4+1</span><span>8 Specializations</span><span>AICTE</span>
+                  <span>1 Year</span><span>8 Specializations</span><span>AICTE</span>
                 </div>
                 <div className="pg-reveal">
                   <ul className="pg-points">
