@@ -5,7 +5,11 @@
     "mba": "/photos/pages/hero-mba.jpg",
     "faculty": "/photos/pages/hero-faculty.jpg",
     "events": "/photos/pages/hero-events.jpg",
-    "gallery": "/photos/pages/hero-gallery.jpg"
+    "gallery": "/photos/pages/hero-gallery.jpg",
+    "study-tour": "/photos/tour/study-2025-01.jpg",
+    "campus-life": "/photos/campus/campus-event-08.jpg",
+    "apply": "/photos/campus/campus-event-01.jpg",
+    "forum": "/photos/campus/campus-event-04.jpg"
   },
   "section": {
     "homeStudyTour": "/photos/pages/section-homeStudyTour.jpg",
@@ -14,7 +18,8 @@
     "bbaLab": "/photos/pages/section-bbaLab.jpg",
     "homeAbout": "/photos/pages/section-homeAbout.jpg",
     "placementsRecruiters": "/photos/pages/section-placementsRecruiters.jpg",
-    "facultyTeaching": "/photos/pages/section-facultyTeaching.jpg"
+    "facultyTeaching": "/photos/pages/section-facultyTeaching.jpg",
+    "programStudyTour": "/photos/tour/study-2025-03.jpg"
   },
   "facility": {
     "caseRooms": "/photos/pages/facility-caseRooms.jpg",
