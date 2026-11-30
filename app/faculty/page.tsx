@@ -85,7 +85,7 @@ export default function FacultyIndex() {
           <SecHead
             eyebrow="Industry Connect"
             heading="Mentors from<br />the field"
-            lead="Twelve practising CXOs, founders and industry leaders who mentor students through their programme — not as guest speakers, but as a standing bench."
+            lead="50+ practising CXOs, founders and industry leaders who mentor students through their programme — not as guest speakers, but as a standing bench."
           />
           <div className="mentor-grid">
             {MENTORS.map((p, i) => (
