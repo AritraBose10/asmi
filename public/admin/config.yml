@@ -332,6 +332,98 @@ collections:
         - { label: "Testimonial: Shreejita Bhattacharya, MBA · 2023–25", name: "testimonial-shreejita-bhattacharya", widget: image, required: false, hint: "Square or 4:5. 800px on the long edge." }
         - { label: "Testimonial: Aurguna Das, MBA · 2023–25", name: "testimonial-aurguna-das", widget: image, required: false, hint: "Square or 4:5. 800px on the long edge." }
         - { label: "Testimonial: Ashcharya Kumar Gautam, MBA · 2023–25", name: "testimonial-ashcharya-kumar-gautam", widget: image, required: false, hint: "Square or 4:5. 800px on the long edge." }
+        - { label: "Intern: Ishani Das, Bajaj Life Insurance", name: "intern-ishani-das", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rahul Chowdhury, Bajaj Life Insurance", name: "intern-rahul-chowdhury", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sneha Bera, ALSOL", name: "intern-sneha-bera", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Subhradeep Sinha, Agarwal Sangria & Co.", name: "intern-subhradeep-sinha", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Udita Roy, eDominer", name: "intern-udita-roy", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Zara Rakhshaan, ITC Hotels", name: "intern-zara-rakhshaan", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Pousalee Guha, Leaadrax", name: "intern-pousalee-guha", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rukan Ahmad, Fest5 International Film Festival", name: "intern-rukan-ahmad", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Aniruddha Chand, Baazar Kolkata", name: "intern-aniruddha-chand", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sohom Banerjee, Bengal Chemicals & Pharmaceuticals", name: "intern-sohom-banerjee", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Chetna Kumari Singh, Bengal Chemicals & Pharmaceuticals", name: "intern-chetna-kumari-singh", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Mousumi Chowdhury, Bengal Chemicals & Pharmaceuticals", name: "intern-mousumi-chowdhury", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Raunak Mukhopadhyay, East India Pharmaceutical Works", name: "intern-raunak-mukhopadhyay", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Subhadeep Bala, eWards (Arjava Group)", name: "intern-subhadeep-bala", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rahul Bose, Jindal Projects & Engineers", name: "intern-rahul-bose", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rajdeep Nandan, Bajaj Life Insurance", name: "intern-rajdeep-nandan", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Jnui Pradhan, Indorama India", name: "intern-jnui-pradhan", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rohit Pahari, Jindal Projects & Engineers", name: "intern-rohit-pahari", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sneha Saha, Jindal Projects & Engineers", name: "intern-sneha-saha", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Soumajit Roy, King Sports Management", name: "intern-soumajit-roy", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rudra Pratap Singh, GAO Tek", name: "intern-rudra-pratap-singh", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Ayush Shaw, Gupta Enclave", name: "intern-ayush-shaw", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sohela Mitra, Cubic Jobs", name: "intern-sohela-mitra", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Anusha Chhetri, Cubic Jobs", name: "intern-anusha-chhetri", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sajit Aktar, Bajaj Life Insurance", name: "intern-sajit-aktar", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Adila Muskan, Bajaj Life Insurance", name: "intern-adila-muskan", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Debaranjan Das, Bajaj Life Insurance", name: "intern-debaranjan-das", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Chandni Biswas, E-Intellisense", name: "intern-chandni-biswas", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Pallabi Mondal, Saroj Gupta Cancer Centre & Research Institute", name: "intern-pallabi-mondal", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rimjhim Poddar, E-Intellisense", name: "intern-rimjhim-poddar", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sayan Mondal, Kulti Madad Foundation", name: "intern-sayan-mondal", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Subhajit Dalui, Haldia Engineering Company", name: "intern-subhajit-dalui", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Deepanwita Basak, Learning Beyond Boundaries", name: "intern-deepanwita-basak", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Pritam Nath, Skayy Realltyy", name: "intern-pritam-nath", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sarjil Zaheed, Learning Beyond Boundaries", name: "intern-sarjil-zaheed", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Anisha Saha, GAO Tek", name: "intern-anisha-saha", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Biswadeep Basak, Vedricx Global", name: "intern-biswadeep-basak", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Mrinmoy Maity, Haldia Engineering Company", name: "intern-mrinmoy-maity", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sarthak Kumar Mitra, East India Pharmaceutical Works", name: "intern-sarthak-kumar-mitra", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Ariyan Mehamood, E-Intellisense", name: "intern-ariyan-mehamood", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Debnath Das, Gyaan Kars Technologies", name: "intern-debnath-das", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Neezar Hossain, E-Intellisense", name: "intern-neezar-hossain", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Md Masud, E-Intellisense", name: "intern-md-masud", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Aniket Kumar Shaw, Learning Beyond Boundaries", name: "intern-aniket-kumar-shaw", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Ankit Singh, E-Intellisense", name: "intern-ankit-singh", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Asmita Paul, Arindam & Associates, Chartered Accountants", name: "intern-asmita-paul", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Esha Karmakar, GAO Tek", name: "intern-esha-karmakar", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Jatin Kumar Ray, Learning Beyond Boundaries", name: "intern-jatin-kumar-ray", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Md Shanawaz, Seema Enterprises", name: "intern-md-shanawaz", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Md Javed Ansari, Learning Beyond Boundaries", name: "intern-md-javed-ansari", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Md Ramiz Hossain Shah, S'Decor", name: "intern-md-ramiz-hossain-shah", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rajiv Kumar, Bajaj Life Insurance", name: "intern-rajiv-kumar", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Rajiv Mahapatra, Haldia Engineering Company", name: "intern-rajiv-mahapatra", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sinjini Ghoshal, Jindal Projects & Engineers", name: "intern-sinjini-ghoshal", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Soumodeep Bhattacharya, Jindal Projects & Engineers", name: "intern-soumodeep-bhattacharya", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Suraj Jana, Kulti Madad Foundation", name: "intern-suraj-jana", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Yogita, Eureka", name: "intern-yogita", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sankalita Paul, GAO Tek", name: "intern-sankalita-paul", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Liza Panday, Learning Beyond Boundaries", name: "intern-liza-panday", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Olivia Roy, Learning Beyond Boundaries", name: "intern-olivia-roy", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Simon Paul, GAO Tek", name: "intern-simon-paul", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Md Kazim, Brill Rooms", name: "intern-md-kazim", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Ridhima Jaiswal, Bengal Chemicals & Pharmaceuticals", name: "intern-ridhima-jaiswal", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Shan Biswas, Unessa Foundation", name: "intern-shan-biswas", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Diti Mondal, 3 Skills", name: "intern-diti-mondal", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Shabber Khan, Analytics Career Connect", name: "intern-shabber-khan", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sudiksha, Archetive Visuals", name: "intern-sudiksha", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Suvam Chatterjee, Archetive Visuals", name: "intern-suvam-chatterjee", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Tushar Kumar Agarwal, Archetive Visuals", name: "intern-tushar-kumar-agarwal", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Shresthata Mukherjee, Archetive Visuals", name: "intern-shresthata-mukherjee", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Zoya Haque, Cerkle", name: "intern-zoya-haque", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Shaurya Sikdar Mathew, Cerkle", name: "intern-shaurya-sikdar-mathew", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Arati Jaiswal, CrispCo", name: "intern-arati-jaiswal", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Mayukhmallya Ghosh, Fest5 International Film Festival", name: "intern-mayukhmallya-ghosh", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Samya Sengupta, Fest5 International Film Festival", name: "intern-samya-sengupta", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Kalishankar Mondal, Fest5 International Film Festival", name: "intern-kalishankar-mondal", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Dipmala Dey, ITC Integrated Business Services", name: "intern-dipmala-dey", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sneha Ghosh, JSN & Technologies", name: "intern-sneha-ghosh", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Aditya Kumar, Paradox Innovator", name: "intern-aditya-kumar", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Anindya Sundar Jana, Rupam Jewellers", name: "intern-anindya-sundar-jana", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Ayushi Sarkar, Tata Steel", name: "intern-ayushi-sarkar", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Aman Mishra, Thump Service & Solutions", name: "intern-aman-mishra", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Aayushi Singh, Axis Max Life Insurance", name: "intern-aayushi-singh", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Aditya, Thunder Motors", name: "intern-aditya", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sweeta Karmakar, Jindal Projects & Engineers", name: "intern-sweeta-karmakar", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Anirban Kundu, GAO Tek", name: "intern-anirban-kundu", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Ayush Kumar Gupta, Saroj Gupta Cancer Centre & Research Institute", name: "intern-ayush-kumar-gupta", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Raima Khatun, E-Intellisense", name: "intern-raima-khatun", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Raima Chakraborty, Karco Industries", name: "intern-raima-chakraborty", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: S. Rohit, Haldia Engineering Company", name: "intern-s-rohit", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Sanjana Bhanja, SDLS Logistics", name: "intern-sanjana-bhanja", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
+        - { label: "Intern: Shibabrata Saha, Deep Furniture", name: "intern-shibabrata-saha", widget: image, required: false, hint: "Square headshot, face centred. 480px or larger." }
   - name: "pages"
     label: "Pages, heroes & campus"
     files:

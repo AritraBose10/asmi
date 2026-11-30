@@ -5,7 +5,10 @@
  * deliberately left out. Logos live in /public/logos/companies — a company with no `logo`
  * renders as a monogram tile. Edit by hand freely; nothing regenerates this file.
  */
-export type Internship = { name: string; role: string; company: string; program: 'MBA' | 'BBA'; domain: string };
+import { MEDIA, applyPhotos, slugify } from './media';
+
+/** `photo` comes from data/media/students.json (key `intern-<name-slug>`), editable in the CMS. */
+export type Internship = { name: string; role: string; company: string; program: 'MBA' | 'BBA'; domain: string; photo?: string };
 
 export const INTERNSHIPS: Internship[] = [
   { name: "Md Kazim", role: "Operations Manager", company: "Brill Rooms", program: "BBA", domain: "Operations" },
@@ -101,6 +104,9 @@ export const INTERNSHIPS: Internship[] = [
   { name: "Olivia Roy", role: "Finance Intern", company: "Learning Beyond Boundaries", program: "MBA", domain: "Finance" },
   { name: "Simon Paul", role: "Marketing Intern", company: "GAO Tek", program: "MBA", domain: "Marketing" },
 ];
+applyPhotos(INTERNSHIPS, MEDIA.students, (i) => `intern-${slugify(i.name)}`);
+// Interns with a headshot first, so the homepage reel and the list lead with faces (sort is stable).
+INTERNSHIPS.sort((a, b) => Number(!!b.photo) - Number(!!a.photo));
 
 /** Logo per organisation (only where an official logo could be sourced). */
 export const COMPANY_LOGOS: Record<string, string> = {

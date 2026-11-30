@@ -272,3 +272,25 @@
 .co-mark-md.is-wide { width: 96px; }
 .co-mark-sm.is-wide { width: 64px; }
 .pl-st-chip .co-mark.is-wide { border-radius: var(--r-full); }
+
+/* ── Intern headshot with organisation badge ── */
+.st-ava { position: relative; flex-shrink: 0; display: inline-block; }
+.st-ava > img { display: block; border-radius: 50%; object-fit: cover; background: var(--gray-100); }
+.st-ava-md { width: 52px; height: 52px; }
+.st-ava-md > img { width: 52px; height: 52px; }
+.st-ava-sm { width: 40px; height: 40px; }
+.st-ava-sm > img { width: 40px; height: 40px; }
+.st-ava .co-mark {
+  position: absolute;
+  right: -4px; bottom: -4px;
+  width: 22px; height: 22px;
+  border-radius: 6px;
+  font-size: 0.5rem;
+  border: 1.5px solid var(--white);
+  box-shadow: var(--shadow-sm);
+}
+.st-ava .co-mark img { padding: 2px; }
+.st-ava .co-mark.is-wide { width: 34px; }
+.st-ava-sm .co-mark { width: 18px; height: 18px; right: -3px; bottom: -3px; font-size: 0.45rem; }
+.st-ava-sm .co-mark.is-wide { width: 28px; }
+.pl-st-chip .st-ava .co-mark { border-radius: 5px; border-color: #1a1a1a; }

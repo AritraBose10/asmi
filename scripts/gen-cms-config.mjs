@@ -69,6 +69,7 @@ const { PEOPLE } = data('people.ts');
 const { CLUBS, EVENTS } = data('campus.ts');
 const { SPECIALIZATIONS, PROGRAMS } = data('programs.ts');
 const { PLACED, TESTIMONIALS } = data('site.ts');
+const { INTERNSHIPS } = data('internships.ts');
 const { GALLERY_ITEMS } = data('gallery.ts');
 const { HERO, SECTION, FACILITIES, CAMPUS_PHOTOS, BUILDING_PHOTOS } = data('photos.ts');
 const { POSTS } = data('posts.ts');
@@ -89,7 +90,8 @@ const specs = flat(SPECIALIZATIONS.map((s) => [s.slug, s.name, '16:7 banner. 190
 const progs = flat(PROGRAMS.map((p) => [p.slug, p.name, 'Landscape, about 16:9. 1600px on the long edge. Shown on the home and programs pages.']));
 const students =
   flat(PLACED.map((p) => [`placed-${slugify(p.name)}`, `Placed: ${p.name}, ${p.company}`, 'Square or 4:5. 800px on the long edge.'])) +
-  flat(TESTIMONIALS.map((t) => [`testimonial-${slugify(t.name)}`, `Testimonial: ${t.name}, ${t.batch}`, 'Square or 4:5. 800px on the long edge.']));
+  flat(TESTIMONIALS.map((t) => [`testimonial-${slugify(t.name)}`, `Testimonial: ${t.name}, ${t.batch}`, 'Square or 4:5. 800px on the long edge.'])) +
+  flat(INTERNSHIPS.map((i) => [`intern-${slugify(i.name)}`, `Intern: ${i.name}, ${i.company}`, 'Square headshot, face centred. 480px or larger.']));
 
 const gallery = flat(GALLERY_ITEMS.map((g) => [g.id, `${g.category}: ${g.title}`, '16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card.' + now(g.image)]));
 

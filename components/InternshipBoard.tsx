@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'react';
 import { INTERNSHIPS, INTERN_COMPANIES, INTERN_DOMAINS } from '@/data/internships';
 import CompanyMark from '@/components/CompanyMark';
+import StudentAvatar from '@/components/StudentAvatar';
 
 const PAGE = 12;
 const LOGO_PREVIEW = 15;
@@ -83,7 +84,7 @@ export default function InternshipBoard() {
       <ul className="ib-list">
         {shown.map((i) => (
           <li className="ib-row" key={`${i.name}-${i.company}`}>
-            <CompanyMark name={i.company} />
+            <StudentAvatar intern={i} />
             <div className="ib-row-text">
               <strong>{i.name}</strong>
               <span>{i.role}</span>
