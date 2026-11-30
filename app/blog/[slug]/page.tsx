@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { assetSrc } from '@/data/media';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { POSTS, getPost, relatedPosts } from '@/data/posts';
@@ -25,7 +26,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     <>
       <section className="page-hero ph-dark article-hero">
         <div className="ph-media">
-          <img src={`/assets/${post.image}`} alt={post.title} />
+          <img src={assetSrc(post.image)} alt={post.title} />
           <div className="ph-media-shade" />
         </div>
         <div className="ph-grain" aria-hidden="true" />

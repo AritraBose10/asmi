@@ -11,6 +11,7 @@ import Icon from '@/components/Icon';
 import AbsatSectionNav from '@/components/AbsatSectionNav';
 import { PhotoBand } from '@/components/Photo';
 import { SECTION, HERO, photoSrc } from '@/data/photos';
+import { BRAND } from '@/data/brand';
 
 const TITLE = 'ABSAT 2027 – ASMi Business School MBA Entrance Test | Dates, Syllabus, Registration';
 const DESC =
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     description: 'One test, two attempts, best score counts. Register for ABSAT 2027.',
     url: ABSAT.canonical,
     siteName: 'ASMi Business School',
-    images: [{ url: '/assets/campus-life.png', width: 1200, height: 630 }],
+    images: [{ url: BRAND.shareImage, width: 1200, height: 630 }],
   },
   twitter: { card: 'summary_large_image' },
 };
@@ -43,7 +44,7 @@ function jsonLd() {
     '@id': 'https://asmibschool.com/#organization',
     name: 'ASMi Business School',
     url: 'https://asmibschool.com/',
-    logo: 'https://asmibschool.com/assets/logo-black.png',
+    logo: new URL(BRAND.logoDark, 'https://asmibschool.com').href,
     telephone: SITE.phoneAlt,
     email: ABSAT.helpdeskEmail ?? SITE.email,
     address: {

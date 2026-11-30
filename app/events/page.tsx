@@ -4,6 +4,7 @@ import { EVENTS, EVENT_TAGS } from '@/data/campus';
 import { SESSIONS, SCHEDULED, DIRECTORY_PERIOD, SPEAKER_ORGS, monogram, speakerDate } from '@/data/speakers';
 import { PageHero, SecHead, CtaBand, Arrow, TickList, Pills } from '@/components/Chrome';
 import Photo from '@/components/Photo';
+import { SECTION, photoSrc } from '@/data/photos';
 import FilterGrid from '@/components/FilterGrid';
 
 export const metadata: Metadata = {
@@ -72,7 +73,7 @@ export default function EventsIndex() {
           <div className="speaker-list">
             {SESSIONS.map((s, i) => (
               <article className="speaker-row reveal-up" data-delay={(i % 4) * 50} key={`${s.name}-${s.date}`}>
-                <div className="speaker-mono">{monogram(s.name)}</div>
+                <div className="speaker-mono">{s.photo ? <img src={s.photo} alt={s.name} loading="lazy" /> : monogram(s.name)}</div>
                 <div className="speaker-row-body">
                   <time className="speaker-when" dateTime={s.date}>{speakerDate(s.date)}</time>
                   <h3>
@@ -113,7 +114,7 @@ export default function EventsIndex() {
           </div>
 
           <h3 className="speaker-sub reveal-up">Organisations represented</h3>
-          <Pills items={SPEAKER_ORGS} />
+          <Pills items={SPEAKER_ORGS} logos />
 
           <div className="sec-foot reveal-up" style={{ marginTop: 32 }}>
             <Link href="/gallery" className="link-cta">
@@ -127,7 +128,7 @@ export default function EventsIndex() {
         <div className="container">
           <div className="split-feature">
             <div className="split-media reveal-up">
-              <img src="/assets/campus-life.webp" alt="MBA Boot Camp" loading="lazy" />
+              <img src={photoSrc(SECTION.eventsBootCamp)} alt={SECTION.eventsBootCamp.alt} loading="lazy" />
             </div>
             <div className="split-body reveal-up" data-delay={100}>
               <p className="section-eyebrow">Flagship</p>

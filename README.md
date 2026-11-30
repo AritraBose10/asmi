@@ -50,3 +50,24 @@ name real people — get sign-off before publishing.
 
 The discussion forum and blog subscribe box are UI only; both tell the user they
 need a backend rather than failing silently.
+
+## Media in the CMS (/admin)
+
+Every image, logo, icon, video and download on the site has a field in the CMS.
+An empty field keeps the built-in file (or the monogram), so uploads can land in
+any order. The form is generated — after adding or renaming records run
+`npm run cms:config`.
+
+| CMS collection | Covers | Saved to |
+|---|---|---|
+| People | leadership, faculty and mentor headshots | `data/media/people.json` |
+| Clubs · Events · Specializations · Programs | card / cover photos, event galleries | `data/media/<name>.json` |
+| Students | placed-student and testimonial photos | `data/media/students.json` |
+| Pages, heroes & campus | page hero backgrounds, section images, facilities, campus + building galleries | `data/media/pages.json` |
+| Gallery | every Gallery page card, including speaker cards | `data/media/gallery.json` |
+| Speakers | headshots in the Events speaker directory | `data/media/speakers.json` |
+| Blog | article cover photos | `data/media/blog.json` |
+| Site & brand | white + dark logo, favicon, social share image, home hero video + poster | `data/media/site.json` |
+| Partner & recruiter logos | replaces names in the partner ticker, logo pills, recruiter lists, accreditation cards | `data/media/logos.json` |
+| Icons | the 12 line icons on feature cards, campus facilities and ABSAT | `data/media/icons.json` |
+| ABSAT downloads | the PDF downloads on /absat | `data/media/downloads.json` |

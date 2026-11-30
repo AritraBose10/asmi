@@ -365,6 +365,7 @@ collections:
             - { label: "faq: The ASMi admissions desk", name: "faq", widget: image, required: false, hint: "16:7, dark or dimmable. 2400px." }
             - { label: "forum: ASMi students talking between sessions", name: "forum", widget: image, required: false, hint: "16:7, dark or dimmable. 2400px." }
             - { label: "citations: The ASMi Business School entrance signage", name: "citations", widget: image, required: false, hint: "16:7, dark or dimmable. 2400px." }
+            - { label: "club: A student club meeting at ASMi Business School", name: "club", widget: image, required: false, hint: "Behind every club page that has no club photo of its own. 16:7, dark or dimmable. 2400px." }
         - label: "Section images"
           name: "section"
           widget: object
@@ -376,6 +377,9 @@ collections:
             - { label: "bbaLab: BBA students working in the analytics lab", name: "bbaLab", widget: image, required: false, hint: "Landscape. 1900px." }
             - { label: "embaWeekend: Executive MBA participants in a weekend module", name: "embaWeekend", widget: image, required: false, hint: "Landscape. 1900px." }
             - { label: "facultyTeaching: An ASMi faculty member teaching", name: "facultyTeaching", widget: image, required: false, hint: "Landscape. 1900px." }
+            - { label: "clubsBeyondCampus: Club activity beyond campus", name: "clubsBeyondCampus", widget: image, required: false, hint: "Clubs page, beside the \"beyond campus\" copy. Portrait-leaning crop works best. Landscape. 1900px." }
+            - { label: "eventsBootCamp: MBA Boot Camp, Sundarban", name: "eventsBootCamp", widget: image, required: false, hint: "Events page, the Flagship: MBA Boot Camp block. Landscape. 1900px." }
+            - { label: "programStudyTour: The ASMi cohort on the international study tour in Malaysia", name: "programStudyTour", widget: image, required: false, hint: "Study-tour block on every programme page. Landscape. 1900px." }
             - { label: "placementsRecruiters: A recruiter session on the ASMi campus", name: "placementsRecruiters", widget: image, required: false, hint: "Landscape. 1900px." }
             - { label: "tourPartner: INTI International University campus, Malaysia", name: "tourPartner", widget: image, required: false, hint: "Landscape. 1900px." }
             - { label: "absatTestCentre: A candidate at a computer-based test station", name: "absatTestCentre", widget: image, required: false, hint: "Landscape. 1900px." }
@@ -422,12 +426,162 @@ collections:
         media_folder: "/public/photos/gallery"
         public_folder: "/photos/gallery"
         fields:
-        - { label: "Campus Life: Tiered Case Discussion Theatres", name: "case-rooms", widget: image, required: false, hint: "16:10 landscape. 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Campus Life: IBM Business Analytics Lab", name: "analytics-lab", widget: image, required: false, hint: "16:10 landscape. 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Campus Life: Business Library & Digital Case Reserve", name: "business-library", widget: image, required: false, hint: "16:10 landscape. 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Campus Life: Student Innovation & Council Lounge", name: "student-lounge", widget: image, required: false, hint: "16:10 landscape. 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Campus Life: MBA Boot Camp, Sundarban", name: "sundarban-bootcamp", widget: image, required: false, hint: "16:10 landscape. 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Study Tour: Sessions at INTI International University", name: "inti-university", widget: image, required: false, hint: "16:10 landscape. 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Study Tour: Royal Selangor Pewter Factory", name: "royal-selangor", widget: image, required: false, hint: "16:10 landscape. 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Study Tour: Barleys Chocolate Factory", name: "barleys-chocolate", widget: image, required: false, hint: "16:10 landscape. 1600px on the long edge. Shown on the Gallery page card." }
-        - { label: "Study Tour: Cultural Heritage Fieldwork", name: "heritage-fieldwork", widget: image, required: false, hint: "16:10 landscape. 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Speakers & Sessions: Samhita Dutta", name: "samhita-dutta", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/samhita-dutta.webp" }
+        - { label: "Speakers & Sessions: Mainak Roy", name: "mainak-roy", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/mainak-roy.webp" }
+        - { label: "Speakers & Sessions: Pilar Parodi Felix", name: "pilar-parodi-felix", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/pilar-parodi-felix.webp" }
+        - { label: "Speakers & Sessions: Prof. Atanu Chaudhuri", name: "atanu-chaudhuri", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/atanu-chaudhuri.webp" }
+        - { label: "Speakers & Sessions: Mr. Reeju Pathak", name: "reeju-pathak", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/reeju-pathak.webp" }
+        - { label: "Speakers & Sessions: CA Rahul Rungta", name: "rahul-rungta", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/rahul-rungta.jpg" }
+        - { label: "Speakers & Sessions: Mr. Aman Bakshi", name: "aman-bakshi", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/aman-bakshi.webp" }
+        - { label: "Speakers & Sessions: Mr. Robin Tyagi", name: "robin-tyagi", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/robin-tyagi.webp" }
+        - { label: "Speakers & Sessions: Neha Mishra", name: "neha-mishra", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/neha-mishra.webp" }
+        - { label: "Speakers & Sessions: CA Nikhil Bajaj", name: "nikhil-bajaj", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/nikhil-bajaj.webp" }
+        - { label: "Speakers & Sessions: Mr. Hritavash Saha", name: "hritavash-saha", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/hritavash-saha.webp" }
+        - { label: "Speakers & Sessions: Kaushik Raha", name: "kaushik-raha", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/kaushik-raha.webp" }
+        - { label: "Speakers & Sessions: Mr. Arindam Tagore", name: "arindam-tagore", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/arindam-tagore.webp" }
+        - { label: "Speakers & Sessions: Dr. Niloy Biswas", name: "niloy-biswas", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/speakers/niloy-biswas.webp" }
+        - { label: "Campus Life: Vertical Campus at Godrej Genesis", name: "campus-overview", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/campus-life.webp" }
+        - { label: "Campus Life: Tiered Case Discussion Theatres", name: "case-rooms", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Campus Life: IBM Business Analytics Lab", name: "analytics-lab", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Campus Life: Business Library & Digital Case Reserve", name: "business-library", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Campus Life: Student Innovation & Council Lounge", name: "student-lounge", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Campus Life: MBA Boot Camp, Sundarban", name: "sundarban-bootcamp", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Study Tour: Malaysia International Immersion", name: "malaysia-immersion", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card. Built-in until replaced: /assets/malaysia-tour.webp" }
+        - { label: "Study Tour: Sessions at INTI International University", name: "inti-university", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Study Tour: Royal Selangor Pewter Factory", name: "royal-selangor", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Study Tour: Barleys Chocolate Factory", name: "barleys-chocolate", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+        - { label: "Study Tour: Cultural Heritage Fieldwork", name: "heritage-fieldwork", widget: image, required: false, hint: "16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card." }
+  - name: "speakers"
+    label: "Speakers"
+    files:
+      - label: "Speaker headshots"
+        name: "speakers"
+        file: "data/media/speakers.json"
+        media_folder: "/public/photos/speakers"
+        public_folder: "/photos/speakers"
+        fields:
+        - { label: "Mainak Roy, Financial Controller, London Borough of Brent, London", name: "mainak-roy", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/mainak-roy.webp" }
+        - { label: "Pilar Parodi Felix, Director, Deauville Green Awards", name: "pilar-parodi-felix", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/pilar-parodi-felix.webp" }
+        - { label: "Prof. Atanu Chaudhuri, Professor of Technology and Operations Management, Durham University Business School, UK", name: "atanu-chaudhuri", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/atanu-chaudhuri.webp" }
+        - { label: "Mr. Reeju Pathak, PGT Teacher, Eklavya Model School, Bankura; Founder, Voice & Verse", name: "reeju-pathak", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/reeju-pathak.webp" }
+        - { label: "CA Rahul Rungta, Chartered Accountant (CA) & CFA", name: "rahul-rungta", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/rahul-rungta.jpg" }
+        - { label: "Mr. Aman Bakshi, Manager, Industrial Engagements & Senior AI & Data Scientist, IBM", name: "aman-bakshi", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/aman-bakshi.webp" }
+        - { label: "Mr. Robin Tyagi, Quality Analyst & Cloud Application Developer, IBM", name: "robin-tyagi", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/robin-tyagi.webp" }
+        - { label: "Samhita Dutta, Head HR & Global Operations, A4 Technologies Solutions Inc., USA", name: "samhita-dutta", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/samhita-dutta.webp" }
+        - { label: "Neha Mishra, LinkedIn Brand Strategist; Co-Founder, InstaInker; Founder, Consult Global", name: "neha-mishra", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/neha-mishra.webp" }
+        - { label: "CA Nikhil Bajaj, Founder & Managing Partner, VSNB & Associates; Co-Founder, InstaInker", name: "nikhil-bajaj", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/nikhil-bajaj.webp" }
+        - { label: "Mr. Hritavash Saha, Growth Marketing Lead, APPSeCONNECT", name: "hritavash-saha", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/hritavash-saha.webp" }
+        - { label: "Mr. Arindam Tagore, Senior Tax Professional & US Enrolled Agent", name: "arindam-tagore", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/arindam-tagore.webp" }
+        - { label: "Dr. Niloy Biswas, Senior Vice President & Group HR Head, EMC Limited", name: "niloy-biswas", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/niloy-biswas.webp" }
+        - { label: "Kaushik Raha, Principal AI Strategist & GTM Specialist, AWS, US", name: "kaushik-raha", widget: image, required: false, hint: "Headshot, square, face centred. 600px. Shown in the Events speaker directory. Built-in until replaced: /assets/speakers/kaushik-raha.webp" }
+  - name: "blog"
+    label: "Blog"
+    files:
+      - label: "Blog cover photos"
+        name: "blog"
+        file: "data/media/blog.json"
+        media_folder: "/public/photos/blog"
+        public_folder: "/photos/blog"
+        fields:
+        - { label: "What a ₹20.38 LPA offer actually looks like from the inside", name: "ey-offer-from-the-inside", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/campus-life.webp" }
+        - { label: "Why we made Business Analytics the spine of the BBA", name: "analytics-spine-of-the-bba", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/hero-bg.webp" }
+        - { label: "Ten days in Malaysia: what a study tour teaches that a classroom cannot", name: "ten-days-in-malaysia", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/malaysia-tour.webp" }
+        - { label: "The MBA interview questions nobody prepares for", name: "interview-questions-nobody-prepares-for", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/campus-life.webp" }
+        - { label: "ESG is no longer a specialisation — it's a job requirement", name: "esg-is-a-job-requirement", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/malaysia-tour.webp" }
+        - { label: "Building a venture while finishing your MBA", name: "building-a-venture-during-your-mba", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/campus-life.webp" }
+        - { label: "Reading a balance sheet the way a recruiter wants you to", name: "reading-a-balance-sheet", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/hero-bg.webp" }
+        - { label: "A week in the life at Godrej Genesis, 15th floor", name: "a-week-at-godrej-genesis", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/campus-life.webp" }
+        - { label: "Your application, read by the person who reads applications", name: "your-application-read-by-admissions", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/hero-bg.webp" }
+        - { label: "Revolutionizing Marketing With The Best Digital Marketing Institutes in Kolkata", name: "digital-marketing-trends-2024", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/hero-bg.webp" }
+        - { label: "The Paradox of Digital Marketing Certifications: Navigating Their True Significance", name: "paradox-of-digital-marketing-certifications", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/blog/team-presentation.jpg" }
+        - { label: "The Ultimate Guide to Becoming a Marketing Manager with Digital Marketing Certification", name: "becoming-a-marketing-manager", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/blog/marketing-manager.jpg" }
+        - { label: "Transform Your Future: Digital Marketing Certification Career Choice", name: "digital-marketing-career-choice", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/blog/career-conversation.jpg" }
+        - { label: "Online vs in-person certification courses: Which one is better for HR professionals?", name: "online-vs-in-person-hr-certification", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/campus-life.webp" }
+        - { label: "Top 5 certification courses for HR professionals in 2023", name: "top-hr-certification-courses", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/blog/hr-workshop.jpg" }
+        - { label: "How to choose the right HR certification course for your career goals?", name: "choosing-the-right-hr-certification", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/hero-bg.webp" }
+        - { label: "The Role of Professional Associations in HR Certification: A Comprehensive Guide", name: "professional-associations-in-hr-certification", widget: image, required: false, hint: "Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article. Built-in until replaced: /assets/campus-life.webp" }
+  - name: "site"
+    label: "Site & brand"
+    files:
+      - label: "Logos, favicon, share image, hero video"
+        name: "site"
+        file: "data/media/site.json"
+        media_folder: "/public/photos/brand"
+        public_folder: "/photos/brand"
+        fields:
+        - { label: "Logo, white (header over photos, footer, loader)", name: "logoLight", widget: image, required: false, hint: "Transparent PNG or SVG, light artwork for dark backgrounds. About 1014×170. Built-in until replaced: /assets/logo-white.png" }
+        - { label: "Logo, dark (header once scrolled)", name: "logoDark", widget: image, required: false, hint: "Transparent PNG or SVG, dark artwork for light backgrounds. About 1014×170. Built-in until replaced: /assets/logo-black.png" }
+        - { label: "Favicon (browser tab icon)", name: "favicon", widget: image, required: false, hint: "Square PNG or SVG, at least 512×512. Built-in until replaced: /assets/logo-black.png" }
+        - { label: "Social share image (link previews)", name: "shareImage", widget: image, required: false, hint: "1200×630 JPG or PNG. Shown when a page is shared on WhatsApp, LinkedIn etc. Built-in until replaced: /assets/campus-life.png" }
+        - { label: "Home hero video", name: "heroVideo", widget: file, required: false, media_folder: "/public/videos", public_folder: "/videos", hint: "MP4 (H.264), muted loop, under 8 MB. Plays behind the homepage headline. Built-in until replaced: /videos/campus-tour.mp4" }
+        - { label: "Home hero video poster", name: "heroPoster", widget: image, required: false, hint: "First frame of the video as a JPG, 1920px wide. Shown while the video loads. Built-in until replaced: /videos/campus-tour-poster.jpg" }
+  - name: "logos"
+    label: "Partner & recruiter logos"
+    files:
+      - label: "Organisation logos"
+        name: "logos"
+        file: "data/media/logos.json"
+        media_folder: "/public/photos/logos"
+        public_folder: "/photos/logos"
+        fields:
+        - { label: "IBM", name: "ibm", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Google Cloud", name: "google-cloud", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "AICTE", name: "aicte", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "UGC", name: "ugc", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Techno India University", name: "tiu", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "INTI International University", name: "inti", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "EY", name: "ey", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "HDFC Bank", name: "hdfc-bank", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "HSBC", name: "hsbc", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "E-Intellisense", name: "e-intellisense", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Lifestyle International", name: "lifestyle", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Coal India", name: "coal-india", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Star Health Insurance", name: "star-health", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Aptech", name: "aptech", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Powercab", name: "powercab", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Times Network", name: "times-network", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "RAM HR Consultancy", name: "ram-hr", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Brandigence", name: "brandigence", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Durham University Business School", name: "durham", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "London Borough of Brent", name: "brent", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Deauville Green Awards", name: "deauville-green-awards", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "AWS", name: "aws", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "EMC Limited", name: "emc", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "APPSeCONNECT", name: "appseconnect", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "A4 Technologies Solutions", name: "a4", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "ICAI", name: "icai", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "VSNB & Associates", name: "vsnb", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+        - { label: "Voice & Verse", name: "voice-and-verse", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
+  - name: "icons"
+    label: "Icons"
+    files:
+      - label: "Feature icons"
+        name: "icons"
+        file: "data/media/icons.json"
+        media_folder: "/public/photos/icons"
+        public_folder: "/photos/icons"
+        fields:
+        - { label: "Icon: target", name: "target", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: chart", name: "chart", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: globe", name: "globe", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: users", name: "users", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: spark", name: "spark", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: brief", name: "brief", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: book", name: "book", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: cloud", name: "cloud", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: clock", name: "clock", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: shield", name: "shield", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: leaf", name: "leaf", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+        - { label: "Icon: mic", name: "mic", widget: image, required: false, hint: "Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT)." }
+  - name: "downloads"
+    label: "ABSAT downloads"
+    files:
+      - label: "ABSAT PDF downloads"
+        name: "downloads"
+        file: "data/media/downloads.json"
+        media_folder: "/public/downloads"
+        public_folder: "/downloads"
+        fields:
+        - { label: "ABSAT 2027 Information Bulletin", name: "absat-2027-information-bulletin", widget: file, required: false, hint: "PDF. Upload to make the ABSAT Downloads link go live; empty shows \"Available soon\"." }
+        - { label: "Detailed syllabus and sample questions", name: "detailed-syllabus-and-sample-questions", widget: file, required: false, hint: "PDF. Upload to make the ABSAT Downloads link go live; empty shows \"Available soon\"." }
+        - { label: "Remote-proctoring guidelines", name: "remote-proctoring-guidelines", widget: file, required: false, hint: "PDF. Upload to make the ABSAT Downloads link go live; empty shows \"Available soon\"." }

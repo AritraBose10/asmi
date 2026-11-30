@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { CLUBS } from '@/data/campus';
 import { PageHero, SecHead, CtaBand, Arrow, Pills, TickList } from '@/components/Chrome';
 import Photo from '@/components/Photo';
+import { SECTION, photoSrc } from '@/data/photos';
 
 export const metadata: Metadata = {
   title: 'Student Clubs & Societies',
@@ -64,7 +65,7 @@ export default function ClubsIndex() {
         <div className="container">
           <div className="split-feature flip">
             <div className="split-media reveal-up">
-              <img src="/assets/malaysia-tour.webp" alt="Club activity beyond campus" loading="lazy" />
+              <img src={photoSrc(SECTION.clubsBeyondCampus)} alt={SECTION.clubsBeyondCampus.alt} loading="lazy" />
             </div>
             <div className="split-body reveal-up" data-delay={100}>
               <p className="section-eyebrow">Beyond Campus</p>

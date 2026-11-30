@@ -1,3 +1,4 @@
+import { MEDIA, cms, slugify } from "./media";
 /**
  * ABSAT 2027 — content for /absat
  *
@@ -234,6 +235,12 @@ export const DOWNLOADS: Download[] = [
     note: 'Live for registered candidates',
   },
 ];
+
+// Files uploaded in the CMS (/admin → ABSAT downloads) fill in the link.
+for (const d of DOWNLOADS) {
+  const v = cms(MEDIA.downloads, slugify(d.title));
+  if (v) d.href = v;
+}
 
 /** Reverse-chronological. Move to a CMS collection when one exists (spec §2.13). */
 export const NOTICES: { date: string | null; text: string }[] = [

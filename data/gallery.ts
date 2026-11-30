@@ -286,8 +286,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
 ];
 
-// Cards with no built-in image can be given one from the CMS (data/media/gallery.json).
+// Any card's photo can be set or replaced from the CMS (data/media/gallery.json).
 for (const it of GALLERY_ITEMS) {
   const v = MEDIA.gallery[it.id];
-  if (!it.image && typeof v === 'string' && v.startsWith('/')) it.image = v;
+  if (typeof v === 'string' && v.startsWith('/')) it.image = v;
 }

@@ -84,6 +84,11 @@ export const HERO: Record<string, PhotoSlot> = {
   faq: { fallback: CAMPUS_STOCK, alt: 'The ASMi admissions desk' },
   forum: { fallback: CAMPUS_STOCK, alt: 'ASMi students talking between sessions' },
   citations: { fallback: CAMPUS_STOCK, alt: 'The ASMi Business School entrance signage' },
+  club: {
+    fallback: CAMPUS_STOCK,
+    alt: 'A student club meeting at ASMi Business School',
+    brief: 'Behind every club page that has no club photo of its own.',
+  },
 };
 
 // ── Section images, page by page ────────────────────────────────────────────
@@ -132,6 +137,27 @@ export const SECTION: Record<string, PhotoSlot> = {
   facultyTeaching: {
     alt: 'An ASMi faculty member teaching',
     caption: 'Interactive, participatory, built on live cases',
+  },
+
+  // Clubs
+  clubsBeyondCampus: {
+    fallback: TOUR_STOCK,
+    alt: 'Club activity beyond campus',
+    brief: 'Clubs page, beside the "beyond campus" copy. Portrait-leaning crop works best.',
+  },
+
+  // Events
+  eventsBootCamp: {
+    fallback: CAMPUS_STOCK,
+    alt: 'MBA Boot Camp, Sundarban',
+    brief: 'Events page, the Flagship: MBA Boot Camp block.',
+  },
+
+  // Programme pages (MBA, BBA, Executive MBA)
+  programStudyTour: {
+    fallback: TOUR_STOCK,
+    alt: 'The ASMi cohort on the international study tour in Malaysia',
+    brief: 'Study-tour block on every programme page.',
   },
 
   // Placements

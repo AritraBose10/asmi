@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { BRAND } from '@/data/brand';
 import { usePathname } from 'next/navigation';
 
 /**
@@ -150,7 +151,7 @@ export default function Loader() {
       <div className="loader-content">
         <div className="loader-logo-wrap">
           <img
-            src="/assets/logo-white.png"
+            src={BRAND.logoLight}
             alt="ASMi Business School · Techno India University"
             className="loader-logo-img"
             width={1014}

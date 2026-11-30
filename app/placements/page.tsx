@@ -42,7 +42,7 @@ export default function Placements() {
             note={`Source: ${PLACEMENT_STATS.source}`}
           />
           <SecHead eyebrow="Recruiters" heading="Organisations that hire from ASMi" />
-          <Pills items={RECRUITERS} />
+          <Pills items={RECRUITERS} logos />
           <div className="table-wrap reveal-up">
             <table className="data-table">
               <caption>Featured placements — 2023–25 batch</caption>

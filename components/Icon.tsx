@@ -1,6 +1,8 @@
 import Photo from '@/components/Photo';
 import type { PhotoSlot } from '@/data/photos';
-const PATHS: Record<string, React.ReactNode> = {
+import { MEDIA, cms } from '@/data/media';
+/** Built-in line icons. Each can be replaced by an upload in the CMS (/admin → Icons). */
+export const PATHS: Record<string, React.ReactNode> = {
   target: <><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1.5" /></>,
   chart: <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />,
   globe: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 4 5.6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-5.6-4-9s1.5-6.3 4-9z" /></>,
@@ -16,6 +18,8 @@ const PATHS: Record<string, React.ReactNode> = {
 };
 
 export default function Icon({ name }: { name: string }) {
+  const custom = cms(MEDIA.icons, name);
+  if (custom) return <img src={custom} alt="" aria-hidden="true" className="icon-img" loading="lazy" />;
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       {PATHS[name] ?? PATHS.spark}

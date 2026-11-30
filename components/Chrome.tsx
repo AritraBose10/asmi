@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { SITE } from '@/data/site';
 import { HERO, photoSrc, type PhotoSlot } from '@/data/photos';
+import { BRAND } from '@/data/brand';
+import OrgName from '@/components/OrgName';
 import { PROGRAMS } from '@/data/programs';
 
 export const Arrow = ({ size = 16 }: { size?: number }) => (
@@ -179,7 +181,7 @@ export function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <div className="footer-logo">
-              <img src="/assets/logo-white.png" alt="ASMi Business School · Techno India University" width={1014} height={170} />
+              <img src={BRAND.logoLight} alt="ASMi Business School · Techno India University" width={1014} height={170} />
             </div>
             <p>
               &ldquo;ASMI&rdquo; — Sanskrit for &ldquo;I am.&rdquo; Symbolizing self-belief, identity, and
@@ -250,9 +252,10 @@ export function Footer() {
 }
 
 // ── Small shared pieces ────────────────────────────────────────────────────
-export const Pills = ({ items, tight = false }: { items: string[]; tight?: boolean }) => (
+/** `logos`: show an organisation's CMS logo in place of its name, when one is uploaded. */
+export const Pills = ({ items, tight = false, logos = false }: { items: string[]; tight?: boolean; logos?: boolean }) => (
   <div className={`pill-row${tight ? ' tight' : ''}`}>
-    {items.map((p) => <span className="pill" key={p}>{p}</span>)}
+    {items.map((p) => <span className="pill" key={p}>{logos ? <OrgName name={p} /> : p}</span>)}
   </div>
 );
 

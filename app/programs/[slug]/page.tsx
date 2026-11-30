@@ -9,7 +9,7 @@ import {
 } from '@/components/Chrome';
 import { FeatureGrid } from '@/components/Icon';
 import { PhotoBand } from '@/components/Photo';
-import { SECTION, HERO } from '@/data/photos';
+import { SECTION, HERO, photoSrc } from '@/data/photos';
 
 export function generateStaticParams() {
   return PROGRAMS.map((p) => ({ slug: p.slug }));
@@ -178,7 +178,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
               { value: '12+', label: 'Active Recruiters' },
             ]}
           />
-          <Pills items={RECRUITERS} />
+          <Pills items={RECRUITERS} logos />
           <div className="sec-foot reveal-up">
             <Link href="/placements" className="link-cta">Read the full placement report <Arrow /></Link>
           </div>
@@ -189,7 +189,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
         <div className="container">
           <div className="split-feature">
             <div className="split-media reveal-up">
-              <img src="/assets/malaysia-tour.webp" alt="The ASMi cohort on the international study tour in Malaysia" loading="lazy" />
+              <img src={photoSrc(SECTION.programStudyTour)} alt={SECTION.programStudyTour.alt} loading="lazy" />
             </div>
             <div className="split-body reveal-up" data-delay={100}>
               <p className="section-eyebrow">Global Exposure</p>

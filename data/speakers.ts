@@ -13,6 +13,8 @@
  * `facultySlug` cross-links a speaker who also appears in data/people.ts.
  */
 
+import { MEDIA, cms, slugify } from './media';
+
 export interface Speaker {
   date: string;            // ISO
   name: string;
@@ -137,6 +139,32 @@ export const SCHEDULED: Speaker[] = [
     event: 'Scheduled session',
   },
 ];
+
+/** "mainak-roy" from "Mr. Mainak Roy": the CMS key and photo filename. */
+export const speakerSlug = (name: string) =>
+  slugify(name.split(/\s+/).filter((w) => !/^(mr|mrs|ms|dr|prof|ca)\.?$/i.test(w)).join(' '));
+
+/** Headshots already in public/assets/speakers. A CMS upload replaces them. */
+const BUILT_IN: Record<string, string> = {
+  'aman-bakshi': '/assets/speakers/aman-bakshi.webp',
+  'arindam-tagore': '/assets/speakers/arindam-tagore.webp',
+  'atanu-chaudhuri': '/assets/speakers/atanu-chaudhuri.webp',
+  'hritavash-saha': '/assets/speakers/hritavash-saha.webp',
+  'kaushik-raha': '/assets/speakers/kaushik-raha.webp',
+  'mainak-roy': '/assets/speakers/mainak-roy.webp',
+  'neha-mishra': '/assets/speakers/neha-mishra.webp',
+  'nikhil-bajaj': '/assets/speakers/nikhil-bajaj.webp',
+  'niloy-biswas': '/assets/speakers/niloy-biswas.webp',
+  'pilar-parodi-felix': '/assets/speakers/pilar-parodi-felix.webp',
+  'rahul-rungta': '/assets/speakers/rahul-rungta.jpg',
+  'reeju-pathak': '/assets/speakers/reeju-pathak.webp',
+  'robin-tyagi': '/assets/speakers/robin-tyagi.webp',
+  'samhita-dutta': '/assets/speakers/samhita-dutta.webp',
+};
+for (const s of [...SESSIONS, ...SCHEDULED]) {
+  const k = speakerSlug(s.name);
+  s.photo = cms(MEDIA.speakers, k) ?? s.photo ?? BUILT_IN[k];
+}
 
 /** "MR" from "Mainak Roy", ignoring honorifics. */
 export function monogram(name: string): string {

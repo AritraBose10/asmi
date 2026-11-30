@@ -17,6 +17,12 @@ import events from './media/events.json';
 import programs from './media/programs.json';
 import pages from './media/pages.json';
 import gallery from './media/gallery.json';
+import site from './media/site.json';
+import blog from './media/blog.json';
+import speakers from './media/speakers.json';
+import logos from './media/logos.json';
+import icons from './media/icons.json';
+import downloads from './media/downloads.json';
 
 type Flat = Record<string, string | undefined>;
 type Nested = Record<string, Flat | undefined>;
@@ -45,7 +51,16 @@ export const MEDIA = {
   events: events as unknown as Record<string, { photo?: string; gallery?: string[] } | undefined>,
   pages: pages as unknown as Record<string, Flat | undefined>,
   gallery: gallery as Flat,
+  site: site as Flat,
+  blog: blog as Flat,
+  speakers: speakers as Flat,
+  logos: logos as Flat,
+  icons: icons as Flat,
+  downloads: downloads as Flat,
 };
+
+/** A CMS path from a flat media file, or undefined. */
+export const cms = (map: Flat, key: string) => path(map[key]);
 
 /** CMS path for a page slot, e.g. pageSlot('hero', 'home'). */
 export const pageSlot = (group: string, key: string) => path(MEDIA.pages[group]?.[key]);

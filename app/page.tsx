@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { HERO, SECTION, photoSrc } from '@/data/photos';
+import { BRAND } from '@/data/brand';
+import OrgName from '@/components/OrgName';
 import { PLACED, TESTIMONIALS } from '@/data/site';
 import { PEOPLE } from '@/data/people';
 import { getProgram } from '@/data/programs';
@@ -61,8 +63,8 @@ export default function Home() {
           <video
             className="hero-video"
             id="heroVideo"
-            src="/videos/campus-tour.mp4"
-            poster="/videos/campus-tour-poster.jpg"
+            src={BRAND.heroVideo}
+            poster={BRAND.heroPoster}
             autoPlay
             muted
             loop
@@ -119,7 +121,7 @@ export default function Home() {
           <div className="ticker-inner" id="tickerInner">
             {/* The list is rendered twice so the marquee loops seamlessly. */}
             {[...PARTNER_STRIP, ...PARTNER_STRIP].map((name, i) => (
-              <span className="tick-item" key={`${name}-${i}`}>{name} <span className="tick-dot">●</span></span>
+              <span className="tick-item" key={`${name}-${i}`}><OrgName name={name} /> <span className="tick-dot">●</span></span>
             ))}
           </div>
         </div>
@@ -308,14 +310,14 @@ export default function Home() {
           </div>
           <div className="why-logos-label reveal-up">Trusted by India's leading organizations</div>
           <div className="why-logos reveal-up">
-            <span className="logo-pill">IBM</span>
-            <span className="logo-pill">Google Cloud</span>
-            <span className="logo-pill">EY</span>
-            <span className="logo-pill">HDFC Bank</span>
-            <span className="logo-pill">HSBC</span>
-            <span className="logo-pill">Coal India</span>
-            <span className="logo-pill">Star Health</span>
-            <span className="logo-pill">Aptech</span>
+            <span className="logo-pill"><OrgName name="IBM" /></span>
+            <span className="logo-pill"><OrgName name="Google Cloud" /></span>
+            <span className="logo-pill"><OrgName name="EY" /></span>
+            <span className="logo-pill"><OrgName name="HDFC Bank" /></span>
+            <span className="logo-pill"><OrgName name="HSBC" /></span>
+            <span className="logo-pill"><OrgName name="Coal India" /></span>
+            <span className="logo-pill"><OrgName name="Star Health" /></span>
+            <span className="logo-pill"><OrgName name="Aptech" /></span>
           </div>
         </div>
       </section>
@@ -819,42 +821,42 @@ export default function Home() {
             <div className="pl-rec-label">Our Recruiters</div>
             <div className="pl-rec-track">
               <div className="pl-rec-inner">
-                <span className="pl-rec-item">EY</span>
+                <span className="pl-rec-item"><OrgName name="EY" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">HDFC Bank</span>
+                <span className="pl-rec-item"><OrgName name="HDFC Bank" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">HSBC</span>
+                <span className="pl-rec-item"><OrgName name="HSBC" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">E-Intellisense</span>
+                <span className="pl-rec-item"><OrgName name="E-Intellisense" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">Coal India</span>
+                <span className="pl-rec-item"><OrgName name="Coal India" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">Star Health</span>
+                <span className="pl-rec-item"><OrgName name="Star Health" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">Lifestyle Intl.</span>
+                <span className="pl-rec-item"><OrgName name="Lifestyle Intl." /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">RAM HR</span>
+                <span className="pl-rec-item"><OrgName name="RAM HR" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">Aptech</span>
+                <span className="pl-rec-item"><OrgName name="Aptech" /></span>
                 <span className="pl-rec-dot">◆</span>
                 {/* duplicate for loop */}
-                <span className="pl-rec-item">EY</span>
+                <span className="pl-rec-item"><OrgName name="EY" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">HDFC Bank</span>
+                <span className="pl-rec-item"><OrgName name="HDFC Bank" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">HSBC</span>
+                <span className="pl-rec-item"><OrgName name="HSBC" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">E-Intellisense</span>
+                <span className="pl-rec-item"><OrgName name="E-Intellisense" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">Coal India</span>
+                <span className="pl-rec-item"><OrgName name="Coal India" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">Star Health</span>
+                <span className="pl-rec-item"><OrgName name="Star Health" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">Lifestyle Intl.</span>
+                <span className="pl-rec-item"><OrgName name="Lifestyle Intl." /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">RAM HR</span>
+                <span className="pl-rec-item"><OrgName name="RAM HR" /></span>
                 <span className="pl-rec-dot">◆</span>
-                <span className="pl-rec-item">Aptech</span>
+                <span className="pl-rec-item"><OrgName name="Aptech" /></span>
                 <span className="pl-rec-dot">◆</span>
               </div>
             </div>

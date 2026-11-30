@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { BRAND } from '@/data/brand';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { SITE } from '@/data/site';
@@ -62,14 +63,14 @@ export default function Nav() {
             aria-label="ASMi Business School — Techno India University, home"
           >
             <img
-              src="/assets/logo-white.png"
+              src={BRAND.logoLight}
               alt="ASMi Business School · Techno India University"
               className="logo-img logo-img-light"
               width={1014}
               height={170}
             />
             <img
-              src="/assets/logo-black.png"
+              src={BRAND.logoDark}
               alt=""
               aria-hidden="true"
               className="logo-img logo-img-dark"

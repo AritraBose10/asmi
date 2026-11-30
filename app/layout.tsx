@@ -4,6 +4,7 @@ import Nav from '@/components/Nav';
 import SiteMotion from '@/components/SiteMotion';
 import Loader from '@/components/Loader';
 import { Footer } from '@/components/Chrome';
+import { BRAND } from '@/data/brand';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://asmibschool.com'),
@@ -13,7 +14,8 @@ export const metadata: Metadata = {
   },
   description:
     'ASMi Business School — Best Business School in Kolkata, Eastern India. AICTE-approved MBA, BBA and Executive MBA programmes powered by IBM.',
-  icons: { icon: '/assets/logo-black.png' },
+  icons: { icon: BRAND.favicon },
+  openGraph: { images: [{ url: BRAND.shareImage, width: 1200, height: 630 }] },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

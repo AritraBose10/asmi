@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { PRESS, ACCREDITATIONS, SOURCES } from '@/data/site';
+import { orgLogo } from '@/data/logos';
 import { PageHero, SecHead, CtaBand, Arrow } from '@/components/Chrome';
 
 export const metadata: Metadata = {
@@ -47,7 +48,7 @@ export default function Citations() {
           <div className="acc-grid">
             {ACCREDITATIONS.map((a, i) => (
               <article className="acc-card reveal-up" data-delay={(i % 3) * 60} key={a.title}>
-                <div className="acc-mono">{a.mono}</div>
+                <div className="acc-mono">{orgLogo(a.title) ? <img src={orgLogo(a.title)} alt={a.title} loading="lazy" /> : a.mono}</div>
                 <h3>{a.title}</h3>
                 <p>{a.note}</p>
               </article>

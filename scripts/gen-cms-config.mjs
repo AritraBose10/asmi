@@ -48,9 +48,12 @@ const used = (rec, re) => Object.fromEntries(Object.entries(rec).filter(([k]) =>
 const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const q = (s) => JSON.stringify(String(s)); // JSON strings are valid YAML scalars
 
-const image = (name, label, hint, indent, multiple = false) =>
+const image = (name, label, hint, indent, multiple = false, extra = '') =>
   `${indent}- { label: ${q(label)}, name: ${q(name)}, widget: image, required: false, ` +
-  `${multiple ? 'allow_multiple: true, ' : ''}hint: ${q(hint)} }\n`;
+  `${multiple ? 'allow_multiple: true, ' : ''}${extra}hint: ${q(hint)} }\n`;
+const file = (name, label, hint, indent, extra = '') =>
+  `${indent}- { label: ${q(label)}, name: ${q(name)}, widget: file, required: false, ${extra}hint: ${q(hint)} }\n`;
+const now = (src) => (src ? ` Built-in until replaced: ${src}` : '');
 
 function fileEntry({ name, label, file, folder, fields }) {
   return (
@@ -68,6 +71,14 @@ const { SPECIALIZATIONS, PROGRAMS } = data('programs.ts');
 const { PLACED, TESTIMONIALS } = data('site.ts');
 const { GALLERY_ITEMS } = data('gallery.ts');
 const { HERO, SECTION, FACILITIES, CAMPUS_PHOTOS, BUILDING_PHOTOS } = data('photos.ts');
+const { POSTS } = data('posts.ts');
+const { SESSIONS, SCHEDULED, speakerSlug } = data('speakers.ts');
+const { ORGS } = data('logos.ts');
+const { BRAND_SLOTS } = data('brand.ts');
+const { DOWNLOADS } = data('absat.ts');
+// Icon.tsx is JSX, so read its icon names rather than executing it.
+const ICONS = [...fs.readFileSync(path.join(ROOT, 'components/Icon.tsx'), 'utf8')
+  .split('export const PATHS')[1].split('};')[0].matchAll(/^\s+([a-z]+):\s*</gm)].map((m) => m[1]);
 
 const F = '        ';
 const flat = (rows) => rows.map(([n, l, h]) => image(n, l, h, F)).join('');
@@ -80,7 +91,19 @@ const students =
   flat(PLACED.map((p) => [`placed-${slugify(p.name)}`, `Placed: ${p.name}, ${p.company}`, 'Square or 4:5. 800px on the long edge.'])) +
   flat(TESTIMONIALS.map((t) => [`testimonial-${slugify(t.name)}`, `Testimonial: ${t.name}, ${t.batch}`, 'Square or 4:5. 800px on the long edge.']));
 
-const gallery = flat(GALLERY_ITEMS.filter((g) => !g.image).map((g) => [g.id, `${g.category}: ${g.title}`, '16:10 landscape. 1600px on the long edge. Shown on the Gallery page card.']));
+const gallery = flat(GALLERY_ITEMS.map((g) => [g.id, `${g.category}: ${g.title}`, '16:10 landscape (square crop for speakers). 1600px on the long edge. Shown on the Gallery page card.' + now(g.image)]));
+
+const brand = Object.entries(BRAND_SLOTS).map(([k, s]) =>
+  k === 'heroVideo'
+    ? file(k, s.label, s.hint + now(s.default), F, 'media_folder: "/public/videos", public_folder: "/videos", ')
+    : image(k, s.label, s.hint + now(s.default), F)).join('');
+const blog = flat(POSTS.map((p) => [p.slug, p.title, 'Cover photo, 16:9 landscape. 1600px on the long edge. Shown on the blog list and the article.' + now(p.image.startsWith('/') ? p.image : '/assets/' + p.image)]));
+const seen = new Set();
+const speakers = flat([...SESSIONS, ...SCHEDULED].filter((s) => !seen.has(speakerSlug(s.name)) && seen.add(speakerSlug(s.name)))
+  .map((s) => [speakerSlug(s.name), `${s.name}, ${s.designation}${s.org ? ', ' + s.org : ''}`, 'Headshot, square, face centred. 600px. Shown in the Events speaker directory.' + now(s.photo)]));
+const logos = flat(Object.entries(ORGS).map(([k, n]) => [k, n, 'Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards.']));
+const icons = flat(ICONS.map((n) => [n, `Icon: ${n}`, 'Square SVG or PNG on a transparent background, single colour. Replaces the built-in line icon everywhere it is used (feature cards, campus facilities, ABSAT).']));
+const downloads = DOWNLOADS.filter((d) => d.kind === 'PDF').map((d) => file(slugify(d.title), d.title, 'PDF. Upload to make the ABSAT Downloads link go live; empty shows "Available soon".', F)).join('');
 
 const events = EVENTS.map(
   (e) =>
@@ -118,7 +141,8 @@ media_folder: public/photos
 public_folder: /photos
 
 collections:
-${collection('people', 'People', fileEntry({ name: 'people', label: 'People photos', file: 'data/media/people.json', folder: 'people', fields: people }))}${collection('clubs', 'Clubs', fileEntry({ name: 'clubs', label: 'Club photos', file: 'data/media/clubs.json', folder: 'clubs', fields: clubs }))}${collection('events', 'Events', fileEntry({ name: 'events', label: 'Event photos', file: 'data/media/events.json', folder: 'events', fields: events }))}${collection('specializations', 'Specializations', fileEntry({ name: 'specializations', label: 'Specialization photos', file: 'data/media/specializations.json', folder: 'specializations', fields: specs }))}${collection('programs', 'Programs', fileEntry({ name: 'programs', label: 'Program card photos', file: 'data/media/programs.json', folder: 'programs', fields: progs }))}${collection('students', 'Students', fileEntry({ name: 'students', label: 'Student photos', file: 'data/media/students.json', folder: 'students', fields: students }))}${collection('pages', 'Pages, heroes & campus', fileEntry({ name: 'pages', label: 'Page photos', file: 'data/media/pages.json', folder: 'pages', fields: pages }))}${collection('gallery', 'Gallery', fileEntry({ name: 'gallery', label: 'Gallery card photos', file: 'data/media/gallery.json', folder: 'gallery', fields: gallery }))}`;
+${collection('people', 'People', fileEntry({ name: 'people', label: 'People photos', file: 'data/media/people.json', folder: 'people', fields: people }))}${collection('clubs', 'Clubs', fileEntry({ name: 'clubs', label: 'Club photos', file: 'data/media/clubs.json', folder: 'clubs', fields: clubs }))}${collection('events', 'Events', fileEntry({ name: 'events', label: 'Event photos', file: 'data/media/events.json', folder: 'events', fields: events }))}${collection('specializations', 'Specializations', fileEntry({ name: 'specializations', label: 'Specialization photos', file: 'data/media/specializations.json', folder: 'specializations', fields: specs }))}${collection('programs', 'Programs', fileEntry({ name: 'programs', label: 'Program card photos', file: 'data/media/programs.json', folder: 'programs', fields: progs }))}${collection('students', 'Students', fileEntry({ name: 'students', label: 'Student photos', file: 'data/media/students.json', folder: 'students', fields: students }))}${collection('pages', 'Pages, heroes & campus', fileEntry({ name: 'pages', label: 'Page photos', file: 'data/media/pages.json', folder: 'pages', fields: pages }))}${collection('gallery', 'Gallery', fileEntry({ name: 'gallery', label: 'Gallery card photos', file: 'data/media/gallery.json', folder: 'gallery', fields: gallery }))}${collection('speakers', 'Speakers', fileEntry({ name: 'speakers', label: 'Speaker headshots', file: 'data/media/speakers.json', folder: 'speakers', fields: speakers }))}${collection('blog', 'Blog', fileEntry({ name: 'blog', label: 'Blog cover photos', file: 'data/media/blog.json', folder: 'blog', fields: blog }))}${collection('site', 'Site & brand', fileEntry({ name: 'site', label: 'Logos, favicon, share image, hero video', file: 'data/media/site.json', folder: 'brand', fields: brand }))}${collection('logos', 'Partner & recruiter logos', fileEntry({ name: 'logos', label: 'Organisation logos', file: 'data/media/logos.json', folder: 'logos', fields: logos }))}${collection('icons', 'Icons', fileEntry({ name: 'icons', label: 'Feature icons', file: 'data/media/icons.json', folder: 'icons', fields: icons }))}${collection('downloads', 'ABSAT downloads', fileEntry({ name: 'downloads', label: 'ABSAT PDF downloads', file: 'data/media/downloads.json', folder: 'downloads', fields: downloads }).replace('/public/photos/downloads', '/public/downloads').replace('"/photos/downloads"', '"/downloads"'))}`;
 
 fs.writeFileSync(path.join(ROOT, 'public/admin/config.yml'), yml);
+console.log(`config.yml: ${GALLERY_ITEMS.length} gallery cards, ${seen.size} speakers, ${POSTS.length} blog posts, ${Object.keys(BRAND_SLOTS).length} brand slots, ${Object.keys(ORGS).length} logos, ${ICONS.length} icons, ${DOWNLOADS.filter((d) => d.kind === 'PDF').length} downloads`);
 console.log(`config.yml: ${PEOPLE.length} people, ${CLUBS.length} clubs, ${EVENTS.length} events, ${SPECIALIZATIONS.length} specializations, ${PLACED.length + TESTIMONIALS.length} students, ${Object.keys(HERO).length + Object.keys(SECTION).length + Object.keys(FACILITIES).length + CAMPUS_PHOTOS.length + BUILDING_PHOTOS.length} page slots`);
