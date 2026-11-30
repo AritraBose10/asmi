@@ -472,12 +472,12 @@ export default function Home() {
               <div className="wstat-sub">2023–25 batch</div>
             </div>
             <div className="why-stat reveal-up" data-delay="240">
-              <div className="wstat-num" data-counter data-target="12" data-suffix="+" data-decimals="0">0+</div>
+              <div className="wstat-num" data-counter data-target="20" data-suffix="+" data-decimals="0">0+</div>
               <div className="wstat-label">Expert Faculty</div>
               <div className="wstat-sub">Industry veterans</div>
             </div>
             <div className="why-stat reveal-up" data-delay="320">
-              <div className="wstat-num" data-counter data-target="12" data-suffix="+" data-decimals="0">0+</div>
+              <div className="wstat-num" data-counter data-target="50" data-suffix="+" data-decimals="0">0+</div>
               <div className="wstat-label">Industry Mentors</div>
               <div className="wstat-sub">CXOs &amp; founders</div>
             </div>
@@ -1105,7 +1105,7 @@ export default function Home() {
             <div className="fac-stage-right">
               <p className="fac-stage-desc">IIT &amp; IIM alumni, CXOs, and industry veterans bringing decades of real-world expertise to the classroom.</p>
               <div className="fac-stage-badge">
-                <span className="fac-stage-num">12+</span>
+                <span className="fac-stage-num">20+</span>
                 <span className="fac-stage-label">Expert Faculty</span>
               </div>
             </div>
@@ -1159,7 +1159,7 @@ export default function Home() {
               <h3 className="fac-mt-heading">Mentors from <em>the field</em></h3>
             </div>
             <div className="fac-mt-header-right">
-              <span className="fac-mt-count">12<span>+</span></span>
+              <span className="fac-mt-count">50<span>+</span></span>
               <p className="fac-mt-desc">CXOs, founders, and industry leaders guide the next generation of business professionals.</p>
             </div>
           </div>
