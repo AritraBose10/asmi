@@ -20,6 +20,142 @@ const Avatar = ({ list, name, mono }: { list: { name: string; photo?: string }[]
   return src ? <img src={src} alt={name} loading="lazy" /> : <>{mono}</>;
 };
 
+/** 'Learn from industry leaders' — from ASMi_Meet_Our_Mentors_With_Image_Links.docx. Photos resolve by name via PEOPLE. */
+const HOME_FACULTY = [
+  {
+    "slug": "gautam-majumdar",
+    "name": "Dr. Gautam Majumdar",
+    "mono": "GM",
+    "role": "Pro Vice-Chancellor (Academics), TIU",
+    "blurb": "Ph.D., Jadavpur · Former VC, MAKAUT. Academic leadership and institutional development.",
+    "tags": [
+      "Academia",
+      "Institutions"
+    ]
+  },
+  {
+    "slug": "kaustav-majumdar",
+    "name": "Kaustav Majumdar",
+    "mono": "KM",
+    "role": "Chief Mentor",
+    "blurb": "Mentors students in leadership, strategic thinking and innovation.",
+    "tags": [
+      "Leadership",
+      "Strategy"
+    ]
+  },
+  {
+    "slug": "rituraj-brahmachari",
+    "name": "Rituraj Brahmachari",
+    "mono": "RB",
+    "role": "Business Development, Sales & Marketing",
+    "blurb": "Former VP, Times of India (Times Network). Commercial strategy and market development.",
+    "tags": [
+      "Sales",
+      "Marketing"
+    ]
+  },
+  {
+    "slug": "rahul-rungta",
+    "name": "Rahul Rungta",
+    "mono": "RR",
+    "role": "CMO, E-Intellisense",
+    "blurb": "Founder, Edge24x7. Finance and entrepreneurial thinking.",
+    "tags": [
+      "Finance",
+      "Entrepreneurship"
+    ]
+  },
+  {
+    "slug": "geeta-tolia",
+    "name": "Geeta Tolia",
+    "mono": "GT",
+    "role": "Independent Director, Divgi TorqTransfer",
+    "blurb": "Director, ScArt LiVE · Co-Founder, Gravitech. Enterprise development and leadership.",
+    "tags": [
+      "Leadership",
+      "Business Solutions"
+    ]
+  },
+  {
+    "slug": "sanghamitra-dhar",
+    "name": "Sanghamitra Dhar",
+    "mono": "SD",
+    "role": "CHRO & LinkedIn Growth Expert",
+    "blurb": "HR Instructor, ILS Network. People management and career development.",
+    "tags": [
+      "HR",
+      "LinkedIn"
+    ]
+  },
+  {
+    "slug": "kausik-mitra",
+    "name": "Kausik Mitra",
+    "mono": "KM",
+    "role": "CPRO, Eastern Railway",
+    "blurb": "Organisational communication and public relations practice.",
+    "tags": [
+      "PR",
+      "Communication"
+    ]
+  },
+  {
+    "slug": "manta-dey",
+    "name": "Dr. Manta Dey",
+    "mono": "MD",
+    "role": "Associate Professor, Finance",
+    "blurb": "Connects academic concepts with practical business analysis.",
+    "tags": [
+      "Finance",
+      "Applied Learning"
+    ]
+  },
+  {
+    "slug": "ruchi-agarwal",
+    "name": "Ruchi Agarwal",
+    "mono": "RA",
+    "role": "Certified Financial Planner",
+    "blurb": "Finance SME · PGDFP-WM Faculty. Financial planning and wealth management.",
+    "tags": [
+      "Finance",
+      "Wealth Mgmt"
+    ]
+  },
+  {
+    "slug": "govind-kumar-rai",
+    "name": "Govind Kumar Rai",
+    "mono": "GR",
+    "role": "Deputy Manager, Coal India Limited",
+    "blurb": "Practical industry experience and strategic perspectives.",
+    "tags": [
+      "Industry Insights",
+      "Strategy"
+    ]
+  },
+  {
+    "slug": "soumyadeep-chakraborty",
+    "name": "Soumyadeep Chakraborty",
+    "mono": "SC",
+    "role": "Director & Chief Digital Officer",
+    "blurb": "Ex-Big Four · IIM Bangalore. Technology-led growth and digital change.",
+    "tags": [
+      "Digital",
+      "Growth"
+    ]
+  },
+  {
+    "slug": "sritama-dey-saha",
+    "name": "Dr. Sritama Dey Saha",
+    "mono": "SD",
+    "role": "Associate Professor, HR",
+    "blurb": "Connects classroom concepts with industry perspectives and analytical development.",
+    "tags": [
+      "HR",
+      "Applied Learning"
+    ]
+  }
+];
+
 export const metadata: Metadata = {
   title: 'ASMi Business School | Best Business School in Kolkata',
   description:
@@ -314,7 +450,7 @@ export default function Home() {
               <div className="wstat-sub">2023–25 batch</div>
             </div>
             <div className="why-stat reveal-up" data-delay="240">
-              <div className="wstat-num" data-counter data-target="20" data-suffix="+" data-decimals="0">0+</div>
+              <div className="wstat-num" data-counter data-target="12" data-suffix="+" data-decimals="0">0+</div>
               <div className="wstat-label">Expert Faculty</div>
               <div className="wstat-sub">Industry veterans</div>
             </div>
@@ -948,7 +1084,7 @@ export default function Home() {
             <div className="fac-stage-right">
               <p className="fac-stage-desc">IIT &amp; IIM alumni, CXOs, and industry veterans bringing decades of real-world expertise to the classroom.</p>
               <div className="fac-stage-badge">
-                <span className="fac-stage-num">20+</span>
+                <span className="fac-stage-num">12+</span>
                 <span className="fac-stage-label">Expert Faculty</span>
               </div>
             </div>
@@ -957,205 +1093,31 @@ export default function Home() {
           {/* 3D Flip Card Grid */}
           <div className="fac-flip-grid">
 
-            {/* Card 01 */}
-            <div className="fac-flip-wrap reveal-up" data-delay="0">
-              <div className="fac-flip-inner">
-                <div className="fac-flip-front">
-                  <span className="fac-flip-num">01</span>
-                  <div className="fac-flip-monogram"><Avatar list={PEOPLE} name="Dr. Gautam Majumdar" mono="GM" /></div>
-                  <div className="fac-flip-front-info">
-                    <h4>Dr. Gautam Majumdar</h4>
-                    <span>Pro Vice-Chancellor, TIU</span>
+            {HOME_FACULTY.map((p, i) => (
+              <div key={p.slug} className="fac-flip-wrap reveal-up" data-delay={(i % 4) * 80}>
+                <div className="fac-flip-inner">
+                  <div className="fac-flip-front">
+                    <span className="fac-flip-num">{String(i + 1).padStart(2, '0')}</span>
+                    <div className="fac-flip-monogram"><Avatar list={PEOPLE} name={p.name} mono={p.mono} /></div>
+                    <div className="fac-flip-front-info">
+                      <h4>{p.name}</h4>
+                      <span>{p.role}</span>
+                    </div>
+                    <div className="fac-flip-hint">Hover to reveal ↗</div>
                   </div>
-                  <div className="fac-flip-hint">Hover to reveal ↗</div>
-                </div>
-                <div className="fac-flip-back">
-                  <span className="fac-flip-back-num">01</span>
-                  <div className="fac-flip-back-content">
-                    <div className="fac-flip-back-monogram"><Avatar list={PEOPLE} name="Dr. Gautam Majumdar" mono="GM" /></div>
-                    <h4>Dr. Gautam Majumdar</h4>
-                    <span className="fac-flip-back-role">Pro Vice-Chancellor, TIU</span>
-                    <p>Ph.D., Jadavpur · Former VC, MAKAUT. Bringing extensive academic excellence and engineering insights.</p>
-                    <div className="fac-flip-tags"><span>Academia</span><span>Engineering</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 02 */}
-            <div className="fac-flip-wrap reveal-up" data-delay="80">
-              <div className="fac-flip-inner">
-                <div className="fac-flip-front">
-                  <span className="fac-flip-num">02</span>
-                  <div className="fac-flip-monogram"><Avatar list={PEOPLE} name="Kaustav Majumdar" mono="KM" /></div>
-                  <div className="fac-flip-front-info">
-                    <h4>Kaustav Majumdar</h4>
-                    <span>Chief Mentor</span>
-                  </div>
-                  <div className="fac-flip-hint">Hover to reveal ↗</div>
-                </div>
-                <div className="fac-flip-back">
-                  <span className="fac-flip-back-num">02</span>
-                  <div className="fac-flip-back-content">
-                    <div className="fac-flip-back-monogram"><Avatar list={PEOPLE} name="Kaustav Majumdar" mono="KM" /></div>
-                    <h4>Kaustav Majumdar</h4>
-                    <span className="fac-flip-back-role">Chief Mentor</span>
-                    <p>Leadership, Strategy &amp; Innovation. Decades of strategic leadership shaping future business leaders.</p>
-                    <div className="fac-flip-tags"><span>Strategy</span><span>Leadership</span></div>
+                  <div className="fac-flip-back">
+                    <span className="fac-flip-back-num">{String(i + 1).padStart(2, '0')}</span>
+                    <div className="fac-flip-back-content">
+                      <div className="fac-flip-back-monogram"><Avatar list={PEOPLE} name={p.name} mono={p.mono} /></div>
+                      <h4>{p.name}</h4>
+                      <span className="fac-flip-back-role">{p.role}</span>
+                      <p>{p.blurb}</p>
+                      <div className="fac-flip-tags">{p.tags.map((t) => <span key={t}>{t}</span>)}</div>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-
-            {/* Card 03 */}
-            <div className="fac-flip-wrap reveal-up" data-delay="160">
-              <div className="fac-flip-inner">
-                <div className="fac-flip-front">
-                  <span className="fac-flip-num">03</span>
-                  <div className="fac-flip-monogram"><Avatar list={PEOPLE} name="Bhumita Bhattacharyya" mono="BB" /></div>
-                  <div className="fac-flip-front-info">
-                    <h4>Bhumita Bhattacharyya</h4>
-                    <span>Asst. Professor &amp; Academic Coordinator</span>
-                  </div>
-                  <div className="fac-flip-hint">Hover to reveal ↗</div>
-                </div>
-                <div className="fac-flip-back">
-                  <span className="fac-flip-back-num">03</span>
-                  <div className="fac-flip-back-content">
-                    <div className="fac-flip-back-monogram"><Avatar list={PEOPLE} name="Bhumita Bhattacharyya" mono="BB" /></div>
-                    <h4>Bhumita Bhattacharyya</h4>
-                    <span className="fac-flip-back-role">Asst. Professor &amp; Academic Coordinator</span>
-                    <p>Soft skills, campus experience and student well-being. Shaping confident communicators and resilient leaders.</p>
-                    <div className="fac-flip-tags"><span>Soft Skills</span><span>Well-being</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 04 */}
-            <div className="fac-flip-wrap reveal-up" data-delay="240">
-              <div className="fac-flip-inner">
-                <div className="fac-flip-front">
-                  <span className="fac-flip-num">04</span>
-                  <div className="fac-flip-monogram"><Avatar list={PEOPLE} name="Rituraj Brahmachari" mono="RB" /></div>
-                  <div className="fac-flip-front-info">
-                    <h4>Rituraj Brahmachari</h4>
-                    <span>Senior Management, Biz Dev</span>
-                  </div>
-                  <div className="fac-flip-hint">Hover to reveal ↗</div>
-                </div>
-                <div className="fac-flip-back">
-                  <span className="fac-flip-back-num">04</span>
-                  <div className="fac-flip-back-content">
-                    <div className="fac-flip-back-monogram"><Avatar list={PEOPLE} name="Rituraj Brahmachari" mono="RB" /></div>
-                    <h4>Rituraj Brahmachari</h4>
-                    <span className="fac-flip-back-role">Senior Management, Biz Dev</span>
-                    <p>Former VP, Times of India (Times Network). Media maven specializing in explosive sales growth.</p>
-                    <div className="fac-flip-tags"><span>Media</span><span>Sales</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 05 */}
-            <div className="fac-flip-wrap reveal-up" data-delay="0">
-              <div className="fac-flip-inner">
-                <div className="fac-flip-front">
-                  <span className="fac-flip-num">05</span>
-                  <div className="fac-flip-monogram"><Avatar list={PEOPLE} name="Rahul Rungta" mono="RR" /></div>
-                  <div className="fac-flip-front-info">
-                    <h4>Rahul Rungta</h4>
-                    <span>CMO, E-Intellisense</span>
-                  </div>
-                  <div className="fac-flip-hint">Hover to reveal ↗</div>
-                </div>
-                <div className="fac-flip-back">
-                  <span className="fac-flip-back-num">05</span>
-                  <div className="fac-flip-back-content">
-                    <div className="fac-flip-back-monogram"><Avatar list={PEOPLE} name="Rahul Rungta" mono="RR" /></div>
-                    <h4>Rahul Rungta</h4>
-                    <span className="fac-flip-back-role">CMO, E-Intellisense</span>
-                    <p>Founder, Edge24x7 · Finance &amp; Entrepreneurship. Empowering startups through sharp financial acumen.</p>
-                    <div className="fac-flip-tags"><span>Finance</span><span>Startup</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 06 */}
-            <div className="fac-flip-wrap reveal-up" data-delay="80">
-              <div className="fac-flip-inner">
-                <div className="fac-flip-front">
-                  <span className="fac-flip-num">06</span>
-                  <div className="fac-flip-monogram"><Avatar list={PEOPLE} name="Geeta Tolia" mono="GT" /></div>
-                  <div className="fac-flip-front-info">
-                    <h4>Geeta Tolia</h4>
-                    <span>Independent Director</span>
-                  </div>
-                  <div className="fac-flip-hint">Hover to reveal ↗</div>
-                </div>
-                <div className="fac-flip-back">
-                  <span className="fac-flip-back-num">06</span>
-                  <div className="fac-flip-back-content">
-                    <div className="fac-flip-back-monogram"><Avatar list={PEOPLE} name="Geeta Tolia" mono="GT" /></div>
-                    <h4>Geeta Tolia</h4>
-                    <span className="fac-flip-back-role">Independent Director</span>
-                    <p>Divgi TorqTransfer · Co-Founder, Gravitech. Leading corporate governance and board-level strategies.</p>
-                    <div className="fac-flip-tags"><span>Board</span><span>Governance</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 07 */}
-            <div className="fac-flip-wrap reveal-up" data-delay="160">
-              <div className="fac-flip-inner">
-                <div className="fac-flip-front">
-                  <span className="fac-flip-num">07</span>
-                  <div className="fac-flip-monogram"><Avatar list={PEOPLE} name="Soumyadeep Chakraborty" mono="SC" /></div>
-                  <div className="fac-flip-front-info">
-                    <h4>Soumyadeep Chakraborty</h4>
-                    <span>Chief Digital Officer</span>
-                  </div>
-                  <div className="fac-flip-hint">Hover to reveal ↗</div>
-                </div>
-                <div className="fac-flip-back">
-                  <span className="fac-flip-back-num">07</span>
-                  <div className="fac-flip-back-content">
-                    <div className="fac-flip-back-monogram"><Avatar list={PEOPLE} name="Soumyadeep Chakraborty" mono="SC" /></div>
-                    <h4>Soumyadeep Chakraborty</h4>
-                    <span className="fac-flip-back-role">Chief Digital Officer</span>
-                    <p>Ex Big-4 · IIM Bangalore · Growth Hacker. Driving digital transformation and data-led innovation.</p>
-                    <div className="fac-flip-tags"><span>Digital</span><span>IIM</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 08 */}
-            <div className="fac-flip-wrap reveal-up" data-delay="240">
-              <div className="fac-flip-inner">
-                <div className="fac-flip-front">
-                  <span className="fac-flip-num">08</span>
-                  <div className="fac-flip-monogram"><Avatar list={PEOPLE} name="Dr. Manta Dey" mono="MD" /></div>
-                  <div className="fac-flip-front-info">
-                    <h4>Dr. Manta Dey</h4>
-                    <span>Associate Professor, Finance</span>
-                  </div>
-                  <div className="fac-flip-hint">Hover to reveal ↗</div>
-                </div>
-                <div className="fac-flip-back">
-                  <span className="fac-flip-back-num">08</span>
-                  <div className="fac-flip-back-content">
-                    <div className="fac-flip-back-monogram"><Avatar list={PEOPLE} name="Dr. Manta Dey" mono="MD" /></div>
-                    <h4>Dr. Manta Dey</h4>
-                    <span className="fac-flip-back-role">Associate Professor, Finance</span>
-                    <p>Theory meets real-world applications. Bridging academic finance with practical industry models.</p>
-                    <div className="fac-flip-tags"><span>Finance</span><span>Research</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            ))}
 
           </div>{/* /.fac-flip-grid */}
 
