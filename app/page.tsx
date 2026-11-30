@@ -5,6 +5,8 @@ import { PEOPLE } from '@/data/people';
 import { getProgram } from '@/data/programs';
 import { assetSrc } from '@/data/media';
 import { SecHead, StatBand } from '@/components/Chrome';
+import CompanyMark from '@/components/CompanyMark';
+import { INTERNSHIPS, INTERN_COMPANIES, INTERN_DOMAINS, COMPANY_LOGOS } from '@/data/internships';
 
 /** Photo for a placed student / testimonial author, if one has been uploaded (see data/media). */
 const personPhoto = (list: { name: string; photo?: string }[], name: string) => list.find((p) => p.name === name)?.photo;
@@ -37,6 +39,8 @@ const PARTNER_STRIP = [
   'Star Health Insurance',
   'Aptech Limited',
   'E-Intellisense',
+  // Summer Internship 2026 organisations with an official logo on file (data/internships.ts).
+  ...Object.keys(COMPANY_LOGOS).filter((n) => n !== 'E-Intellisense'),
 ];
 
 export default function Home() {
@@ -649,11 +653,11 @@ export default function Home() {
           {/* Header */}
           <div className="pl-header reveal-up">
             <div className="pl-header-left">
-              <p className="section-eyebrow pl-eyebrow" data-text-reveal>Placement Report 2025</p>
-              <h2 className="pl-main-heading" data-text-reveal>Our students join<br /><em>India's top companies</em></h2>
+              <p className="section-eyebrow pl-eyebrow" data-text-reveal>Placement Report 2025 · Summer Internships 2026</p>
+              <h2 className="pl-main-heading" data-text-reveal>Internships &amp;<br /><em>Placements</em></h2>
             </div>
             <div className="pl-header-right">
-              <p className="pl-header-desc">100% placement assistance with direct access to India's leading recruiters across BFSI, consulting, tech, and FMCG sectors.</p>
+              <p className="pl-header-desc"><strong className="pl-header-strong">Our students join India's top companies.</strong> 100% placement assistance with direct access to India's leading recruiters across BFSI, consulting, tech, and FMCG sectors — and this summer, {INTERNSHIPS.length} students are interning across {INTERN_COMPANIES.length} organisations.</p>
             </div>
           </div>
 
@@ -761,6 +765,53 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+
+          {/* Summer Internships 2026 — counts up top, then two quiet marquees
+              (organisations, then students) instead of a long list. Full list on /placements. */}
+          <div className="pl-intern reveal-up">
+            <div className="pl-intern-head">
+              <div>
+                <p className="pl-intern-eyebrow">Summer Internships · 2026</p>
+                <h3 className="pl-intern-title">Learning on the job, <em>this summer</em></h3>
+              </div>
+              <div className="pl-intern-kpis">
+                <div><span className="pl-stat-num" data-counter data-target={INTERNSHIPS.length}>{INTERNSHIPS.length}</span><span className="pl-stat-label">Students interning</span></div>
+                <div><span className="pl-stat-num" data-counter data-target={INTERN_COMPANIES.length}>{INTERN_COMPANIES.length}</span><span className="pl-stat-label">Organisations</span></div>
+                <div><span className="pl-stat-num">{INTERN_DOMAINS.length}</span><span className="pl-stat-label">Domains</span></div>
+              </div>
+            </div>
+
+            <div className="pl-intern-track" aria-label="Internship organisations">
+              <div className="pl-intern-inner" style={{ animationDuration: `${INTERN_COMPANIES.length * 2.4}s` }}>
+                {[...INTERN_COMPANIES, ...INTERN_COMPANIES].map((c, i) => (
+                  <span className="pl-co-tile" key={`${c.name}-${i}`} aria-hidden={i >= INTERN_COMPANIES.length || undefined}>
+                    <CompanyMark name={c.name} />
+                    <span>{c.name}</span>
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="pl-intern-track" aria-label="Students and their internships">
+              <div className="pl-intern-inner is-reverse" style={{ animationDuration: `${INTERNSHIPS.length * 3}s` }}>
+                {[...INTERNSHIPS, ...INTERNSHIPS].map((s, i) => (
+                  <span className="pl-st-chip" key={`${s.name}-${s.company}-${i}`} aria-hidden={i >= INTERNSHIPS.length || undefined}>
+                    <CompanyMark name={s.company} size="sm" />
+                    <span className="pl-st-text">
+                      <strong>{s.name}</strong>
+                      <span>{s.role} · {s.company}</span>
+                    </span>
+                    <span className="pl-st-prog">{s.program}</span>
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <a href="/placements#internships" className="pl-intern-link">
+              See all {INTERNSHIPS.length} internships
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M1 8H15M8 1L15 8L8 15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            </a>
           </div>
 
           {/* Recruiters marquee */}

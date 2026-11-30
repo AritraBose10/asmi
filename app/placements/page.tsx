@@ -3,6 +3,8 @@ import { PLACEMENT_STATS, PLACED, RECRUITERS, TESTIMONIALS } from '@/data/site';
 import { PageHero, SecHead, CtaBand, Pills, StatBand, Ladder } from '@/components/Chrome';
 import Photo, { PhotoBand } from '@/components/Photo';
 import { SECTION } from '@/data/photos';
+import InternshipBoard from '@/components/InternshipBoard';
+import { INTERNSHIPS, INTERN_COMPANIES, INTERN_DOMAINS } from '@/data/internships';
 
 export const metadata: Metadata = {
   title: 'Placements & Recruiters',
@@ -63,6 +65,23 @@ export default function Placements() {
                 ))}
               </tbody>
             </table>
+          </div>
+          <div className="intern-block" id="internships">
+            <SecHead
+              eyebrow="Internships & Placements · Summer Internships 2026"
+              heading={`${INTERNSHIPS.length} students,<br /><em>${INTERN_COMPANIES.length} organisations</em>`}
+              lead="The Summer Internship Programme puts MBA and BBA students inside working organisations. This year's cohort is working across marketing, HR, finance, sales and analytics — from Tata Steel and ITC to Kolkata's fastest-growing start-ups. Tap an organisation to see who is there."
+            />
+            <StatBand
+              items={[
+                { value: String(INTERNSHIPS.length), label: 'Students Interning' },
+                { value: String(INTERN_COMPANIES.length), label: 'Organisations' },
+                { value: String(INTERNSHIPS.filter((i) => i.program === 'MBA').length), label: 'MBA Interns' },
+                { value: String(INTERNSHIPS.filter((i) => i.program === 'BBA').length), label: 'BBA Interns' },
+              ]}
+              note={`Source: SIP status sheets, MBA 2025–27 and BBA 4th semester. Accepted internships only · ${INTERN_DOMAINS.length} functional domains.`}
+            />
+            <InternshipBoard />
           </div>
           <div className="duo-grid" style={{ marginTop: '2.5rem' }}>
             <div className="callout reveal-up">
