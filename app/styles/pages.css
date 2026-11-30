@@ -1771,8 +1771,8 @@ a.pill-link:hover { border-color: var(--gold); color: var(--black); background: 
   border-radius: 50%;
 }
 .card-portrait.photo-empty { border-radius: 50%; }
-.lead-card .card-portrait, .mentor-card .card-portrait { width: 52px; }
-.fac-full .card-portrait { width: 52px; }
+.lead-card .card-portrait, .mentor-card .card-portrait { width: 64px; height: 64px; align-self: flex-start; aspect-ratio: 1 / 1; }
+.fac-full .card-portrait { width: 64px; height: 64px; aspect-ratio: 1 / 1; }
 .profile-photo { max-width: 240px; border-radius: var(--r-lg); }
 .profile-photo.photo-empty { aspect-ratio: 4 / 5; }
 @media (max-width: 992px) { .profile-photo { max-width: 180px; } }
