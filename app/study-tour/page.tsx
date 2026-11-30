@@ -46,12 +46,36 @@ function TourPhotoBlock({ photos }: { photos: TourPhoto[] }) {
 
 
 const TOUR_2025_PHOTOS = [
-  { caption: 'Global session at Universiti Malaya' },
-  { caption: 'Session at Asia Pacific University (APU)' },
-  { caption: 'Bufori Motor Car Company — manufacturing floor' },
-  { caption: 'LiGNO Biotech — biotech innovation visit' },
-  { caption: 'Petronas Twin Towers, Kuala Lumpur' },
-  { caption: 'Putrajaya — government precinct visit' },
+  {
+    src: '/photos/tour/study-2025-01.jpg',
+    alt: 'ASMI students together during the 2025 Malaysia study tour',
+    caption: '2025 Malaysia study-tour cohort',
+  },
+  {
+    src: '/photos/tour/malaysia-2025-ligno-briefing.jpg',
+    alt: 'ASMI students attending an industry briefing at LiGNO Biotech in Malaysia',
+    caption: 'Industry briefing during the Malaysia immersion',
+  },
+  {
+    src: '/photos/tour/malaysia-2025-bufori.jpg',
+    alt: 'ASMI students visiting the Bufori Motor Car Company manufacturing facility',
+    caption: 'Bufori Motor Car Company — manufacturing floor',
+  },
+  {
+    src: '/photos/tour/malaysia-2025-ligno-biotech.jpg',
+    alt: 'ASMI students with the LiGNO Biotech team during their Malaysia study tour',
+    caption: 'LiGNO Biotech — biotech innovation visit',
+  },
+  {
+    src: '/photos/tour/petronas-towers.jpg',
+    alt: 'ASMI students at the Petronas Twin Towers in Kuala Lumpur',
+    caption: 'Petronas Twin Towers, Kuala Lumpur',
+  },
+  {
+    src: '/photos/tour/malaysia-2025-putrajaya.jpg',
+    alt: 'ASMI students at Putrajaya during their Malaysia study tour',
+    caption: 'Putrajaya — government precinct visit',
+  },
 ];
 
 export const metadata: Metadata = {
