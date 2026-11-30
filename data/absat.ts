@@ -182,8 +182,7 @@ export const SYLLABUS = [
 
 // ── §2.11 Fees and how to apply ─────────────────────────────────────────────
 export const FEES: { option: string; fee: number | null }[] = [
-  { option: 'One attempt', fee: 1500 },
-  { option: 'Two attempts', fee: 1500 },
+  { option: 'One attempt / Two attempts', fee: 1500 },
 ];
 
 export const APPLY_STEPS = [
