@@ -127,7 +127,7 @@ export const SOURCES = [
   },
   {
     claim: 'Industry mentor roster',
-    detail: '12 practising CXOs, founders and senior leaders engaged as mentors.',
+    detail: '50+ practising CXOs, founders and senior leaders engaged as mentors.',
     source: 'ASMi Industry Connect programme register, current academic year.',
   },
   {

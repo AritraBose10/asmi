@@ -19,11 +19,11 @@ export default function FacultyIndex() {
         theme="ph-dark"
         eyebrow="The People"
         title="Faculty &amp; <em>Mentors</em>"
-        sub={`${FACULTY.length} faculty, ${MENTORS.length} industry mentors, and a chief-mentor bench drawn from one of Eastern India's largest education groups. Most of them still do the work they teach.`}
+        sub={`20+ faculty, 50+ industry mentors, and a chief-mentor bench drawn from one of Eastern India's largest education groups. Most of them still do the work they teach.`}
         crumbs={[{ href: '/', label: 'Home' }, { label: 'Faculty' }]}
         meta={[
-          { value: `${FACULTY.length}+`, label: 'Faculty' },
-          { value: `${MENTORS.length}+`, label: 'Industry Mentors' },
+          { value: '20+', label: 'Faculty' },
+          { value: '50+', label: 'Industry Mentors' },
           { value: 'IIT · IIM', label: 'Alumni' },
           { value: 'CXO', label: 'Practitioners' },
         ]}
