@@ -483,7 +483,7 @@ executive-mba.html and corporate.html are linked but return 404.
 - **Dr. Sanjay Saha** — Professor and In-charge of Academic Affairs; Ph.D., IIT Kanpur; industrial
   organization and business policy. LinkedIn: linkedin.com/in/dr-sanjay-saha-284581249 (portrait 404s).
 - **Leadership messages** (leadership.html) — signed messages from the Founder Chairman
-  (Dr. Goutam RoyChowdhury) and the Co-Chairperson (Prof. Manoshi RoyChowdhury).
+  (Prof. Dr. Goutam Roychowdhury) and the Co-Chairperson (Prof. Manoshi RoyChowdhury).
 - **BBA (Hons) in Business Analytics** (bba.html) — designed in collaboration with IBM; classes taught
   by IBM experts; access to IBM's exclusive software labs; visits to IBM offices; eight semesters;
   digital badges and certifications each semester; joint certificate from Techno India University and IBM.

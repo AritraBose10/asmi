@@ -327,7 +327,7 @@ export default function Home() {
             <figcaption className="quote-author">
               <div className="quote-headshot"><Avatar list={PEOPLE} name="Prof. Dr. Goutam Roychowdhury" mono="GR" /></div>
               <div>
-                <strong>Prof. Goutam Roychowdhury</strong>
+                <strong>Prof. Dr. Goutam Roychowdhury</strong>
                 <span>Chairman, Techno India Group · Chancellor, Techno India University</span>
               </div>
             </figcaption>
