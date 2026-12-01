@@ -10,9 +10,9 @@ const BASE = 'https://www.asmibschool.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const entry = (path: string, priority: number, changeFrequency: 'daily' | 'weekly' | 'monthly' | 'yearly') => ({
+  const entry = (path: string, priority: number, changeFrequency: 'daily' | 'weekly' | 'monthly' | 'yearly', lastModified: Date = now) => ({
     url: `${BASE}${path}`,
-    lastModified: now,
+    lastModified,
     changeFrequency,
     priority,
   });
@@ -40,7 +40,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...PEOPLE.map((p) => entry(`/faculty/${p.slug}`, 0.5, 'yearly')),
     ...CLUBS.map((c) => entry(`/clubs/${c.slug}`, 0.5, 'yearly')),
     ...EVENTS.map((e) => entry(`/events/${e.slug}`, 0.5, 'yearly')),
-    ...POSTS.map((p) => entry(`/blog/${p.slug}`, 0.6, 'yearly')),
+    ...POSTS.map((p) => {
+      const d = new Date(`${p.date} UTC`); // posts carry a '12 Mar 2026' style date
+      return entry(`/blog/${p.slug}`, 0.6, 'yearly', isNaN(d.getTime()) ? now : d);
+    }),
   ];
 
   // Listed only once the page is cleared for indexing (data/absat.ts).
