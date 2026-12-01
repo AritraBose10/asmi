@@ -59,7 +59,7 @@ const nextConfig: NextConfig = {
       to('finance', '/specializations/fintech'),
       to('technology', '/specializations'),
       to('sustainability', '/specializations'),
-      { source: '/admissions', destination: '/apply', permanent: false },
+      { source: '/admission', destination: '/apply', permanent: true },
     ];
   },
   async headers() {
