@@ -1648,6 +1648,14 @@ body.cursor-hover .cursor-ring {
   letter-spacing: 0.04em;
 }
 
+.pl-v2-role {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--gold, #c9a84c);
+  letter-spacing: 0.03em;
+  margin-top: 2px;
+}
+
 /* Company badge */
 .pl-v2-company-wrap {
   display: flex;

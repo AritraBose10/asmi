@@ -915,6 +915,7 @@ export default function Home() {
                 </div>
                 <h4 className="pl-v2-name">Arindam Dhali</h4>
                 <span className="pl-v2-batch">MBA · 2023–25</span>
+                <span className="pl-v2-role">Tax Analyst</span>
                 <div className="pl-v2-company-wrap">
                   <span className="pl-v2-placed">Placed at</span>
                   <span className={orgLogo("EY") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="EY" /></span>
@@ -946,6 +947,7 @@ export default function Home() {
                 </div>
                 <h4 className="pl-v2-name">Nilargaha Roy</h4>
                 <span className="pl-v2-batch">MBA · 2023–25</span>
+                <span className="pl-v2-role">HR</span>
                 <div className="pl-v2-company-wrap">
                   <span className="pl-v2-placed">Placed at</span>
                   <span className={orgLogo("RAM HR Consultancy") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="RAM HR Consultancy" /></span>
@@ -976,6 +978,7 @@ export default function Home() {
                 </div>
                 <h4 className="pl-v2-name">Rika Roy</h4>
                 <span className="pl-v2-batch">MBA · 2023–25</span>
+                <span className="pl-v2-role">HR</span>
                 <div className="pl-v2-company-wrap">
                   <span className="pl-v2-placed">Placed at</span>
                   <span className={orgLogo("Lifestyle International") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="Lifestyle International" /></span>
