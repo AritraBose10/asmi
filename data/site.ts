@@ -78,7 +78,7 @@ export const PRESS = [
     date: '18 Sep 2024',
     title: 'Techno India Group Becomes Google’s Biggest Education Partner in India',
     source: 'Official News Portal',
-    note: 'Google Cloud partnership extended across the group’s institutions, including ASMi Business School.',
+    note: 'Partnership extended across the group’s institutions, including ASMi Business School.',
   },
   {
     date: '11 Jan 2025',
@@ -104,7 +104,6 @@ export const ACCREDITATIONS = [
   { mono: 'AICTE', title: 'AICTE-Approved Programmes', note: 'All ASMi degree programmes are approved by the All India Council for Technical Education.' },
   { mono: 'TIU', title: 'Techno India University, West Bengal', note: 'ASMi Business School is part of Techno India University — a recognised and accredited state private university.' },
   { mono: 'IBM', title: 'IBM-Powered Curriculum', note: 'Curriculum and lab content co-designed with IBM across the MBA and BBA Business Analytics tracks.' },
-  { mono: 'GC', title: 'Google Cloud Partnership', note: 'Cloud skilling and certification pathways through the group’s Google Cloud education partnership.' },
   { mono: 'INTI', title: 'INTI International University, Malaysia', note: 'Academic partner for the annual International Study Tour and joint industry sessions.' },
   { mono: 'UGC', title: 'UGC-Recognised Parent University', note: 'Degrees are awarded by Techno India University, recognised under the University Grants Commission framework.' },
 ];

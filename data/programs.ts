@@ -61,11 +61,11 @@ export const PROGRAMS: Program[] = [
     tags: ['HR', 'Marketing', 'FinTech', 'Healthcare'],
     highlights: [
       '8 industry-aligned specializations',
-      'IBM & Google Cloud powered curriculum',
+      'IBM powered curriculum',
       '₹20.38 LPA highest package (2023–25)',
     ],
     features: [
-      { icon: 'cloud', title: 'IBM-powered curriculum', desc: 'Analytics, cloud and emerging-technology modules co-designed with IBM, plus Google Cloud skilling pathways through the wider Techno India Group partnership.' },
+      { icon: 'cloud', title: 'IBM-powered curriculum', desc: 'Analytics, cloud and emerging-technology modules co-designed with IBM.' },
       { icon: 'brief', title: 'Learning by doing', desc: 'Live projects, internships and case work run alongside every theory module. You present to practitioners, not just to professors.' },
       { icon: 'users', title: '50+ industry mentors', desc: 'Practising CXOs and founders — from HDFC Bank and HSBC to Shark Tank India alumni — mentor students through the two years.' },
       { icon: 'globe', title: 'International study tour', desc: 'A ten-day immersion in Malaysia with INTI International University: industry sessions, factory floors and cultural fieldwork.' },
@@ -122,13 +122,13 @@ export const PROGRAMS: Program[] = [
     highlights: [
       'Same 8 specializations as the two-year MBA',
       'One year for four-year graduates, under NEP 2020',
-      'IBM & Google Cloud powered curriculum',
+      'IBM powered curriculum',
       'The next step after the four-year ASMi BBA',
     ],
     features: [
       { icon: 'clock', title: 'One year, because you did four', desc: 'Your fourth undergraduate year counts: a four-year degree plus a one-year MBA, instead of a three-year degree plus two.' },
       { icon: 'book', title: 'Built for the four-year BBA', desc: 'ASMi BBA graduates arrive with the analytics core and a capstone behind them, so the year goes straight to management depth.' },
-      { icon: 'cloud', title: 'IBM-powered curriculum', desc: 'Analytics, cloud and emerging-technology modules co-designed with IBM, plus Google Cloud skilling pathways through the wider Techno India Group partnership.' },
+      { icon: 'cloud', title: 'IBM-powered curriculum', desc: 'Analytics, cloud and emerging-technology modules co-designed with IBM.' },
       { icon: 'target', title: 'Eight specializations', desc: 'The same eight tracks as the two-year MBA: HR, Marketing, FinTech, Entrepreneurship & Innovation, Healthcare, Family Business, Retail & Luxury Brand, and Digital Marketing & E-Commerce.' },
       { icon: 'users', title: '50+ industry mentors', desc: 'Practising CXOs and founders mentor the cohort through the year, alongside practitioner faculty.' },
       { icon: 'globe', title: 'International study tour', desc: 'The same ten-day immersion in Malaysia with INTI International University: industry sessions, factory floors and cultural fieldwork.' },
@@ -187,7 +187,7 @@ export const PROGRAMS: Program[] = [
     ],
     features: [
       { icon: 'chart', title: 'Analytics from semester one', desc: 'Spreadsheets, statistics, SQL and visualisation start immediately — not as an elective in the final year.' },
-      { icon: 'cloud', title: 'Taught with IBM', desc: 'Classes taught by IBM experts, access to IBM’s exclusive software labs, and industry visits to IBM offices — plus Google Cloud skilling pathways through the Techno India Group partnership.' },
+      { icon: 'cloud', title: 'Taught with IBM', desc: 'Classes taught by IBM experts, access to IBM’s exclusive software labs, and industry visits to IBM offices.' },
       { icon: 'shield', title: 'Badges every semester', desc: 'Recognised digital badges and certifications each semester across eight semesters, and a joint certificate from Techno India University and IBM on completing the programme.' },
       { icon: 'brief', title: 'Live projects every year', desc: 'Each year carries a real brief from a real organisation. By graduation you have a portfolio, not just a transcript.' },
       { icon: 'book', title: 'A degree that stacks', desc: 'Because the BBA runs four years, graduates take the one-year ASMi MBA under NEP 2020’s 4+1 route — a master’s in five years, not six.' },

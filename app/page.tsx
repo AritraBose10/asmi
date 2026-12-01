@@ -160,7 +160,7 @@ const HOME_FACULTY = [
 export const metadata: Metadata = {
   title: 'ASMi Business School | Best Business School in Kolkata',
   description:
-    'ASMi Business School — Best Business School in Kolkata, Eastern India. AICTE-approved MBA (two-year and one-year), BBA and Executive MBA programmes powered by IBM & Google Cloud.',
+    'ASMi Business School — Best Business School in Kolkata, Eastern India. AICTE-approved MBA (two-year and one-year), BBA and Executive MBA programmes powered by IBM.',
 };
 
 /**
@@ -224,7 +224,7 @@ export default function Home() {
             <span className="line accent-italic" data-text="Leaders">Leaders</span>
             <span className="line" data-text="Are Made.">Are Made.</span>
           </h1>
-          <p className="hero-sub">Best Business School in Kolkata, Eastern India.<br />MBA &amp; BBA programs powered by IBM &amp; Google Cloud.</p>
+          <p className="hero-sub">Best Business School in Kolkata, Eastern India.<br />MBA &amp; BBA programs powered by IBM.</p>
           <div className="hero-actions">
             <a href="#programs" className="btn-hero-primary">Explore Programs <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 8H15M8 1L15 8L8 15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
             <a href="/apply" className="btn-hero-secondary">Apply Now</a>
@@ -418,7 +418,7 @@ export default function Home() {
                 </div>
                 <div className="about-fact">
                   <dt>Curriculum partners</dt>
-                  <dd>IBM &amp; Google Cloud</dd>
+                  <dd>IBM</dd>
                 </div>
                 <div className="about-fact">
                   <dt>Corporate Campus</dt>
@@ -490,7 +490,6 @@ export default function Home() {
           <div className="why-logos-label reveal-up">Trusted by India's leading organizations</div>
           <div className="why-logos reveal-up">
             <span className="logo-pill"><OrgName name="IBM" /></span>
-            <span className="logo-pill"><OrgName name="Google Cloud" /></span>
             <span className="logo-pill"><OrgName name="EY" /></span>
             <span className="logo-pill"><OrgName name="HDFC Bank" /></span>
             <span className="logo-pill"><OrgName name="HSBC" /></span>
@@ -689,7 +688,7 @@ export default function Home() {
                 <div className="pg-reveal">
                   <ul className="pg-points">
                     <li>8 industry-aligned specializations</li>
-                    <li>IBM &amp; Google Cloud powered curriculum</li>
+                    <li>IBM powered curriculum</li>
                     <li>₹20.38 LPA highest package (2023–25)</li>
                   </ul>
                 </div>
@@ -716,7 +715,7 @@ export default function Home() {
                 <div className="pg-reveal">
                   <ul className="pg-points">
                     <li>Same 8 specializations as the two-year MBA</li>
-                    <li>IBM &amp; Google Cloud powered curriculum</li>
+                    <li>IBM powered curriculum</li>
                     <li>The next step after the ASMi BBA</li>
                   </ul>
                 </div>
@@ -1392,7 +1391,7 @@ export default function Home() {
                     <svg className="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10H15M10 5V15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
                   </button>
                   <div className="faq-a">
-                    <p>Yes. Our programs are AICTE-approved and affiliated with Techno India University, a recognized and accredited institution. We are also partnered with IBM and Google Cloud for curriculum development.</p>
+                    <p>Yes. Our programs are AICTE-approved and affiliated with Techno India University, a recognized and accredited institution. We are also partnered with IBM for curriculum development.</p>
                   </div>
                 </div>
                 <div className="faq-item">

@@ -13,7 +13,7 @@ const GROUPS: { title: string; items: { q: string; a: string }[] }[] = [
     items: [
       { q: 'What is ASMi Business School?', a: 'ASMi Business School is affiliated with Techno India University, West Bengal, and offers AICTE-approved business programmes from its campus at Godrej Genesis, Sector V, Kolkata. "ASMI" is Sanskrit for "I am" — self-belief, identity and individual potential.' },
       { q: 'Is ASMi accredited?', a: 'Yes. Programmes are AICTE-approved and ASMi is part of Techno India University, a recognised and accredited institution. Degrees are awarded by the university.' },
-      { q: 'Who are the industry partners?', a: 'IBM powers analytics and emerging-technology content across the MBA and BBA. The wider Techno India Group is also one of Google’s largest education partners in India, opening Google Cloud skilling pathways.' },
+      { q: 'Who are the industry partners?', a: 'IBM powers analytics and emerging-technology content across the MBA and BBA.' },
     ],
   },
   {

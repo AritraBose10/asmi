@@ -637,7 +637,6 @@ collections:
         public_folder: "/photos/logos"
         fields:
         - { label: "IBM", name: "ibm", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
-        - { label: "Google Cloud", name: "google-cloud", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
         - { label: "AICTE", name: "aicte", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
         - { label: "UGC", name: "ugc", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }
         - { label: "Techno India Group", name: "tig", widget: image, required: false, hint: "Logo on a transparent background (SVG or PNG), wide format, at least 400px wide. Replaces the name in partner strips, recruiter lists and accreditation cards." }

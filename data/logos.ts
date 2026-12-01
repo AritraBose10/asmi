@@ -8,7 +8,6 @@ import { MEDIA, cms } from './media';
 
 export const ORGS: Record<string, string> = {
   ibm: 'IBM',
-  'google-cloud': 'Google Cloud',
   aicte: 'AICTE',
   ugc: 'UGC',
   tig: 'Techno India Group',
@@ -46,7 +45,6 @@ const ALIASES: Record<string, string> = {
   'Techno India University, West Bengal': 'tiu',
   'INTI International University, Malaysia': 'inti',
   'IBM-Powered Curriculum': 'ibm',
-  'Google Cloud Partnership': 'google-cloud',
   'Star Health': 'star-health',
   'Lifestyle Intl.': 'lifestyle',
   'Aptech Limited': 'aptech',

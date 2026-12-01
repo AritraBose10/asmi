@@ -30,7 +30,7 @@ Scraped from: https://asmibschool.com | Date: 2026-05-05
 - **Website:** www.asmibschool.com
 - **Name Meaning:** "ASMI" is Sanskrit for "I am" — symbolizing self-belief, identity, and individual potential
 - **Parent Organization:** Techno India University, West Bengal
-- **Industry Partners:** IBM, Google Cloud
+- **Industry Partners:** IBM
 
 ---
 
