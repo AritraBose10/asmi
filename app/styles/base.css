@@ -3423,9 +3423,9 @@ body.is-loading { overflow: hidden; }
 .pl-v2-company.has-logo {
   background: #fff;
   border-color: rgba(255,255,255,0.9);
-  padding: 6px 16px;
+  padding: 10px 26px;
   display: inline-flex;
   align-items: center;
 }
-.pl-v2-company.has-logo .org-logo { height: 26px; max-width: 120px; }
+.pl-v2-company.has-logo .org-logo { height: 46px; max-width: 200px; }
 .pl-card-v2:hover .pl-v2-company.has-logo { background: #fff; border-color: var(--gold); }

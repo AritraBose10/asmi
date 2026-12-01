@@ -919,7 +919,6 @@ export default function Home() {
                   <span className="pl-v2-placed">Placed at</span>
                   <span className={orgLogo("EY") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="EY" /></span>
                 </div>
-                <div className="pl-v2-package">₹20.38 LPA</div>
               </div>
             </div>
 
