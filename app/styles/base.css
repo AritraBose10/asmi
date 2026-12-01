@@ -545,6 +545,23 @@ body.cursor-hover .cursor-ring {
 .ticker-track {
   overflow: hidden;
   padding-left: 220px;
+  /* Fade-out: logos dissolve as they slide under the gold label (left) and
+     melt in/out at the right edge, instead of being hard-clipped.
+     Transparent zone sits under the label; ramp runs just past its tip. */
+  --ticker-label-w: 310px;
+  --ticker-fade: 90px;
+  -webkit-mask-image: linear-gradient(to right,
+    transparent 0,
+    transparent var(--ticker-label-w),
+    #000 calc(var(--ticker-label-w) + var(--ticker-fade)),
+    #000 calc(100% - var(--ticker-fade)),
+    transparent 100%);
+  mask-image: linear-gradient(to right,
+    transparent 0,
+    transparent var(--ticker-label-w),
+    #000 calc(var(--ticker-label-w) + var(--ticker-fade)),
+    #000 calc(100% - var(--ticker-fade)),
+    transparent 100%);
 }
 .ticker-inner {
   display: flex;
@@ -2869,7 +2886,7 @@ body.cursor-hover .cursor-ring {
   .cta-actions { flex-direction: column; }
   .btn-cta-primary, .btn-cta-secondary { width: 100%; justify-content: center; }
   .ticker-label { display: none; }
-  .ticker-track { padding-left: 0; }
+  .ticker-track { padding-left: 0; --ticker-label-w: 0px; --ticker-fade: 40px; }
 }
 
 /* ══════════════════════════════════
