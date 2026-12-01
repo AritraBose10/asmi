@@ -1014,7 +1014,7 @@ export default function Home() {
               <div className="pl-intern-inner is-reverse" style={{ animationDuration: `${INTERNSHIPS.length * 3}s` }}>
                 {[...INTERNSHIPS, ...INTERNSHIPS].map((s, i) => (
                   <span className="pl-st-chip" key={`${s.name}-${s.company}-${i}`} aria-hidden={i >= INTERNSHIPS.length || undefined}>
-                    <StudentAvatar intern={s} size="sm" />
+                    <StudentAvatar intern={s} size="sm" eager />
                     <span className="pl-st-text">
                       <strong>{s.name}</strong>
                       <span>{s.role} · {s.company}</span>

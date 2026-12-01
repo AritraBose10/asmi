@@ -10,7 +10,7 @@ const initials = (name: string) =>
  * headshot, the student's own initials take the photo's place — never the
  * company's, which read as the student's initial.
  */
-export default function StudentAvatar({ intern, size = 'md' }: { intern: Internship; size?: 'sm' | 'md' }) {
+export default function StudentAvatar({ intern, size = 'md', eager = false }: { intern: Internship; size?: 'sm' | 'md'; eager?: boolean }) {
   if (!intern.photo) {
     return (
       <span className={`st-ava st-ava-${size}`}>
@@ -22,7 +22,7 @@ export default function StudentAvatar({ intern, size = 'md' }: { intern: Interns
   return (
     <span className={`st-ava st-ava-${size}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={intern.photo} alt={intern.name} loading="lazy" width={96} height={96} />
+      <img src={intern.photo} alt={intern.name} loading={eager ? 'eager' : 'lazy'} decoding="async" width={96} height={96} />
       <CompanyMark name={intern.company} size="sm" />
     </span>
   );
