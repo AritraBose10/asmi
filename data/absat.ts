@@ -29,7 +29,7 @@ export const REGISTRATION_OPEN = true;
 export const ABSAT = {
   year: 2027,
   batch: '2027–29',
-  canonical: 'https://www.asmibschool.com/absat/',
+  canonical: 'https://www.asmibschool.com/absat',
 
   /** Helpdesk. Spec flags both as "confirm"; phone matches the site-wide number. */
   helpdeskEmail: null as string | null, // → falls back to info@asmibschool.com
