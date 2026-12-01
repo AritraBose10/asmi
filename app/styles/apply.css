@@ -372,3 +372,6 @@
     grid-template-columns: 1fr;
   }
 }
+
+.ap-privacy-note { margin: 0 0 14px; font-size: 0.82rem; color: var(--gray-600, #4b5563); }
+.ap-privacy-note a, .ap-consent a { text-decoration: underline; text-underline-offset: 2px; }

@@ -140,7 +140,9 @@ function jsonLd() {
 export default function AbsatPage() {
   const helpdeskEmail = ABSAT.helpdeskEmail ?? SITE.email;
   // External application/registration link (set in data/absat.ts).
-  const registrationTarget = ABSAT.portalSignupUrl ?? SITE.applyUrl;
+  // Until a portal sign-up URL exists, registration is the form on this page.
+  const registrationTarget = ABSAT.portalSignupUrl ?? '#register';
+  const registrationExternal = Boolean(ABSAT.portalSignupUrl);
 
   return (
     <>
@@ -491,7 +493,7 @@ export default function AbsatPage() {
                 ))}
               </ol>
               <div className="sec-foot reveal-up">
-                <a href={registrationTarget} target="_blank" rel="noopener" className="btn-cta-primary" data-cta="absat_register_apply">
+                <a href={registrationTarget} {...(registrationExternal ? { target: '_blank', rel: 'noopener' } : {})} className="btn-cta-primary" data-cta="absat_register_apply">
                   Start registration <Arrow />
                 </a>
               </div>
@@ -629,7 +631,7 @@ export default function AbsatPage() {
                 West Bengal
               </address>
               <div className="absat-quick">
-                <a href={ABSAT.mbaAdmissionsUrl} target="_blank" rel="noopener">MBA admissions</a>
+                <Link href={ABSAT.mbaAdmissionsUrl}>MBA admissions</Link>
                 <Link href="/programs/mba">MBA programme</Link>
                 <a href="#faq">ABSAT FAQs</a>
                 {ABSAT.grievanceUrl && <a href={ABSAT.grievanceUrl}>Grievance redressal</a>}

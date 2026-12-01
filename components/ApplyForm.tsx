@@ -4,7 +4,7 @@ import { useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Arrow } from '@/components/Chrome';
 import {
-  APPLY_STEPS, COURSES, GENDERS, NATIONALITIES, EDUCATION, PROGRAMS, ESSAYS, ESSAY_MAX_WORDS, wordCount,
+  APPLY_STEPS, PROGRAM_OPTIONS, INTAKE, GENDERS, NATIONALITIES, EDUCATION, ESSAYS, ESSAY_MAX_WORDS, wordCount,
 } from '@/data/apply';
 
 type Status = 'idle' | 'sending' | 'done';
@@ -23,7 +23,7 @@ function Field({
   );
 }
 
-export default function ApplyForm() {
+export default function ApplyForm({ initialProgram = '' }: { initialProgram?: string }) {
   const router = useRouter();
   const formRef = useRef<HTMLFormElement>(null);
   const topRef = useRef<HTMLDivElement>(null);
@@ -120,13 +120,18 @@ export default function ApplyForm() {
         {/* Honeypot */}
         <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="ap-hp" />
 
+        <p className="ap-privacy-note">
+          Before you enter personal details, read how we use them in the{' '}
+          <a href="/privacy" target="_blank" rel="noopener">Applicant Privacy Notice</a>.
+        </p>
+
         {/* Step 1 */}
         <fieldset className="ap-panel" data-step="0" hidden={step !== 0}>
           <legend><span>01</span> Personal information</legend>
-          <Field label="Course" name="course" required>
-            <select id="course" name="course" required defaultValue="">
-              <option value="" disabled>Choose a course</option>
-              {COURSES.map((c) => <option key={c}>{c}</option>)}
+          <Field label={`Programme (${INTAKE} intake)`} name="program" required>
+            <select id="program" name="program" required defaultValue={initialProgram}>
+              <option value="" disabled>Choose a programme</option>
+              {PROGRAM_OPTIONS.map((p) => <option key={p.slug}>{p.label}</option>)}
             </select>
           </Field>
           <div className="ap-grid ap-grid-3">
@@ -209,12 +214,6 @@ export default function ApplyForm() {
               <input id="gradYear" name="gradYear" type="number" required min={1970} max={2035} inputMode="numeric" />
             </Field>
           </div>
-          <Field label="Program applied for" name="program">
-            <select id="program" name="program" defaultValue="">
-              <option value="">Select</option>
-              {PROGRAMS.map((p) => <option key={p}>{p}</option>)}
-            </select>
-          </Field>
           <p className="ap-sub">Work experience <em>(if any)</em></p>
           <div className="ap-grid ap-grid-2">
             <Field label="Total years of experience" name="workYears"><input id="workYears" name="workYears" type="number" min={0} max={60} step="0.5" inputMode="decimal" /></Field>
@@ -252,6 +251,7 @@ export default function ApplyForm() {
             <span>
               I hereby declare that the information provided in this application form is true and accurate to the
               best of my knowledge. I understand that any false information may lead to the rejection of my application.
+              I have read the <a href="/privacy" target="_blank" rel="noopener">Applicant Privacy Notice</a>.
             </span>
           </label>
           <div className="ap-grid ap-grid-2">

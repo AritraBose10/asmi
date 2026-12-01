@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Arrow } from '@/components/Chrome';
-import { ABSAT } from '@/data/absat';
+import { ABSAT, REGISTRATION_OPEN } from '@/data/absat';
 import { SITE } from '@/data/site';
 
 type Status = 'idle' | 'sending' | 'done' | 'error';
@@ -22,10 +22,16 @@ export default function AbsatRegisterForm() {
 
   const submit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const form = e.currentTarget;
+    // Block empty or whitespace-only submissions before they leave the browser.
+    for (const el of Array.from(form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input[required], select[required]'))) {
+      if (el.value.trim() === '') el.setCustomValidity('Please fill in this field.'); else el.setCustomValidity('');
+    }
+    if (!form.checkValidity()) { form.reportValidity(); return; }
     setStatus('sending');
     setError('');
 
-    const fd = new FormData(e.currentTarget);
+    const fd = new FormData(form);
     const payload = Object.fromEntries(fd.entries());
 
     try {
@@ -67,17 +73,36 @@ export default function AbsatRegisterForm() {
     );
   }
 
+  if (!REGISTRATION_OPEN) {
+    return (
+      <div className="absat-reg-card">
+        <h2>ABSAT&nbsp;2027 registration</h2>
+        <p className="absat-reg-help" role="status">
+          Registration is not open at the moment. Call{' '}
+          <a href={`tel:${ABSAT.helpdeskPhone.replace(/\s/g, '')}`}>{ABSAT.helpdeskPhone}</a> or email{' '}
+          <a href={`mailto:${ABSAT.helpdeskEmail ?? SITE.email}`}>{ABSAT.helpdeskEmail ?? SITE.email}</a>{' '}
+          and we will tell you when it does.
+        </p>
+      </div>
+    );
+  }
+
   return (
     <div className="absat-reg-card">
       <h2>Register for ABSAT&nbsp;2027</h2>
+      <p className="absat-reg-status"><strong>Registration is open.</strong> Exact attempt dates are published in the Information Bulletin; we email registered candidates when they are confirmed.</p>
       <p className="absat-reg-help">
         Takes two minutes. Enter your details and we'll send confirmation and
         test-date updates directly to you.
       </p>
 
-      <form className="absat-form" onSubmit={submit} noValidate>
+      <form className="absat-form" onSubmit={submit}>
         {/* Honeypot */}
         <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ display: 'none' }} />
+
+        <p className="consent-notice" style={{ marginTop: 0 }}>
+          Please read the <a href="/privacy" target="_blank" rel="noopener">Applicant Privacy Notice</a> before entering your details.
+        </p>
 
         <div className="field">
           <label htmlFor="ar-name">Full name <span aria-hidden="true" style={{ color: 'var(--gold)' }}>*</span></label>
@@ -158,9 +183,7 @@ export default function AbsatRegisterForm() {
         <p className="consent-notice">
           By registering you consent to ASMi Business School contacting you about
           ABSAT&nbsp;2027 and MBA admissions. Your data is handled per our{' '}
-          {ABSAT.privacyPolicyUrl
-            ? <a href={ABSAT.privacyPolicyUrl}>privacy policy</a>
-            : 'privacy policy'}.
+          <a href="/privacy" target="_blank" rel="noopener">Applicant Privacy Notice</a>.
         </p>
       </form>
 

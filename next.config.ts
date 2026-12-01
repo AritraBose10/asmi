@@ -59,7 +59,15 @@ const nextConfig: NextConfig = {
       to('finance', '/specializations/fintech'),
       to('technology', '/specializations'),
       to('sustainability', '/specializations'),
+      // Old admissions URL → home page. Query strings (utm_*, gclid, fbclid) are carried over.
       { source: '/admission', destination: '/', permanent: true },
+      { source: '/admission/:path*', destination: '/', permanent: true },
+      // Legacy pages from the old site.
+      { source: '/about', destination: '/campus-life', permanent: true },
+      { source: '/about-us', destination: '/campus-life', permanent: true },
+      { source: '/contact', destination: '/faq', permanent: true },
+      { source: '/contact-us', destination: '/faq', permanent: true },
+      { source: '/careers', destination: '/placements', permanent: true },
     ];
   },
   async headers() {

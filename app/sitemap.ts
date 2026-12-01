@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry('/forum', 0.5, 'weekly'),
     entry('/citations', 0.5, 'monthly'),
     entry('/faq', 0.6, 'monthly'),
+    entry('/privacy', 0.3, 'yearly'),
     ...PROGRAMS.map((p) => entry(`/programs/${p.slug}`, 0.9, 'monthly')),
     ...COURSES.map((c) => entry(`/courses/${c.slug}`, 0.7, 'monthly')),
     ...SPECIALIZATIONS.map((s) => entry(`/specializations/${s.slug}`, 0.7, 'monthly')),

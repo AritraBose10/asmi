@@ -180,7 +180,7 @@ export default function StudyTour() {
         ]}
       />
 
-      <CtaBand heading="Your MBA includes a passport stamp" sub="Applications for the 2026 batch are open across MBA, BBA and Executive MBA." />
+      <CtaBand heading="Your MBA includes a passport stamp" sub="Applications for the 2027 batch are open across MBA, BBA and Executive MBA." />
     </>
   );
 }

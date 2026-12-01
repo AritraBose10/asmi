@@ -152,7 +152,7 @@ export default function CampusLife() {
         </div>
       </section>
 
-      <CtaBand heading="Come and see the 15th floor" sub="Arrange a campus visit, or apply for the 2026 batch online." />
+      <CtaBand heading="Come and see the 15th floor" sub="Arrange a campus visit, or apply for the 2027 batch online." />
     </>
   );
 }

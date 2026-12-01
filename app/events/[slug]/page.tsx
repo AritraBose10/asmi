@@ -124,7 +124,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
         </div>
       </section>
 
-      <CtaBand heading="The calendar is the curriculum's other half" sub="Applications for the 2026 batch are open across MBA, BBA and Executive MBA." />
+      <CtaBand heading="The calendar is the curriculum's other half" sub="Applications for the 2027 batch are open across MBA, BBA and Executive MBA." />
     </>
   );
 }

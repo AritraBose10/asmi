@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import { PageHero, Arrow } from '@/components/Chrome';
 import ApplyForm from '@/components/ApplyForm';
 import { SITE } from '@/data/site';
+import { programFromSlug } from '@/data/apply';
 
 export const metadata: Metadata = {
-  title: 'Apply Now: MBA & BBA Admissions',
+  title: 'Apply Now: 2027 MBA, BBA & Executive MBA Admissions',
   description:
     'Apply to ASMi Business School, Kolkata. Complete the online application for the MBA or BBA: it takes about ten minutes.',
   alternates: { canonical: 'https://www.asmibschool.com/apply' },
@@ -17,7 +18,8 @@ const PROCESS = [
   { n: '04', t: 'Enrolment confirmation', d: 'Receive your provisional offer letter and confirm your seat.' },
 ];
 
-export default function ApplyPage() {
+export default async function ApplyPage({ searchParams }: { searchParams: Promise<{ program?: string }> }) {
+  const { program } = await searchParams;
   return (
     <>
       <div className="apply-top">
@@ -49,7 +51,7 @@ export default function ApplyPage() {
                 <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
               </div>
             </aside>
-            <div className="apply-form-wrap"><ApplyForm /></div>
+            <div className="apply-form-wrap"><ApplyForm initialProgram={programFromSlug(program)} /></div>
           </div>
         </div>
       </section>

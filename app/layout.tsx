@@ -8,6 +8,8 @@ import { BRAND } from '@/data/brand';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.asmibschool.com'),
+  // Relative canonical: every page resolves to its own www URL unless it sets one explicitly.
+  alternates: { canonical: './' },
   title: {
     default: 'ASMi Business School | Best Business School in Kolkata',
     template: '%s | ASMi Business School',

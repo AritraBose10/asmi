@@ -139,7 +139,7 @@ export default function EventsIndex() {
         </div>
       </section>
 
-      <CtaBand heading="Come and see a session for yourself" sub="Prospective students are welcome at selected guest lectures and corporate connect sessions. Call the admissions office to arrange a visit." primaryLabel="Apply for Batch 2026" />
+      <CtaBand heading="Come and see a session for yourself" sub="Prospective students are welcome at selected guest lectures and corporate connect sessions. Call the admissions office to arrange a visit." primaryLabel="Apply for Batch 2027" />
     </>
   );
 }

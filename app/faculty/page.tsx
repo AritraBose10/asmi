@@ -119,7 +119,7 @@ export default function FacultyIndex() {
         </div>
       </section>
 
-      <CtaBand heading="Learn from people who have done the job" sub="Applications for the 2026 batch are open across MBA, BBA and Executive MBA." />
+      <CtaBand heading="Learn from people who have done the job" sub="Applications for the 2027 batch are open across MBA, BBA and Executive MBA." />
     </>
   );
 }

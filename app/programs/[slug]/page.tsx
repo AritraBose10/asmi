@@ -62,8 +62,8 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
         photoKey={program.slug as keyof typeof HERO}
         actions={
           <>
-            <a href={SITE.applyUrl} className="btn-cta-primary">
-              Apply for Batch 2026 <Arrow />
+            <a href={`${SITE.applyUrl}?program=${program.slug}`} className="btn-cta-primary">
+              Apply for Batch 2027 <Arrow />
             </a>
             <a href="#curriculum" className="btn-ghost-light">See the curriculum</a>
           </>
@@ -241,7 +241,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
           <SecHead
             eyebrow="Admissions"
             heading="How to apply"
-            lead="Six steps from application to first day of class. Applications for the 2026 batch are open."
+            lead="Six steps from application to first day of class. Applications for the 2027 batch are open."
           />
           <div className="steps-flow">
             {['Fill up application', 'Upload your documents', 'Authentication', 'Interview with our counsellor', 'Provisional offer letter', 'Programme begins'].map((s, i) => (
@@ -252,7 +252,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
             ))}
           </div>
           <div className="sec-foot reveal-up">
-            <a href={SITE.applyUrl} className="btn-cta-primary">
+            <a href={`${SITE.applyUrl}?program=${program.slug}`} className="btn-cta-primary">
               Start your application <Arrow />
             </a>
           </div>

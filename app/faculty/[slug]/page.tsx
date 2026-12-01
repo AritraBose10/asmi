@@ -127,7 +127,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
         </div>
       </section>
 
-      <CtaBand heading="Study with practitioners" sub="Applications for the 2026 batch are open across MBA, BBA and Executive MBA." />
+      <CtaBand heading="Study with practitioners" sub="Applications for the 2027 batch are open across MBA, BBA and Executive MBA." />
     </>
   );
 }

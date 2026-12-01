@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { FIELDS, COURSES, GENDERS, EDUCATION, ESSAYS, ESSAY_MAX_WORDS, wordCount } from '@/data/apply';
+import { FIELDS, PROGRAM_LABELS, INTAKE, GENDERS, EDUCATION, ESSAYS, ESSAY_MAX_WORDS, wordCount } from '@/data/apply';
 
 export const runtime = 'nodejs';
 
@@ -34,6 +34,7 @@ export async function POST(req: Request) {
   if (typeof body.website === 'string' && body.website) return NextResponse.json({ ok: true });
 
   const data: Record<string, string> = {};
+  body.intake = INTAKE;
   for (const f of FIELDS) {
     const raw = body[f.name];
     const v = (typeof raw === 'string' ? raw : '').trim().slice(0, f.max);
@@ -43,7 +44,8 @@ export async function POST(req: Request) {
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) return bad('Please enter a valid email address.');
   if (!/^[0-9+\-\s]{7,15}$/.test(data.mobile)) return bad('Please enter a valid mobile number.');
-  if (!(COURSES as readonly string[]).includes(data.course)) return bad('Please choose a course.');
+  if (!PROGRAM_LABELS.includes(data.program)) return bad('Please choose a programme.');
+  data.intake = INTAKE; // server-set so the sheet always carries the right intake
   if (!(GENDERS as readonly string[]).includes(data.gender)) return bad('Please choose a gender.');
   if (!(EDUCATION as readonly string[]).includes(data.education)) return bad('Please choose your education level.');
   if (body.agree !== true) return bad('Please accept the declaration.');

@@ -695,3 +695,5 @@
   .consent-notice { font-size: 0.73rem; }
   .absat-stats { margin-top: 26px; padding-top: 18px; gap: 12px 40px; }
 }
+
+.absat-reg-status { margin: 0 0 12px; font-size: 0.85rem; line-height: 1.5; }

@@ -89,7 +89,7 @@ export default function Forum() {
         </div>
       </section>
 
-      <CtaBand heading="Read enough? Apply." sub="Admissions for the 2026 batch are open across MBA, BBA and Executive MBA." />
+      <CtaBand heading="Read enough? Apply." sub="Admissions for the 2027 batch are open across MBA, BBA and Executive MBA." />
     </>
   );
 }

@@ -19,6 +19,13 @@ import { MEDIA, cms, slugify } from "./media";
 /** Flip to true only when §6 of the spec's launch QA checklist passes. */
 export const PUBLISHED = true;
 
+/**
+ * Whether registration is taking submissions right now. Flip to false to show a
+ * "registration closed" notice and stop the form accepting entries. The calendar
+ * below lists registration opening in November 2026 (Early Bird phase).
+ */
+export const REGISTRATION_OPEN = true;
+
 export const ABSAT = {
   year: 2027,
   batch: '2027–29',
@@ -44,11 +51,11 @@ export const ABSAT = {
   portalLoginUrl: null as string | null,
 
   /** Policy pages. Both are required before the form may collect data. */
-  privacyPolicyUrl: null as string | null,
+  privacyPolicyUrl: '/privacy' as string | null,
   grievanceUrl: null as string | null,
 
   /** Spec §2.15 quick link — lives on the current live site. */
-  mbaAdmissionsUrl: 'https://www.asmibschool.com/admission/',
+  mbaAdmissionsUrl: '/apply?program=mba',
 };
 
 // ── §2.4 Hero stats ─────────────────────────────────────────────────────────

@@ -863,7 +863,7 @@ export default function Home() {
               </div>
             </div>
 
-            <a href="/apply" className="st-cta-btn">
+            <a href="/programs" className="st-cta-btn">
               Explore Programs <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 8H15M8 1L15 8L8 15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </a>
           </div>
@@ -1112,8 +1112,8 @@ export default function Home() {
 
           {/* CTA */}
           <div className="pl-cta-wrap reveal-up">
-            <a href="/apply" className="pl-cta-btn">
-              Download Placement Report <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1V11M4 7L8 11L12 7M2 14H14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            <a href="/placements" className="pl-cta-btn">
+              Placement Details <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1V11M4 7L8 11L12 7M2 14H14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </a>
           </div>
         </div>
@@ -1387,7 +1387,7 @@ export default function Home() {
             <a href="/apply" className="btn-primary-dark">
               Start Your Application <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 8H15M8 1L15 8L8 15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </a>
-            <p className="admission-note">Applications for 2026 batch are now open. Limited seats available.</p>
+            <p className="admission-note">Applications for 2027 batch are now open. Limited seats available.</p>
           </div>
         </div>
       </section>
@@ -1469,7 +1469,7 @@ export default function Home() {
         <div className="cta-bg-particles" id="ctaParticles"></div>
         <div className="container">
           <div className="cta-inner reveal-scale">
-            <p className="cta-eyebrow">Applications Open — Batch 2026</p>
+            <p className="cta-eyebrow">Applications Open — Batch 2027</p>
             <h2 className="cta-heading" data-text-reveal>Ready to shape<br />your future?</h2>
             <p className="cta-sub">Join Kolkata's premier business school. Limited seats. Apply before applications close.</p>
             <div className="cta-actions">

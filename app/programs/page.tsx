@@ -105,7 +105,7 @@ export default function ProgramsIndex() {
       </section>
 
       <CtaBand
-        heading="Applications for Batch 2026 are open"
+        heading="Applications for Batch 2027 are open"
         sub="MBA, BBA in Business Analytics and Executive MBA — apply online or call the admissions office."
       />
     </>

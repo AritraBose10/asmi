@@ -3,11 +3,19 @@
  * https://asmibschool.com/apply.html. Shared by the client form and the API route
  * so validation never drifts.
  */
-export const COURSES = [
-  'Master in Business Administration — 2 Years',
-  'Master in Business Administration — 1 Year (after a 4-year degree)',
-  'Bachelor of Business Administration',
+/** Intake every application is filed under. Change once per admissions cycle. */
+export const INTAKE = '2027';
+
+/** One programme list for the whole form. `slug` matches /programs/<slug> so links can preselect it. */
+export const PROGRAM_OPTIONS = [
+  { slug: 'mba', label: 'Master of Business Administration (MBA) — 2 Years' },
+  { slug: 'mba-1-year', label: 'Master of Business Administration (MBA) — 1 Year (after a 4-year degree)' },
+  { slug: 'bba', label: 'Bachelor of Business Administration (BBA)' },
+  { slug: 'executive-mba', label: 'Executive MBA' },
 ] as const;
+export const PROGRAM_LABELS: readonly string[] = PROGRAM_OPTIONS.map((p) => p.label);
+export const programFromSlug = (slug?: string) => PROGRAM_OPTIONS.find((p) => p.slug === slug)?.label ?? '';
+
 export const GENDERS = ['Male', 'Female', 'Other'] as const;
 export const NATIONALITIES = ['Indian', 'Other'] as const;
 export const EDUCATION = [
@@ -17,12 +25,6 @@ export const EDUCATION = [
   'Doctorate',
   'Other (please specify)',
 ] as const;
-export const PROGRAMS = [
-  'Master of Business Administration (MBA) — 2 Years',
-  'Master of Business Administration (MBA) — 1 Year',
-  'Bachelor of Business Administration (BBA)',
-] as const;
-
 export const ESSAY_MAX_WORDS = 300;
 
 export const ESSAYS = [
@@ -40,7 +42,8 @@ export const APPLY_STEPS = [
 
 /** Every field the API accepts, with the label written to the sheet header. */
 export const FIELDS: { name: string; label: string; required: boolean; max: number }[] = [
-  { name: 'course', label: 'Course', required: true, max: 80 },
+  { name: 'program', label: 'Programme Applied For', required: true, max: 100 },
+  { name: 'intake', label: 'Intake', required: true, max: 4 },
   { name: 'fname', label: 'First Name', required: true, max: 60 },
   { name: 'mname', label: 'Middle Name', required: false, max: 60 },
   { name: 'lname', label: 'Last Name', required: true, max: 60 },
@@ -62,7 +65,6 @@ export const FIELDS: { name: string; label: string; required: boolean; max: numb
   { name: 'institutionLocation', label: 'Institution Location', required: true, max: 120 },
   { name: 'degree', label: 'Degree Obtained', required: true, max: 120 },
   { name: 'gradYear', label: 'Graduation Year', required: true, max: 4 },
-  { name: 'program', label: 'Program Applied For', required: false, max: 80 },
   { name: 'workYears', label: 'Years of Work Experience', required: false, max: 3 },
   { name: 'company', label: 'Company', required: false, max: 120 },
   { name: 'jobTitle', label: 'Job Title', required: false, max: 120 },

@@ -77,7 +77,7 @@ export default function Blog() {
         </div>
       </section>
 
-      <CtaBand heading="Reading about it is step one" sub="Applications for the 2026 batch are open across MBA, BBA and Executive MBA." />
+      <CtaBand heading="Reading about it is step one" sub="Applications for the 2027 batch are open across MBA, BBA and Executive MBA." />
     </>
   );
 }

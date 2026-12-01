@@ -42,7 +42,7 @@ export default function GalleryPage() {
       <CtaBand
         heading="Experience the campus for yourself"
         sub="Prospective students are welcome to attend selected corporate connect lectures and tour the 15th floor Godrej Genesis campus."
-        primaryLabel="Apply for Batch 2026"
+        primaryLabel="Apply for Batch 2027"
       />
     </>
   );

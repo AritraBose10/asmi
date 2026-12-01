@@ -99,7 +99,7 @@ export default function Faq() {
         </section>
       ))}
 
-      <CtaBand heading="Still have a question?" sub="Email info@asmibschool.com or call 08062642222 — a counsellor will walk you through it." primaryLabel="Apply for Batch 2026" />
+      <CtaBand heading="Still have a question?" sub="Email info@asmibschool.com or call 08062642222 — a counsellor will walk you through it." primaryLabel="Apply for Batch 2027" />
     </>
   );
 }

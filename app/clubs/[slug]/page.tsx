@@ -101,7 +101,7 @@ export default async function ClubPage({ params }: { params: Promise<{ slug: str
         </div>
       </section>
 
-      <CtaBand heading={`Join ${club.shortName} in your first term`} sub="The club fair runs during orientation week. Applications for Batch 2026 are open now." />
+      <CtaBand heading={`Join ${club.shortName} in your first term`} sub="The club fair runs during orientation week. Applications for Batch 2027 are open now." />
     </>
   );
 }

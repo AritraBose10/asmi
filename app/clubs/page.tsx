@@ -78,7 +78,7 @@ export default function ClubsIndex() {
         </div>
       </section>
 
-      <CtaBand heading="Find your people in your first week" sub="The club fair runs during orientation. Applications for Batch 2026 are open now." />
+      <CtaBand heading="Find your people in your first week" sub="The club fair runs during orientation. Applications for Batch 2027 are open now." />
     </>
   );
 }

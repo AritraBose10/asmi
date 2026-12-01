@@ -170,7 +170,7 @@ export default function Nav() {
 
             <a href={SITE.applyUrl} className="menu-card" style={step()}>
               <span className="menu-card-label">Admissions Open</span>
-              <p className="menu-card-title">Apply for Batch 2026</p>
+              <p className="menu-card-title">Apply for Batch 2027</p>
               <p>Six steps from application to your first day of class.</p>
             </a>
           </div>

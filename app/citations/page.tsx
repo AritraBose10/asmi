@@ -85,7 +85,7 @@ export default function Citations() {
         </div>
       </section>
 
-      <CtaBand heading="Built on figures we can show you" sub="Applications for the 2026 batch are open across MBA, BBA and Executive MBA." />
+      <CtaBand heading="Built on figures we can show you" sub="Applications for the 2027 batch are open across MBA, BBA and Executive MBA." />
     </>
   );
 }

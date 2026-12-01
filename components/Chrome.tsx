@@ -243,6 +243,7 @@ export function Footer() {
           <div className="footer-bottom-links">
             <Link href="/citations">Citations</Link>
             <Link href="/faq">FAQ</Link>
+            <Link href="/privacy">Privacy</Link>
             <Link href="/forum">Forum</Link>
           </div>
         </div>
