@@ -17,7 +17,7 @@ import { MEDIA, cms, slugify } from "./media";
  */
 
 /** Flip to true only when §6 of the spec's launch QA checklist passes. */
-export const PUBLISHED = false;
+export const PUBLISHED = true;
 
 export const ABSAT = {
   year: 2027,
