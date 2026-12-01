@@ -9,7 +9,7 @@ import FilterGrid from '@/components/FilterGrid';
 
 export const metadata: Metadata = {
   title: 'Events, Bootcamps & Guest Lectures',
-  description: 'Guest lectures, corporate connect sessions, the Sundarban MBA Boot Camp and the Malaysia study tour — the ASMi Business School events calendar.',
+  description: 'Guest lectures, weekly corporate connect sessions, the Sundarban MBA Boot Camp and the annual international study immersion — the ASMi Business School events calendar.',
 };
 
 export default function EventsIndex() {
@@ -19,13 +19,11 @@ export default function EventsIndex() {
         theme="ph-deep"
         eyebrow="What Happens Here"
         title="Events &amp; <em>Bootcamps</em>"
-        sub="Guest lectures every fortnight, corporate connect sessions every month, a residential bootcamp in the Sundarbans and ten days in Malaysia. The calendar is the curriculum's other half."
+        sub="Guest lectures every fortnight, corporate connect sessions every week, a residential bootcamp in the Sundarbans and an annual international study immersion. The calendar is the curriculum's other half."
         crumbs={[{ href: '/', label: 'Home' }, { label: 'Events' }]}
         meta={[
-          { value: String(EVENTS.length), label: 'Events' },
-          { value: '14', label: 'Speakers, Apr–Sep 2026' },
-          { value: 'Monthly', label: 'Corporate Connect' },
-          { value: 'Annual', label: 'Study Tour' },
+          { value: 'Weekly', label: 'Corporate Connect Sessions' },
+          { value: 'Annual', label: 'International Study Immersion' },
         ]}
         photoKey="events"
       />
