@@ -8,6 +8,12 @@ import StudentAvatar from '@/components/StudentAvatar';
 const PAGE = 12;
 const LOGO_PREVIEW = 15;
 
+/** Display-only: drops the word "Intern" and spells out abbreviations. */
+const ABBR: Record<string, string> = { HR: 'Human Resources', MIS: 'Management Information Systems' };
+const spell = (t: string) => t.replace(/\b(HR|MIS)\b/g, (m) => ABBR[m]);
+const roleLabel = (role: string) =>
+  spell(role).replace(/\s*\bIntern\b\s*/g, ' ').replace(/\s+/g, ' ').trim() || spell(role);
+
 /**
  * Placements page: the full SIP 2026 list, kept tidy by default —
  * an organisation wall (top 16, expandable) and a filterable student list (12 rows, expandable).
@@ -25,7 +31,7 @@ export default function InternshipBoard() {
       (i) =>
         (program === 'All' || i.program === program) &&
         (domain === 'All' || i.domain === domain) &&
-        (!q || `${i.name} ${i.role} ${i.company}`.toLowerCase().includes(q)),
+        (!q || `${i.name} ${roleLabel(i.role)} ${i.company}`.toLowerCase().includes(q)),
     );
   }, [program, domain, query]);
   const shown = allRows ? rows : rows.slice(0, PAGE);
@@ -64,7 +70,7 @@ export default function InternshipBoard() {
           <span className="ib-sep" aria-hidden="true" />
           {['All', ...INTERN_DOMAINS].map((d) => (
             <button key={d} type="button" className={`filter-chip${domain === d ? ' is-active' : ''}`} aria-pressed={domain === d} onClick={() => setDomain(d)}>
-              {d === 'All' ? 'All domains' : d}
+              {d === 'All' ? 'All domains' : spell(d)}
             </button>
           ))}
         </div>
@@ -87,7 +93,7 @@ export default function InternshipBoard() {
             <StudentAvatar intern={i} />
             <div className="ib-row-text">
               <strong>{i.name}</strong>
-              <span>{i.role}</span>
+              <span>{roleLabel(i.role)}</span>
               <em>{i.company}</em>
             </div>
             <span className="ib-tag">{i.program}</span>
