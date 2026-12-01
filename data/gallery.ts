@@ -233,6 +233,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     tag: 'Field Immersion',
     sub: 'Jharkhali Field Campus',
     caption: 'First-year residential week in Jharkhali running live consulting assignments with local enterprises under real constraints.',
+    image: '/photos/events/mba-boot-camp-sundarban.jpg',
     mono: 'SB',
   },
 

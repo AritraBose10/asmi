@@ -150,8 +150,9 @@ export const SECTION: Record<string, PhotoSlot> = {
 
   // Events
   eventsBootCamp: {
+    src: '/photos/events/mba-boot-camp-sundarban.jpg',
     fallback: CAMPUS_STOCK,
-    alt: 'MBA Boot Camp, Sundarban',
+    alt: 'MBA first-year students outside the eco resort in Jharkhali, Sundarbans, at the start of the MBA Boot Camp',
     brief: 'Events page, the Flagship: MBA Boot Camp block.',
   },
 
