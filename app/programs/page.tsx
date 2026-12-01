@@ -6,8 +6,8 @@ import { COURSES } from '@/data/courses';
 import { PageHero, SecHead, CtaBand, Arrow, Pills } from '@/components/Chrome';
 
 export const metadata: Metadata = {
-  title: 'Programmes — MBA, One-Year MBA, BBA & Executive MBA',
-  description: 'Two-year MBA, one-year MBA for four-year graduates (NEP 4+1), BBA in Business Analytics and Executive MBA at ASMi Business School, Kolkata.',
+  title: { absolute: 'MBA, BBA, and Executive MBA Programmes | ASMi Business School' },
+  description: 'Pursue MBA, BBA and Executive MBA programmes at ASMi Business School, with eight MBA specializations, IBM-powered learning and career-focused courses.',
 };
 
 export default function ProgramsIndex() {

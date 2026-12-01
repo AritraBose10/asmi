@@ -15,10 +15,31 @@ export function generateStaticParams() {
   return PROGRAMS.map((p) => ({ slug: p.slug }));
 }
 
+const PROGRAM_SEO: Record<string, { title: string; description: string }> = {
+  mba: {
+    title: 'MBA Programme with 8 Specializations | ASMi Business School',
+    description: "Build industry-ready management skills with ASMi's MBA programme, featuring IBM-integrated learning, live projects, internships and 8 career-focused specializations.",
+  },
+  'mba-1-year': {
+    title: 'One-Year MBA Programme with 8 Specializations | ASMi Business School',
+    description: "Build advanced management expertise with ASMi's one-year MBA programme. Benefit from 8 specializations, expert faculty, international study tours and placement support.",
+  },
+  bba: {
+    title: 'BBA Programme with IBM Certification | ASMi Business School',
+    description: "Build business and analytical skills with ASMi's BBA programme. Learn from IBM experts, earn industry-recognised digital badges and gain hands-on experience through live projects.",
+  },
+  'executive-mba': {
+    title: 'Executive MBA Programme for Working Professionals | ASMi Business School',
+    description: "Strengthen your business leadership with ASMi's Executive MBA programme. Learn through immersive case studies, personalised mentoring and real-world management projects.",
+  },
+};
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const p = getProgram(slug);
   if (!p) return {};
+  const seo = PROGRAM_SEO[slug];
+  if (seo) return { title: { absolute: seo.title }, description: seo.description };
   return { title: `${p.name} in Kolkata`, description: p.dek };
 }
 

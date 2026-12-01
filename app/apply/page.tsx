@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Apply Now: MBA & BBA Admissions',
   description:
     'Apply to ASMi Business School, Kolkata. Complete the online application for the MBA or BBA: it takes about ten minutes.',
-  alternates: { canonical: 'https://asmibschool.com/apply' },
+  alternates: { canonical: 'https://www.asmibschool.com/apply' },
 };
 
 const PROCESS = [

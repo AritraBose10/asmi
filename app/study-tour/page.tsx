@@ -79,8 +79,8 @@ const TOUR_2025_PHOTOS = [
 ];
 
 export const metadata: Metadata = {
-  title: 'International Study Tours: Where Classrooms Go Global',
-  description: 'At ASMi Business School, every cohort travels abroad. From INTI International University in 2024 to Universiti Malaya and APU in 2025 — industry immersion, factory visits and cultural fieldwork in Malaysia.',
+  title: { absolute: 'International Study Tours for MBA Students | ASMi Business School' },
+  description: "Take your business education beyond the classroom with ASMi's international study tours. Discover Malaysian industries, global business practices and international academic partnerships.",
 };
 
 export default function StudyTour() {

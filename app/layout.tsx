@@ -7,7 +7,7 @@ import { Footer } from '@/components/Chrome';
 import { BRAND } from '@/data/brand';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://asmibschool.com'),
+  metadataBase: new URL('https://www.asmibschool.com'),
   title: {
     default: 'ASMi Business School | Best Business School in Kolkata',
     template: '%s | ASMi Business School',

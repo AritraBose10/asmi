@@ -22,7 +22,7 @@ export const PUBLISHED = false;
 export const ABSAT = {
   year: 2027,
   batch: '2027–29',
-  canonical: 'https://asmibschool.com/absat/',
+  canonical: 'https://www.asmibschool.com/absat/',
 
   /** Helpdesk. Spec flags both as "confirm"; phone matches the site-wide number. */
   helpdeskEmail: null as string | null, // → falls back to info@asmibschool.com
@@ -48,7 +48,7 @@ export const ABSAT = {
   grievanceUrl: null as string | null,
 
   /** Spec §2.15 quick link — lives on the current live site. */
-  mbaAdmissionsUrl: 'https://asmibschool.com/admission/',
+  mbaAdmissionsUrl: 'https://www.asmibschool.com/admission/',
 };
 
 // ── §2.4 Hero stats ─────────────────────────────────────────────────────────

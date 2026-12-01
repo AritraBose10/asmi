@@ -158,9 +158,33 @@ const HOME_FACULTY = [
 ];
 
 export const metadata: Metadata = {
-  title: 'ASMi Business School | Best Business School in Kolkata',
+  title: { absolute: 'Business School in Kolkata: MBA, BBA Programmes | ASMi Business School' },
   description:
-    'ASMi Business School — Best Business School in Kolkata, Eastern India. AICTE-approved MBA (two-year and one-year), BBA and Executive MBA programmes powered by IBM.',
+    'ASMi Business School, a leading MBA college in Kolkata offering AICTE-approved MBA, BBA, and Executive MBA programmes, IBM-powered learning, industry exposure, and placement support.',
+};
+
+const ORG_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'CollegeOrUniversity',
+  name: 'ASMi Business School',
+  alternateName: 'ASMi',
+  url: 'https://www.asmibschool.com/',
+  logo: { '@type': 'ImageObject', url: 'https://www.asmibschool.com/assets/logo-white.png' },
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'ASMi Business School, 15th Floor, Godrej Genesis, EP&GP, Sector 5',
+    addressLocality: 'Kolkata',
+    addressRegion: 'West Bengal',
+    postalCode: '700091',
+    addressCountry: 'IN',
+  },
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: '+91-8062642222',
+    contactType: 'admissions',
+    areaServed: 'IN',
+    availableLanguage: 'en',
+  },
 };
 
 /**
@@ -187,6 +211,7 @@ const PARTNER_STRIP = [
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG_SCHEMA) }} />
       {/* HERO */}
       <section className="hero" id="home">
         <div className="hero-floating-shapes">

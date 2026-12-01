@@ -14,9 +14,9 @@ import { PhotoBand } from '@/components/Photo';
 import { SECTION, HERO, photoSrc } from '@/data/photos';
 import { BRAND } from '@/data/brand';
 
-const TITLE = 'ABSAT 2027 – ASMi Business School MBA Entrance Test | Dates, Syllabus, Registration';
+const TITLE = 'ABSAT 2027: MBA Admission Test for ASMi Business School';
 const DESC =
-  "ABSAT 2027 is ASMi Business School's MBA entrance test. Check exam dates, eligibility, pattern, syllabus, fees and test centres, and register online for the 2027–29 batch.";
+  "Take ABSAT 2027 to pursue an MBA at ASMi Business School. Explore admission eligibility, important dates, test centres, registration fees and exam preparation.";
 
 export const metadata: Metadata = {
   // absolute: the spec's exact title, not the site-wide '%s | ASMi' template
@@ -42,10 +42,10 @@ function jsonLd() {
   const { one, two } = attemptDates();
   const org = {
     '@type': 'CollegeOrUniversity',
-    '@id': 'https://asmibschool.com/#organization',
+    '@id': 'https://www.asmibschool.com/#organization',
     name: 'ASMi Business School',
-    url: 'https://asmibschool.com/',
-    logo: new URL(BRAND.logoDark, 'https://asmibschool.com').href,
+    url: 'https://www.asmibschool.com/',
+    logo: new URL(BRAND.logoDark, 'https://www.asmibschool.com').href,
     telephone: SITE.phoneAlt,
     email: ABSAT.helpdeskEmail ?? SITE.email,
     address: {
@@ -67,10 +67,10 @@ function jsonLd() {
     name: 'Master of Business Administration (MBA)',
     description:
       'Two-year full-time MBA at ASMi Business School, Kolkata, for graduates of a three-year degree (NEP 3+2). Admission through ABSAT or a valid national entrance test score.',
-    provider: { '@id': 'https://asmibschool.com/#organization' },
+    provider: { '@id': 'https://www.asmibschool.com/#organization' },
     educationalCredentialAwarded: 'MBA',
     timeRequired: 'P2Y',
-    url: 'https://asmibschool.com/programs/mba',
+    url: 'https://www.asmibschool.com/programs/mba',
     hasCourseInstance: {
       '@type': 'CourseInstance',
       courseMode: 'full-time',
@@ -90,7 +90,7 @@ function jsonLd() {
       startDate: e.date,
       eventStatus: 'https://schema.org/EventScheduled',
       eventAttendanceMode: 'https://schema.org/MixedEventAttendanceMode',
-      organizer: { '@id': 'https://asmibschool.com/#organization' },
+      organizer: { '@id': 'https://www.asmibschool.com/#organization' },
       location: [
         { '@type': 'VirtualLocation', url: ABSAT.canonical },
         {
@@ -110,8 +110,8 @@ function jsonLd() {
   const breadcrumb = {
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://asmibschool.com/' },
-      { '@type': 'ListItem', position: 2, name: 'Programmes', item: 'https://asmibschool.com/programs' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.asmibschool.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Programmes', item: 'https://www.asmibschool.com/programs' },
       { '@type': 'ListItem', position: 3, name: 'ABSAT 2027', item: ABSAT.canonical },
     ],
   };
@@ -131,7 +131,7 @@ function jsonLd() {
     description:
       'One-year full-time MBA at ASMi Business School, Kolkata, for graduates of a four-year degree (NEP 4+1). Admission through ABSAT or a valid national entrance test score.',
     timeRequired: 'P1Y',
-    url: 'https://asmibschool.com/programs/mba-1-year',
+    url: 'https://www.asmibschool.com/programs/mba-1-year',
   };
 
   return { '@context': 'https://schema.org', '@graph': [org, course, courseOneYear, ...events, breadcrumb, faq] };

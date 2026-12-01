@@ -6,7 +6,7 @@ import { POSTS } from '@/data/posts';
 import { COURSES } from '@/data/courses';
 import { PUBLISHED as ABSAT_PUBLISHED } from '@/data/absat';
 
-const BASE = 'https://asmibschool.com';
+const BASE = 'https://www.asmibschool.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
