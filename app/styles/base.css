@@ -1656,6 +1656,18 @@ body.cursor-hover .cursor-ring {
   margin-top: 2px;
 }
 
+.pl-v2-quote {
+  margin: 28px 0 0;
+  padding: 0 8px;
+  max-width: 280px;
+  font-family: var(--font-serif, Georgia, serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.75);
+  text-align: center;
+}
+
 /* Company badge */
 .pl-v2-company-wrap {
   display: flex;
