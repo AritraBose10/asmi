@@ -2575,3 +2575,7 @@ a.pill-link:hover { border-color: var(--gold); color: var(--black); background: 
 .chief-info p { font-size: 0.84rem; line-height: 1.55; color: var(--gray-500); margin: 0; }
 @media (max-width: 992px) { .chief-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .chief-grid { grid-template-columns: 1fr; } }
+
+/* Internship partner logos in the hero ticker: a white plate keeps dark artwork legible on the black strip. */
+.ticker-wrap .tick-plate { display: inline-flex; align-items: center; justify-content: center; background: #fff; border-radius: 8px; padding: 6px 12px; height: 44px; }
+.ticker-wrap .tick-plate .org-logo { height: 30px; max-width: 150px; }

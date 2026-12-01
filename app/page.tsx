@@ -260,7 +260,12 @@ export default function Home() {
           <div className="ticker-inner" id="tickerInner">
             {/* The list is rendered twice so the marquee loops seamlessly. */}
             {[...PARTNER_STRIP, ...PARTNER_STRIP].map((name, i) => (
-              <span className="tick-item" key={`${name}-${i}`}><OrgName name={name} /> <span className="tick-dot">●</span></span>
+              <span className="tick-item" key={`${name}-${i}`}>
+                {COMPANY_LOGOS[name] && !orgLogo(name)
+                  ? <span className="tick-plate"><img src={COMPANY_LOGOS[name]} alt={name} className="org-logo" loading="lazy" /></span>
+                  : orgLogo(name) ? <span className="tick-plate"><OrgName name={name} /></span> : <OrgName name={name} />}{' '}
+                <span className="tick-dot">●</span>
+              </span>
             ))}
           </div>
         </div>
