@@ -1577,8 +1577,8 @@ body.cursor-hover .cursor-ring {
 .pl-featured .pl-card-inner {
   background: linear-gradient(160deg, rgba(201,168,76,0.08) 0%, rgba(255,255,255,0.03) 50%, rgba(201,168,76,0.04) 100%);
   border-color: rgba(201,168,76,0.15);
-  padding: 40px 32px;
-  justify-content: center;
+  padding: 40px 32px 32px;
+  justify-content: flex-start;
 }
 .pl-badge-top {
   font-size: 0.68rem;
@@ -1656,15 +1656,22 @@ body.cursor-hover .cursor-ring {
   margin-top: 2px;
 }
 
-.pl-v2-quote {
-  margin: 28px 0 0;
-  padding: 0 8px;
-  max-width: 280px;
-  font-family: var(--font-serif, Georgia, serif);
-  font-style: italic;
-  font-size: 1.05rem;
-  line-height: 1.5;
-  color: rgba(255,255,255,0.75);
+.pl-v2-note {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 300px;
+  padding: 24px 8px;
+}
+.pl-v2-note p {
+  margin: 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(201,168,76,0.25);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.7);
   text-align: center;
 }
 

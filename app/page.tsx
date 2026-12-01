@@ -916,9 +916,9 @@ export default function Home() {
                 <h4 className="pl-v2-name">Arindam Dhali</h4>
                 <span className="pl-v2-batch">MBA · 2023–25</span>
                 <span className="pl-v2-role">Tax Analyst</span>
-                <blockquote className="pl-v2-quote">
-                  “The interview felt less like an examination and more like a conversation I had already had.”
-                </blockquote>
+                <div className="pl-v2-note">
+                  <p>Grateful to ASMi for the early, hands-on preparation, from timed drills to case sessions, that made the EY process feel familiar.</p>
+                </div>
                 <div className="pl-v2-company-wrap">
                   <span className="pl-v2-placed">Placed at</span>
                   <span className={orgLogo("EY") ? "pl-v2-company has-logo" : "pl-v2-company"}><OrgName name="EY" /></span>
