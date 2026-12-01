@@ -25,6 +25,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-IN">
       <head>
+        {/* Google tag (GTM container GTM-WP8ZS2RJ). Keep this first in <head>, and only one per page. */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WP8ZS2RJ"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link rel="preconnect" href="https://api.fontshare.com" crossOrigin="" />

@@ -14,13 +14,15 @@ const common = [
 
 const siteCsp = [
   "default-src 'self'",
-  // Next.js emits inline bootstrap scripts, so inline is allowed; nothing is loaded from other hosts.
-  "script-src 'self' 'unsafe-inline'",
+  // Next.js emits inline bootstrap scripts, so inline is allowed. The only third-party
+  // scripts are the Google tag (GTM) and what it loads (GA4).
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com",
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://api.fontshare.com",
   "font-src 'self' data: https://fonts.gstatic.com https://cdn.fontshare.com https://api.fontshare.com",
   "img-src 'self' data: blob: https:",
   "media-src 'self'",
-  "connect-src 'self'",
+  // Google tag / GA4 beacons.
+  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.google.com",
   "frame-src 'none'",
   "object-src 'none'",
   "base-uri 'self'",
