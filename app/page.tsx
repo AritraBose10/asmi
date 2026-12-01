@@ -289,7 +289,7 @@ export default function Home() {
           <SecHead
             eyebrow="About TIG & TIU"
             heading="Techno India Group.<br /><em>Techno India University.</em>"
-            lead="The scale of Eastern India’s largest education group and the depth of a research university — the home of ASMi Business School."
+            lead="ASMi Business School at Techno India University, Kolkata, combines the legacy of Eastern India’s largest education conglomerate with the academic depth of a research-driven university to deliver industry-aligned, future-focused management education."
           />
           <div className="duo-grid">
             <article className="duo-card reveal-up">
