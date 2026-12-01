@@ -80,12 +80,12 @@ export default function InternshipBoard() {
           placeholder="Search student, role or organisation"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          aria-label="Search internships"
+          aria-label="Search students"
         />
       </div>
 
       <p className="ib-count" aria-live="polite">
-        {rows.length} of {INTERNSHIPS.length} internships
+        {rows.length} of {INTERNSHIPS.length} students
       </p>
       <ul className="ib-list">
         {shown.map((i) => (
@@ -100,10 +100,10 @@ export default function InternshipBoard() {
           </li>
         ))}
       </ul>
-      {rows.length === 0 && <p className="empty-note">No internships match that filter.</p>}
+      {rows.length === 0 && <p className="empty-note">No students match that filter.</p>}
       {rows.length > PAGE && (
         <button type="button" className="ib-more" onClick={() => setAllRows(!allRows)}>
-          {allRows ? 'Show fewer' : `Show all ${rows.length} internships`}
+          {allRows ? 'Show fewer' : `Show all ${rows.length} students`}
         </button>
       )}
     </div>
