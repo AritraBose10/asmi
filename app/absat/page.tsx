@@ -636,6 +636,11 @@ export default function AbsatPage() {
                 <a href="#faq">ABSAT FAQs</a>
                 {ABSAT.grievanceUrl && <a href={ABSAT.grievanceUrl}>Grievance redressal</a>}
                 {ABSAT.privacyPolicyUrl && <a href={ABSAT.privacyPolicyUrl}>Privacy policy</a>}
+                <Link href="/absat/about-us">About ABSAT</Link>
+                <Link href="/absat/contact-us">Contact us</Link>
+                <Link href="/absat/privacy-policy">Privacy policy</Link>
+                <Link href="/absat/terms-and-conditions">Terms and conditions</Link>
+                <Link href="/absat/refund-and-cancellation-policy">Refund and cancellation</Link>
               </div>
               <p className="absat-legal">
                 &copy; {new Date().getFullYear()} ASMi Business School, Kolkata. ABSAT is conducted by

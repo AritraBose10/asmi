@@ -56,7 +56,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const pages: MetadataRoute.Sitemap = [
     entry('/', 1.0, 'weekly'),
-    ...(ABSAT_PUBLISHED ? [entry('/absat', 0.9, 'weekly')] : []), // listed only once cleared for indexing (data/absat.ts)
+    // listed only once cleared for indexing (data/absat.ts)
+    ...(ABSAT_PUBLISHED
+      ? [
+          entry('/absat', 0.9, 'weekly'),
+          entry('/absat/about-us', 0.5, 'yearly'),
+          entry('/absat/contact-us', 0.5, 'yearly'),
+          entry('/absat/privacy-policy', 0.3, 'yearly'),
+          entry('/absat/terms-and-conditions', 0.3, 'yearly'),
+          entry('/absat/refund-and-cancellation-policy', 0.3, 'yearly'),
+        ]
+      : []),
     entry('/programs', 0.9, 'monthly', { images: images(...PROGRAMS.map((p) => p.image)) }),
     entry('/specializations', 0.8, 'monthly'),
     entry('/placements', 0.8, 'monthly'),
