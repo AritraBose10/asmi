@@ -17,7 +17,14 @@ export const metadata: Metadata = {
   description:
     'ASMi Business School — Best Business School in Kolkata, Eastern India. AICTE-approved MBA, BBA and Executive MBA programmes powered by IBM.',
   verification: { google: 'qwgFgSd07ya56wJ2X4kPwoZ0o3qJ2uWMp0j_qCjEkic' },
-  icons: { icon: BRAND.favicon },
+  icons: {
+    // /favicon.ico is what browsers and Google request by default; the PNG is the CMS-editable slot.
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: BRAND.favicon, type: 'image/png', sizes: '512x512' },
+    ],
+    apple: '/logos/apple-touch-icon.png',
+  },
   openGraph: { images: [{ url: BRAND.shareImage, width: 1200, height: 630 }] },
 };
 
